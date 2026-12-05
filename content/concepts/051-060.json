@@ -1,0 +1,178 @@
+[
+{
+ "id": "water-cycle", "schema": 1, "n": 51, "cat": "science", "emoji": "💧",
+ "title": {"en": "Water goes round and round", "pt": "A água anda à roda", "he": "המים הולכים במעגל"},
+ "idea": {"en": "Water rises into the sky as invisible vapour, makes clouds, falls as rain, and starts again.", "pt": "A água sobe ao céu como vapor invisível, forma nuvens, cai como chuva e volta a começar.", "he": "מים עולים לשמיים כאדים בלתי נראים, יוצרים עננים, יורדים כגשם, ומתחילים מחדש."},
+ "hook": {"en": "After the rain, a puddle slowly disappears. Where does the water go?", "pt": "Depois da chuva, uma poça desaparece devagarinho. Para onde vai a água?", "he": "אחרי הגשם, שלולית נעלמת לאט לאט. לאן המים הולכים?"},
+ "options": [
+  {"en": "Into the air", "pt": "Para o ar", "he": "לאוויר"},
+  {"en": "It vanishes forever", "pt": "Desaparece para sempre", "he": "הם נעלמים לתמיד"},
+  {"en": "A dog drinks it", "pt": "Um cão bebe-a", "he": "כלב שותה אותם"}],
+ "answer": 0,
+ "story": [
+  {"scene": "☀️ 💧", "mood": "curious", "say": {"en": "The sun warmed a puddle. Little by little, the water turned into an invisible gas called vapour and floated up into the sky.", "pt": "O sol aqueceu uma poça. Pouco a pouco, a água transformou-se num gás invisível chamado vapor e subiu para o céu.", "he": "השמש חיממה שלולית. לאט לאט המים הפכו לגז בלתי נראה שנקרא אדים, ועלו לשמיים."}},
+  {"scene": "☁️ ☁️", "mood": "think", "say": {"en": "High up it was cold. The vapour turned back into tiny droplets, millions of them together. A cloud!", "pt": "Lá em cima estava frio. O vapor voltou a ser gotinhas minúsculas, milhões delas juntas. Uma nuvem!", "he": "למעלה היה קר. האדים חזרו להיות טיפות זעירות, מיליונים מהן ביחד. ענן!"}},
+  {"scene": "🌧️ 🏞️", "mood": "wow", "say": {"en": "The droplets joined into bigger drops and fell as rain, into rivers and the sea, and back into puddles. Round and round!", "pt": "As gotinhas juntaram-se em gotas maiores e caíram como chuva, para os rios e para o mar, e outra vez para as poças. À roda, à roda!", "he": "הטיפות התחברו לטיפות גדולות יותר וירדו כגשם, לנהרות ולים, ושוב לשלוליות. סביב סביב!"}}],
+ "reveal": {"en": "This is the water cycle. The Earth keeps using the same water again and again. The water you drank today may once have been in a cloud over Africa, or even drunk by a dinosaur!", "pt": "Isto é o ciclo da água. A Terra usa sempre a mesma água, vezes sem conta. A água que bebeste hoje pode já ter estado numa nuvem por cima de África, ou até ter sido bebida por um dinossauro!", "he": "זה מחזור המים. כדור הארץ משתמש באותם מים שוב ושוב. המים ששתיתם היום אולי היו פעם בענן מעל אפריקה, או שאפילו דינוזאור שתה אותם!"},
+ "mission": {"en": "Draw a chalk line around a puddle or a wet patch. Check it a few times today. What happens?", "pt": "Desenha com giz uma linha à volta de uma poça ou de uma mancha molhada. Vai ver várias vezes hoje. O que acontece?", "he": "תציירו בגיר קו מסביב לשלולית או לכתם רטוב. תבדקו כמה פעמים היום. מה קורה?"},
+ "dinner": {"en": "Where do you think the water in your glass was a year ago?", "pt": "Onde achas que estava a água do teu copo há um ano?", "he": "איפה לדעתכם היו המים שבכוס שלכם לפני שנה?"}
+},
+{
+ "id": "interest", "schema": 1, "n": 52, "cat": "money", "emoji": "🌱",
+ "title": {"en": "Money that grows", "pt": "Dinheiro que cresce", "he": "כסף שגדל"},
+ "idea": {"en": "If you keep money in a bank, it can pay you a little extra. Then the extra earns extra too.", "pt": "Se guardares dinheiro num banco, ele pode pagar-te um bocadinho a mais. E depois esse bocadinho também rende.", "he": "אם שומרים כסף בבנק, הוא יכול לשלם לנו עוד קצת. ואז גם התוספת מרוויחה תוספת."},
+ "hook": {"en": "Why would a bank give you extra money just for keeping yours there?", "pt": "Porque é que um banco te dava dinheiro extra só por guardares lá o teu?", "he": "למה בנק ייתן לכם עוד כסף רק בגלל שאתם שומרים אצלו את שלכם?"},
+ "options": [
+  {"en": "Because banks are kind", "pt": "Porque os bancos são simpáticos", "he": "כי בנקים נחמדים"},
+  {"en": "The bank lends it to others", "pt": "O banco empresta-o a outros", "he": "הבנק מלווה אותו לאחרים"},
+  {"en": "It's a mistake", "pt": "É um engano", "he": "זו טעות"}],
+ "answer": 1,
+ "story": [
+  {"scene": "🪙 🏦", "mood": "curious", "say": {"en": "Lumi put 100 euros in the bank. 'We'll pay you a little each year,' said the bank, 'because we lend your money to people who need it.'", "pt": "O Lumi pôs 100 euros no banco. 'Pagamos-te um bocadinho todos os anos', disse o banco, 'porque emprestamos o teu dinheiro a pessoas que precisam.'", "he": "לומי שם 100 יורו בבנק. 'נשלם לך קצת כל שנה,' אמר הבנק, 'כי אנחנו מלווים את הכסף שלך לאנשים שצריכים אותו.'"}},
+  {"scene": "🌱 ➡️ 🌿", "mood": "think", "say": {"en": "After one year, he had a little more. After two years, the extra was earning extra too, like a plant growing new leaves.", "pt": "Ao fim de um ano, tinha um bocadinho mais. Ao fim de dois anos, o extra também estava a render, como uma planta a ganhar folhas novas.", "he": "אחרי שנה היה לו קצת יותר. אחרי שנתיים, גם התוספת הרוויחה תוספת, כמו צמח שמצמיח עלים חדשים."}},
+  {"scene": "🌳 🪙", "mood": "wow", "say": {"en": "Grandpa said: 'The longer you wait, the faster it grows.' Time was the secret ingredient.", "pt": "O avô disse: 'Quanto mais tempo esperas, mais depressa cresce.' O tempo era o ingrediente secreto.", "he": "סבא אמר: 'ככל שמחכים יותר, זה גדל מהר יותר.' הזמן היה המרכיב הסודי."}}],
+ "reveal": {"en": "The extra money is called interest. When interest earns more interest, it's called compound interest. It also works the other way: if you borrow money, you pay interest. So saving early helps, and borrowing costs.", "pt": "O dinheiro extra chama-se juro. Quando os juros rendem mais juros, chamam-se juros compostos. Também funciona ao contrário: se pedires dinheiro emprestado, pagas juros. Por isso, poupar cedo ajuda, e pedir emprestado custa.", "he": "הכסף הנוסף נקרא ריבית. כשריבית מרוויחה עוד ריבית, קוראים לזה ריבית דריבית. זה עובד גם הפוך: אם לוקחים כסף בהלוואה, משלמים ריבית. אז לחסוך מוקדם עוזר, ולהלוות עולה כסף."},
+ "mission": {"en": "Plant a seed in a cup and watch it this week. Talk about how money can grow slowly, like a plant.", "pt": "Planta uma semente num copo e vai vendo esta semana. Conversem sobre como o dinheiro pode crescer devagar, como uma planta.", "he": "תשתלו זרע בכוס ותסתכלו עליו השבוע. תדברו על איך כסף יכול לגדול לאט, כמו צמח."},
+ "dinner": {"en": "Ask a grown up: what is a bank, and what does it do with our money?", "pt": "Pergunta a um adulto: o que é um banco e o que faz ele com o nosso dinheiro?", "he": "תשאלו מבוגר: מה זה בנק, ומה הוא עושה עם הכסף שלנו?"}
+},
+{
+ "id": "kindness-spreads", "schema": 1, "n": 53, "cat": "people", "emoji": "😊",
+ "title": {"en": "Kindness spreads", "pt": "A gentileza espalha-se", "he": "טוב לב מתפשט"},
+ "idea": {"en": "Kind actions often get passed on. One small kindness can travel from person to person.", "pt": "Os gestos simpáticos passam muitas vezes de pessoa em pessoa. Uma pequena gentileza pode viajar longe.", "he": "מעשים טובים עוברים הלאה הרבה פעמים. מעשה טוב קטן אחד יכול לעבור מאדם לאדם."},
+ "hook": {"en": "Someone smiles at you. What do you usually do?", "pt": "Alguém te sorri. O que costumas fazer?", "he": "מישהו מחייך אליכם. מה אתם בדרך כלל עושים?"},
+ "options": [
+  {"en": "Smile back", "pt": "Sorrio também", "he": "מחייכים בחזרה"},
+  {"en": "Look away", "pt": "Olho para o lado", "he": "מסתכלים הצידה"},
+  {"en": "Nothing", "pt": "Nada", "he": "כלום"}],
+ "answer": null,
+ "story": [
+  {"scene": "🚪 🙂", "mood": "happy", "say": {"en": "In the morning, a neighbour held the door open for Lumi and smiled. Lumi felt warm inside.", "pt": "De manhã, um vizinho segurou a porta ao Lumi e sorriu. O Lumi sentiu um calorzinho cá dentro.", "he": "בבוקר שכן החזיק ללומי את הדלת וחייך. ללומי נהיה חם בלב."}},
+  {"scene": "✏️ 🤝", "mood": "curious", "say": {"en": "At school, Lumi lent his pencil to a girl who forgot hers. Later, she helped a younger kid tie his shoes.", "pt": "Na escola, o Lumi emprestou o lápis a uma menina que se tinha esquecido do dela. Mais tarde, ela ajudou um miúdo mais novo a apertar os sapatos.", "he": "בבית הספר לומי השאיל עיפרון לילדה ששכחה את שלה. אחר כך היא עזרה לילד קטן לקשור שרוכים."}},
+  {"scene": "🙂➡️🙂➡️🙂", "mood": "wow", "say": {"en": "And that kid shared his snack at lunch. One smile at a door had travelled all the way through the day!", "pt": "E esse miúdo partilhou o lanche ao almoço. Um sorriso numa porta tinha viajado o dia inteiro!", "he": "והילד הזה חילק את החטיף שלו בהפסקה. חיוך אחד ליד דלת עבר לאורך כל היום!"}}],
+ "reveal": {"en": "Researchers found that when people see or receive kindness, they are more likely to be kind to someone else. You can't see it travel, but it does. You can start a chain today.", "pt": "Os investigadores descobriram que, quando as pessoas veem ou recebem gentileza, ficam mais propensas a ser gentis com outra pessoa. Não se vê a viajar, mas viaja. Podes começar uma corrente hoje.", "he": "חוקרים גילו שכשאנשים רואים או מקבלים טוב לב, יש יותר סיכוי שהם יהיו טובים למישהו אחר. אי אפשר לראות את זה עובר, אבל זה עובר. אתם יכולים להתחיל שרשרת היום."},
+ "mission": {"en": "Do three small kind things today. Watch if anyone passes kindness on.", "pt": "Faz hoje três pequenas gentilezas. Vê se alguém passa a gentileza adiante.", "he": "תעשו היום שלושה מעשים טובים קטנים. תסתכלו אם מישהו מעביר את זה הלאה."},
+ "dinner": {"en": "What's the kindest thing a stranger ever did for you?", "pt": "Qual foi a coisa mais simpática que um desconhecido já te fez?", "he": "מה הדבר הכי נחמד שאדם זר עשה לכם פעם?"}
+},
+{
+ "id": "seeds-travel", "schema": 1, "n": 54, "cat": "nature", "emoji": "🌰",
+ "title": {"en": "Seeds on a journey", "pt": "Sementes em viagem", "he": "זרעים במסע"},
+ "idea": {"en": "Plants can't walk, so their seeds travel by wind, water, or by hitching a ride on animals.", "pt": "As plantas não andam, por isso as sementes viajam com o vento, com a água ou à boleia dos animais.", "he": "צמחים לא יכולים ללכת, אז הזרעים שלהם נוסעים עם הרוח, עם המים, או בטרמפ על בעלי חיים."},
+ "hook": {"en": "A plant can't move. How can its babies grow far away from it?", "pt": "Uma planta não se mexe. Como podem os filhos dela crescer longe?", "he": "צמח לא זז. איך הצאצאים שלו יכולים לגדול רחוק ממנו?"},
+ "options": [
+  {"en": "Their seeds travel", "pt": "As sementes viajam", "he": "הזרעים שלהם נוסעים"},
+  {"en": "They can't", "pt": "Não podem", "he": "הם לא יכולים"},
+  {"en": "The roots walk", "pt": "As raízes andam", "he": "השורשים הולכים"}],
+ "answer": 0,
+ "story": [
+  {"scene": "🌼 🌬️", "mood": "happy", "say": {"en": "Lumi blew on a fluffy dandelion. Hundreds of little seeds with tiny parachutes floated away on the wind.", "pt": "O Lumi soprou um dente-de-leão fofo. Centenas de sementinhas com paraquedas minúsculos voaram com o vento.", "he": "לומי נשף על שן ארי רכה. מאות זרעים קטנים עם מצנחים זעירים עפו ברוח."}},
+  {"scene": "🐕 🌰", "mood": "curious", "say": {"en": "After a walk, his dog was covered in prickly little balls. They were seeds with hooks, hitching a ride!", "pt": "Depois de um passeio, o cão estava cheio de bolinhas picantes. Eram sementes com ganchos, à boleia!", "he": "אחרי טיול, הכלב שלו היה מכוסה בכדורים קטנים ודוקרניים. אלה היו זרעים עם ווים, שתפסו טרמפ!"}},
+  {"scene": "🥥 🌊 🏝️", "mood": "wow", "say": {"en": "And a coconut can float across the sea for weeks, land on a new beach and grow into a palm tree!", "pt": "E um coco consegue boiar no mar durante semanas, chegar a uma praia nova e transformar-se numa palmeira!", "he": "וקוקוס יכול לצוף בים שבועות, להגיע לחוף חדש ולגדול לעץ דקל!"}}],
+ "reveal": {"en": "Seeds spread so new plants don't crowd their parents. Birds even eat fruit and drop the seeds far away. An engineer once looked at the hooky seeds stuck to his dog, and invented Velcro!", "pt": "As sementes espalham-se para as plantas novas não ficarem apertadas ao pé das mães. Os pássaros até comem fruta e largam as sementes longe. Um engenheiro olhou um dia para as sementes com ganchos presas ao cão e inventou o velcro!", "he": "זרעים מתפזרים כדי שהצמחים החדשים לא יצטופפו ליד ההורים. ציפורים אפילו אוכלות פירות ומפילות את הזרעים רחוק. מהנדס אחד הסתכל פעם על זרעים עם ווים שנדבקו לכלב שלו, והמציא את הסקוטש!"},
+ "mission": {"en": "Go outside and find three seeds. Guess how each one travels: wind, water, or animals?", "pt": "Vai lá fora e encontra três sementes. Adivinha como viaja cada uma: vento, água ou animais?", "he": "צאו החוצה ומצאו שלושה זרעים. תנחשו איך כל אחד נוסע: רוח, מים או בעלי חיים?"},
+ "dinner": {"en": "Which fruits on our table have seeds? How many can you count?", "pt": "Que frutos na nossa mesa têm sementes? Quantas consegues contar?", "he": "לאילו פירות על השולחן יש זרעים? כמה אתם מצליחים לספור?"}
+},
+{
+ "id": "ask-why", "schema": 1, "n": 55, "cat": "thinking", "emoji": "❓",
+ "title": {"en": "Ask why, and why again", "pt": "Pergunta porquê, e outra vez porquê", "he": "לשאול למה, ושוב למה"},
+ "idea": {"en": "Asking 'why?' several times helps you dig down to the real reason behind a problem.", "pt": "Perguntar 'porquê?' várias vezes ajuda a chegar à verdadeira razão de um problema.", "he": "לשאול 'למה?' כמה פעמים עוזר לחפור עד הסיבה האמיתית של בעיה."},
+ "hook": {"en": "Lumi was late for school. Is 'I woke up late' the real reason?", "pt": "O Lumi chegou atrasado à escola. 'Acordei tarde' é a verdadeira razão?", "he": "לומי איחר לבית הספר. 'קמתי מאוחר' זאת הסיבה האמיתית?"},
+ "options": [
+  {"en": "Yes, that's it", "pt": "Sim, é isso", "he": "כן, זהו"},
+  {"en": "Maybe there's a deeper reason", "pt": "Talvez haja uma razão mais funda", "he": "אולי יש סיבה עמוקה יותר"}],
+ "answer": 1,
+ "story": [
+  {"scene": "⏰ 🏃", "mood": "wow", "say": {"en": "Lumi ran into class late again. 'Why?' asked his teacher. 'I woke up late.' 'And why did you wake up late?'", "pt": "O Lumi entrou na sala atrasado outra vez. 'Porquê?', perguntou a professora. 'Acordei tarde.' 'E porque é que acordaste tarde?'", "he": "לומי נכנס שוב באיחור לכיתה. 'למה?' שאלה המורה. 'קמתי מאוחר.' 'ולמה קמת מאוחר?'"}},
+  {"scene": "🌙 📺", "mood": "think", "say": {"en": "'I went to bed late.' 'Why?' 'I was watching videos.' 'Why?' 'Because the tablet is in my room...'", "pt": "'Fui deitar-me tarde.' 'Porquê?' 'Estava a ver vídeos.' 'Porquê?' 'Porque o tablet está no meu quarto...'", "he": "'הלכתי לישון מאוחר.' 'למה?' 'ראיתי סרטונים.' 'למה?' 'כי הטאבלט בחדר שלי...'"}},
+  {"scene": "📱 ➡️ 🛋️", "mood": "happy", "say": {"en": "Aha! The real fix wasn't a louder alarm. It was keeping the tablet in the living room at night. No more late mornings!", "pt": "Aha! A verdadeira solução não era um despertador mais alto. Era deixar o tablet na sala à noite. Nunca mais chegou tarde!", "he": "אהה! הפתרון האמיתי לא היה שעון מעורר חזק יותר. הוא היה להשאיר את הטאבלט בסלון בלילה. נגמרו האיחורים!"}}],
+ "reveal": {"en": "The first answer is often just the top of the problem. Asking 'why?' again and again, about five times, helps you find the root. Then you can fix the cause, not just the result.", "pt": "A primeira resposta é muitas vezes só a ponta do problema. Perguntar 'porquê?' outra vez e outra, umas cinco vezes, ajuda a encontrar a raiz. Assim podes resolver a causa, e não só o resultado.", "he": "התשובה הראשונה היא הרבה פעמים רק הקצה של הבעיה. לשאול 'למה?' שוב ושוב, בערך חמש פעמים, עוזר למצוא את השורש. ואז אפשר לתקן את הסיבה, ולא רק את התוצאה."},
+ "mission": {"en": "Pick a small problem at home, like toys always on the floor. Ask 'why?' five times. What is the root?", "pt": "Escolhe um pequeno problema em casa, como os brinquedos sempre no chão. Pergunta 'porquê?' cinco vezes. Qual é a raiz?", "he": "תבחרו בעיה קטנה בבית, כמו צעצועים שתמיד על הרצפה. תשאלו 'למה?' חמש פעמים. מה השורש?"},
+ "dinner": {"en": "Play the why game: one person says a fact, everyone else keeps asking why. How deep can you go?", "pt": "Joguem ao jogo do porquê: uma pessoa diz um facto e os outros vão perguntando porquê. Até onde conseguem ir?", "he": "תשחקו במשחק הלמה: אחד אומר עובדה, וכל השאר שואלים למה. כמה עמוק תגיעו?"}
+},
+{
+ "id": "baby-bones", "schema": 1, "n": 56, "cat": "body", "emoji": "🦴",
+ "title": {"en": "Bones that join", "pt": "Ossos que se juntam", "he": "עצמות שמתחברות"},
+ "idea": {"en": "Babies are born with about 300 bones. As they grow, some join together, so adults have 206.", "pt": "Os bebés nascem com cerca de 300 ossos. Ao crescerem, alguns juntam-se, por isso os adultos têm 206.", "he": "תינוקות נולדים עם בערך 300 עצמות. כשהם גדלים, חלק מהן מתחברות, ולכן למבוגרים יש 206."},
+ "hook": {"en": "Who has more bones: a baby or a grown up?", "pt": "Quem tem mais ossos: um bebé ou um adulto?", "he": "למי יש יותר עצמות: לתינוק או למבוגר?"},
+ "options": [
+  {"en": "The grown up, they're bigger", "pt": "O adulto, é maior", "he": "למבוגר, הוא גדול יותר"},
+  {"en": "The baby", "pt": "O bebé", "he": "לתינוק"},
+  {"en": "The same", "pt": "Têm os mesmos", "he": "אותו מספר"}],
+ "answer": 1,
+ "story": [
+  {"scene": "👶 🦴", "mood": "wow", "say": {"en": "Lumi's baby cousin was so small. 'She must have fewer bones than me,' said Lumi. The doctor laughed: 'Actually, she has more!'", "pt": "A prima bebé do Lumi era tão pequenina. 'Deve ter menos ossos do que eu', disse o Lumi. A médica riu-se: 'Na verdade, tem mais!'", "he": "בת הדודה התינוקת של לומי הייתה כל כך קטנה. 'בטח יש לה פחות עצמות ממני,' אמר לומי. הרופאה צחקה: 'בעצם, יש לה יותר!'"}},
+  {"scene": "🧩 🦴", "mood": "curious", "say": {"en": "'A baby's skull is made of soft pieces with gaps. That helps when she's born, and gives her brain room to grow.'", "pt": "'O crânio de um bebé é feito de peças moles com espaços entre elas. Isso ajuda quando nasce e dá espaço ao cérebro para crescer.'", "he": "'הגולגולת של תינוק עשויה מחלקים רכים עם רווחים. זה עוזר כשהוא נולד, ונותן למוח מקום לגדול.'"}},
+  {"scene": "🧒 ➡️ 🧑", "mood": "think", "say": {"en": "'As children grow, many small bones slowly join into bigger, stronger ones. Your bones are still growing right now!'", "pt": "'Enquanto as crianças crescem, muitos ossos pequenos juntam-se devagarinho em ossos maiores e mais fortes. Os teus ossos ainda estão a crescer agora mesmo!'", "he": "'כשילדים גדלים, הרבה עצמות קטנות מתחברות לאט לעצמות גדולות וחזקות יותר. העצמות שלכם גדלות ממש עכשיו!'"}}],
+ "reveal": {"en": "More than half of an adult's bones are in the hands and feet. The smallest bone is in your ear, smaller than a grain of rice. Bones are alive: they grow and can even repair themselves when they break.", "pt": "Mais de metade dos ossos de um adulto estão nas mãos e nos pés. O osso mais pequeno está no ouvido e é mais pequeno do que um grão de arroz. Os ossos estão vivos: crescem e até se conseguem reparar quando partem.", "he": "יותר מחצי מהעצמות של מבוגר נמצאות בידיים וברגליים. העצם הכי קטנה נמצאת באוזן, והיא קטנה יותר מגרגר אורז. עצמות הן חיות: הן גדלות ואפילו מתקנות את עצמן כשהן נשברות."},
+ "mission": {"en": "Feel the bones in your hand. How many can you find just in one finger?", "pt": "Apalpa os ossos da tua mão. Quantos consegues encontrar só num dedo?", "he": "תמששו את העצמות ביד. כמה אתם מוצאים רק באצבע אחת?"},
+ "dinner": {"en": "Which foods help make your bones strong?", "pt": "Que comidas ajudam a tornar os ossos fortes?", "he": "אילו מאכלים עוזרים לעצמות להיות חזקות?"}
+},
+{
+ "id": "doubling", "schema": 1, "n": 57, "cat": "math", "emoji": "✖️",
+ "title": {"en": "The power of doubling", "pt": "O poder de duplicar", "he": "הכוח של הכפלה"},
+ "idea": {"en": "When something doubles again and again, it starts small but grows unbelievably fast.", "pt": "Quando uma coisa duplica vezes sem conta, começa pequena mas cresce incrivelmente depressa.", "he": "כשמשהו מכפיל את עצמו שוב ושוב, הוא מתחיל קטן אבל גדל מהר בצורה מדהימה."},
+ "hook": {"en": "Choose: 1,000 euros today, or 1 cent that doubles every day for 30 days. Which is more?", "pt": "Escolhe: 1000 euros hoje, ou 1 cêntimo que duplica todos os dias durante 30 dias. O que é mais?", "he": "תבחרו: 1,000 יורו היום, או סנט אחד שמוכפל כל יום במשך 30 יום. מה יותר?"},
+ "options": [
+  {"en": "1,000 euros, of course", "pt": "1000 euros, claro", "he": "1,000 יורו, ברור"},
+  {"en": "The doubling cent", "pt": "O cêntimo que duplica", "he": "הסנט שמוכפל"}],
+ "answer": 1,
+ "story": [
+  {"scene": "🪙 ➡️ 🪙🪙", "mood": "think", "say": {"en": "Lumi chose the cent, just to see. Day 1: one cent. Day 2: two cents. Day 3: four cents. 'This is terrible,' he said.", "pt": "O Lumi escolheu o cêntimo, só para ver. Dia 1: um cêntimo. Dia 2: dois cêntimos. Dia 3: quatro cêntimos. 'Isto é péssimo', disse ele.", "he": "לומי בחר בסנט, רק כדי לראות. יום 1: סנט אחד. יום 2: שני סנטים. יום 3: ארבעה סנטים. 'זה נורא,' הוא אמר."}},
+  {"scene": "📅 💶", "mood": "curious", "say": {"en": "After two weeks: about 80 euros. After three weeks: more than 10,000 euros! Now he was paying attention.", "pt": "Ao fim de duas semanas: cerca de 80 euros. Ao fim de três semanas: mais de 10 000 euros! Agora estava atento.", "he": "אחרי שבועיים: בערך 80 יורו. אחרי שלושה שבועות: יותר מ-10,000 יורו! עכשיו הוא שם לב."}},
+  {"scene": "💰 🤯", "mood": "wow", "say": {"en": "On day 30, that single day's coins were worth more than 5 million euros! Doubling starts slowly, then explodes.", "pt": "No dia 30, só as moedas desse dia valiam mais de 5 milhões de euros! Duplicar começa devagar e depois explode.", "he": "ביום ה-30, רק המטבעות של אותו יום היו שווים יותר מ-5 מיליון יורו! הכפלה מתחילה לאט, ואז מתפוצצת."}}],
+ "reveal": {"en": "Doubling is sneaky: for a long time it looks tiny, then suddenly it's huge. It happens in nature too: some bacteria can double every 20 minutes. Fold a paper in half again and again and it gets thick very fast.", "pt": "Duplicar é traiçoeiro: durante muito tempo parece pouquinho, e de repente é enorme. Também acontece na natureza: algumas bactérias conseguem duplicar a cada 20 minutos. Dobra um papel ao meio vezes seguidas e ele fica grosso muito depressa.", "he": "הכפלה היא ערמומית: הרבה זמן היא נראית קטנה, ופתאום היא ענקית. זה קורה גם בטבע: יש חיידקים שיכולים להכפיל את עצמם כל 20 דקות. אם מקפלים דף לחצי שוב ושוב, הוא נהיה עבה מהר מאוד."},
+ "mission": {"en": "Fold a sheet of paper in half as many times as you can. How many folds before you get stuck? Count the layers.", "pt": "Dobra uma folha de papel ao meio as vezes que conseguires. Quantas dobras até já não conseguires? Conta as camadas.", "he": "תקפלו דף נייר לחצי כמה שיותר פעמים. כמה קיפולים עד שאי אפשר? תספרו את השכבות."},
+ "dinner": {"en": "If one person tells two friends a secret, and each tells two more, how fast does everyone know?", "pt": "Se uma pessoa conta um segredo a dois amigos, e cada um conta a mais dois, quão depressa fica toda a gente a saber?", "he": "אם אדם אחד מספר סוד לשני חברים, וכל אחד מספר לעוד שניים, כמה מהר כולם יודעים?"}
+},
+{
+ "id": "happy-accidents", "schema": 1, "n": 58, "cat": "creativity", "emoji": "🟨",
+ "title": {"en": "Happy accidents", "pt": "Acidentes felizes", "he": "תאונות משמחות"},
+ "idea": {"en": "Some great inventions began as mistakes. Curious people ask: what else could this be good for?", "pt": "Algumas grandes invenções começaram por ser erros. As pessoas curiosas perguntam: para que mais pode isto servir?", "he": "כמה המצאות גדולות התחילו כטעויות. אנשים סקרנים שואלים: למה עוד זה יכול להיות טוב?"},
+ "hook": {"en": "A scientist tried to make a super strong glue, but made a weak one instead. Was it useless?", "pt": "Um cientista tentou fazer uma cola superforte, mas saiu-lhe uma cola fraca. Não servia para nada?", "he": "מדען ניסה להמציא דבק חזק במיוחד, אבל יצא לו דבק חלש. זה היה חסר תועלת?"},
+ "options": [
+  {"en": "Yes, throw it away", "pt": "Sim, ia para o lixo", "he": "כן, לזרוק"},
+  {"en": "No, it became something famous", "pt": "Não, tornou-se uma coisa famosa", "he": "לא, זה הפך למשהו מפורסם"}],
+ "answer": 1,
+ "story": [
+  {"scene": "🧪 😕", "mood": "think", "say": {"en": "A scientist wanted a glue that held everything forever. But his glue was weak. Things stuck, then peeled off easily. Oops.", "pt": "Um cientista queria uma cola que segurasse tudo para sempre. Mas a cola dele era fraca. As coisas colavam e depois descolavam-se facilmente. Ups.", "he": "מדען רצה דבק שמחזיק הכול לתמיד. אבל הדבק שלו היה חלש. דברים נדבקו, ואז התקלפו בקלות. אופס."}},
+  {"scene": "📖 🎶 📄", "mood": "curious", "say": {"en": "Years later, his friend sang in a choir. His paper bookmarks kept falling out of his songbook. Then he remembered the weak glue!", "pt": "Anos depois, um colega cantava num coro. Os marcadores de papel caíam sempre do livro de canções. Então lembrou-se da cola fraca!", "he": "שנים אחר כך, חבר שלו שר במקהלה. הסימניות מנייר כל הזמן נפלו מספר השירים שלו. ואז הוא נזכר בדבק החלש!"}},
+  {"scene": "🟨🟨🟨", "mood": "wow", "say": {"en": "Sticky bookmarks that peel off without tearing the page! Today, these little yellow sticky notes are on desks all over the world.", "pt": "Marcadores que colam e descolam sem rasgar a página! Hoje, estes papelinhos amarelos autocolantes estão em secretárias de todo o mundo.", "he": "סימניות דביקות שמתקלפות בלי לקרוע את הדף! היום, הפתקים הצהובים הדביקים האלה נמצאים על שולחנות בכל העולם."}}],
+ "reveal": {"en": "The weak glue became sticky notes. Other happy accidents gave us things like Velcro and some medicines. When something goes wrong, curious people don't just throw it away. They ask: what is this good for?", "pt": "A cola fraca deu origem aos papelinhos autocolantes. Outros acidentes felizes deram-nos coisas como o velcro e alguns medicamentos. Quando algo corre mal, as pessoas curiosas não deitam logo fora. Perguntam: para que é que isto serve?", "he": "הדבק החלש הפך לפתקים דביקים. תאונות משמחות אחרות נתנו לנו דברים כמו סקוטש וכמה תרופות. כשמשהו משתבש, אנשים סקרנים לא זורקים אותו מיד. הם שואלים: למה זה טוב?"},
+ "mission": {"en": "Make a drawing with your eyes closed. Then open them and turn your 'mistake' into a picture of something.", "pt": "Faz um desenho de olhos fechados. Depois abre-os e transforma o teu 'erro' no desenho de alguma coisa.", "he": "תציירו ציור בעיניים עצומות. אחר כך תפתחו אותן ותהפכו את ה'טעות' לציור של משהו."},
+ "dinner": {"en": "Has a mistake ever turned out well for you?", "pt": "Alguma vez um erro acabou por correr bem?", "he": "קרה פעם שטעות יצאה בסוף טובה?"}
+},
+{
+ "id": "leave-it-better", "schema": 1, "n": 59, "cat": "ethics", "emoji": "🏕️",
+ "title": {"en": "Leave it better", "pt": "Deixar melhor do que encontrámos", "he": "להשאיר טוב יותר"},
+ "idea": {"en": "Try to leave every place a little better than you found it.", "pt": "Tenta deixar cada sítio um bocadinho melhor do que o encontraste.", "he": "לנסות להשאיר כל מקום קצת יותר טוב ממה שמצאנו אותו."},
+ "hook": {"en": "At the beach, Lumi sees some rubbish that isn't his. What should he do?", "pt": "Na praia, o Lumi vê lixo que não é dele. O que deve fazer?", "he": "בים לומי רואה זבל שהוא לא שלו. מה הוא צריך לעשות?"},
+ "options": [
+  {"en": "Leave it, it's not his", "pt": "Deixá-lo, não é dele", "he": "להשאיר, זה לא שלו"},
+  {"en": "Pick some up", "pt": "Apanhar algum", "he": "לאסוף קצת"},
+  {"en": "Get angry at the people", "pt": "Ficar zangado com as pessoas", "he": "לכעוס על האנשים"}],
+ "answer": 1,
+ "story": [
+  {"scene": "🏖️ 🥤", "mood": "think", "say": {"en": "The beach was beautiful, but there was a plastic cup and some bottle caps in the sand. 'Not mine,' thought Lumi.", "pt": "A praia era linda, mas havia um copo de plástico e umas tampinhas na areia. 'Não é meu', pensou o Lumi.", "he": "החוף היה יפה, אבל היו בחול כוס פלסטיק וכמה פקקים. 'זה לא שלי,' חשב לומי."}},
+  {"scene": "🐢 🌊", "mood": "curious", "say": {"en": "Then he thought about turtles. A turtle can't tell a plastic bag from a jellyfish. It doesn't matter whose rubbish it is.", "pt": "Depois pensou nas tartarugas. Uma tartaruga não distingue um saco de plástico de uma alforreca. Não interessa de quem é o lixo.", "he": "ואז הוא חשב על צבים. צב לא יודע להבדיל בין שקית ניילון למדוזה. לא משנה של מי הזבל."}},
+  {"scene": "🛍️ ✨ 🏖️", "mood": "happy", "say": {"en": "He and his family picked up a whole bag of rubbish. The beach looked even better when they left than when they came!", "pt": "Ele e a família apanharam um saco inteiro de lixo. A praia ficou ainda mais bonita quando saíram do que quando chegaram!", "he": "הוא והמשפחה שלו אספו שקית שלמה של זבל. החוף נראה עוד יותר יפה כשהם הלכו מאשר כשהם הגיעו!"}}],
+ "reveal": {"en": "Campers have a rule: leave the campsite cleaner than you found it. It works everywhere: a park, a classroom, a friend's house. If everyone does a little, everything gets better.", "pt": "Os campistas têm uma regra: deixar o parque de campismo mais limpo do que o encontraram. Funciona em todo o lado: num parque, numa sala de aula, em casa de um amigo. Se cada um fizer um bocadinho, tudo fica melhor.", "he": "למטיילים יש כלל: להשאיר את מקום הקמפינג נקי יותר ממה שמצאו אותו. זה עובד בכל מקום: בפארק, בכיתה, בבית של חבר. אם כל אחד עושה קצת, הכול נהיה טוב יותר."},
+ "mission": {"en": "Choose one place today, like the bathroom or the garden, and make it a little better than you found it.", "pt": "Escolhe hoje um sítio, como a casa de banho ou o jardim, e deixa-o um bocadinho melhor do que o encontraste.", "he": "תבחרו היום מקום אחד, כמו האמבטיה או הגינה, ותשאירו אותו קצת יותר טוב ממה שמצאתם אותו."},
+ "dinner": {"en": "What place would you most like to make better, and how?", "pt": "Que sítio gostavas mais de melhorar, e como?", "he": "איזה מקום הכי הייתם רוצים לשפר, ואיך?"}
+},
+{
+ "id": "brave-scared", "schema": 1, "n": 60, "cat": "growth", "emoji": "🦁",
+ "title": {"en": "Brave means scared too", "pt": "Ser corajoso é ter medo na mesma", "he": "אומץ זה גם לפחד"},
+ "idea": {"en": "Being brave doesn't mean you're not scared. It means you feel scared and do it anyway.", "pt": "Ser corajoso não é não ter medo. É ter medo e fazer na mesma.", "he": "להיות אמיץ זה לא אומר שלא מפחדים. זה אומר שמפחדים ועושים בכל זאת."},
+ "hook": {"en": "Is a brave person ever scared?", "pt": "Uma pessoa corajosa alguma vez tem medo?", "he": "האם אדם אמיץ מפחד לפעמים?"},
+ "options": [
+  {"en": "Never", "pt": "Nunca", "he": "אף פעם"},
+  {"en": "Yes, often", "pt": "Sim, muitas vezes", "he": "כן, הרבה פעמים"}],
+ "answer": 1,
+ "story": [
+  {"scene": "🏊 😨", "mood": "think", "say": {"en": "Lumi stood at the edge of the deep end. His legs shook. Everyone else had jumped. 'I'm not brave,' he whispered.", "pt": "O Lumi estava na borda da parte funda da piscina. Tremiam-lhe as pernas. Todos os outros já tinham saltado. 'Não sou corajoso', sussurrou.", "he": "לומי עמד על שפת החלק העמוק של הבריכה. הרגליים שלו רעדו. כל השאר כבר קפצו. 'אני לא אמיץ,' הוא לחש."}},
+  {"scene": "🧑‍🚒 💬", "mood": "curious", "say": {"en": "The lifeguard knelt down: 'Do you know firefighters get scared too? Brave is not 'no fear'. Brave is: scared, and one step anyway.'", "pt": "O nadador-salvador baixou-se: 'Sabias que os bombeiros também têm medo? Coragem não é 'não ter medo'. Coragem é: ter medo e dar um passo na mesma.'", "he": "המציל כרע לידו: 'אתה יודע שגם כבאים מפחדים? אומץ זה לא 'בלי פחד'. אומץ זה: לפחד, ובכל זאת לעשות צעד אחד.'"}},
+  {"scene": "💦 🎉", "mood": "happy", "say": {"en": "Lumi held his nose, counted to three, and jumped. Splash! He came up laughing. He had been scared, and he did it.", "pt": "O Lumi tapou o nariz, contou até três e saltou. Chape! Veio ao de cima a rir-se. Teve medo, e fez na mesma.", "he": "לומי סתם את האף, ספר עד שלוש וקפץ. שפריץ! הוא עלה למעלה צוחק. הוא פחד, והוא עשה את זה."}}],
+ "reveal": {"en": "Fear is your body trying to protect you, and it's normal. Courage is choosing to act even when you feel it. Small brave steps make the next ones easier. Of course, if something is really dangerous, listening to fear is smart!", "pt": "O medo é o corpo a tentar proteger-te, e é normal. Coragem é escolher agir mesmo a senti-lo. Pequenos passos corajosos tornam os seguintes mais fáceis. Claro que, se uma coisa for mesmo perigosa, ouvir o medo é esperto!", "he": "פחד זה הגוף שמנסה לשמור עלינו, וזה נורמלי. אומץ זה לבחור לפעול גם כשמרגישים אותו. צעדים קטנים של אומץ עושים את הבאים קלים יותר. כמובן, אם משהו באמת מסוכן, חכם להקשיב לפחד!"},
+ "mission": {"en": "Do one small thing today that makes you a little nervous, like asking a question in class or trying a new food.", "pt": "Faz hoje uma coisa pequena que te deixe um bocadinho nervoso, como fazer uma pergunta na aula ou provar uma comida nova.", "he": "תעשו היום דבר קטן אחד שקצת מלחיץ אתכם, כמו לשאול שאלה בכיתה או לטעום אוכל חדש."},
+ "dinner": {"en": "Grown ups: tell about a time you were scared and did it anyway.", "pt": "Adultos: contem uma vez em que tiveram medo e fizeram na mesma.", "he": "מבוגרים: ספרו על פעם שפחדתם ועשיתם בכל זאת."}
+}
+]

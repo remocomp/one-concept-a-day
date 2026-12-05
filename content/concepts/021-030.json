@@ -1,0 +1,181 @@
+[
+{
+ "id": "sound-shakes", "schema": 1, "n": 21, "cat": "science", "emoji": "🥁",
+ "title": {"en": "Sound is a shake", "pt": "O som é uma vibração", "he": "צליל הוא רעד"},
+ "idea": {"en": "Every sound is made by something shaking very fast. The shaking travels through the air to your ears.", "pt": "Todos os sons são feitos por alguma coisa a tremer muito depressa. Essa vibração viaja pelo ar até aos teus ouvidos.", "he": "כל צליל נוצר ממשהו שרועד מהר מאוד. הרעד עובר באוויר עד האוזניים שלנו."},
+ "hook": {"en": "Put your hand gently on your throat and hum. What do you feel?", "pt": "Põe a mão devagarinho no pescoço e cantarola. O que sentes?", "he": "תשימו יד בעדינות על הגרון ותזמזמו. מה אתם מרגישים?"},
+ "options": [
+  {"en": "Nothing", "pt": "Nada", "he": "כלום"},
+  {"en": "A buzzing shake", "pt": "Uma vibração a zumbir", "he": "רטט מזמזם"},
+  {"en": "It gets hot", "pt": "Fica quente", "he": "חם"}],
+ "answer": 1,
+ "story": [
+  {"scene": "📏 🪵", "mood": "curious", "say": {"en": "Lumi held a ruler on the edge of the table and flicked the end. Boinggg! It wobbled up and down, and it made a sound.", "pt": "O Lumi segurou uma régua na ponta da mesa e deu-lhe um piparote. Boinggg! Abanou para cima e para baixo e fez um som.", "he": "לומי החזיק סרגל על קצה השולחן ונתן מכה קטנה לקצה. בוינגגג! הוא רעד למעלה ולמטה, ועשה צליל."}},
+  {"scene": "🥁 🍚", "mood": "wow", "say": {"en": "Then he put rice on a drum and hit it. The rice jumped and danced! The drum skin was shaking.", "pt": "Depois pôs arroz em cima de um tambor e bateu. O arroz saltou e dançou! A pele do tambor estava a vibrar.", "he": "אחר כך הוא שם אורז על תוף ודפק. האורז קפץ ורקד! העור של התוף רעד."}},
+  {"scene": "🌬️ 👂", "mood": "think", "say": {"en": "The shaking pushes the air, the air pushes more air, all the way to your ear. Your ear feels it and your brain says: a sound!", "pt": "A vibração empurra o ar, o ar empurra mais ar, até chegar ao teu ouvido. O ouvido sente-a e o cérebro diz: um som!", "he": "הרעד דוחף את האוויר, האוויר דוחף עוד אוויר, עד האוזן. האוזן מרגישה את זה והמוח אומר: צליל!"}}],
+ "reveal": {"en": "When you talk, two small folds in your throat shake very fast. Fast shakes make high sounds, slow shakes make low sounds. In space there is no air, so there is no sound at all!", "pt": "Quando falas, duas pregas pequeninas no pescoço vibram muito depressa. Vibrações rápidas fazem sons agudos, vibrações lentas fazem sons graves. No espaço não há ar, por isso não há som nenhum!", "he": "כשמדברים, שני קפלים קטנים בגרון רועדים מהר מאוד. רעד מהיר עושה צליל גבוה, רעד איטי עושה צליל נמוך. בחלל אין אוויר, אז אין שם בכלל צלילים!"},
+ "mission": {"en": "Stretch a rubber band over an open box. Pluck it. Then pull it tighter and pluck again. Does the sound go higher or lower?", "pt": "Estica um elástico por cima de uma caixa aberta. Toca-lhe com o dedo. Depois estica-o mais e toca outra vez. O som fica mais agudo ou mais grave?", "he": "תמתחו גומייה מעל קופסה פתוחה. תפרטו עליה. אחר כך תמתחו חזק יותר ותפרטו שוב. הצליל עולה או יורד?"},
+ "dinner": {"en": "What is the quietest sound you can hear right now?", "pt": "Qual é o som mais baixinho que consegues ouvir agora?", "he": "מה הצליל הכי שקט שאתם שומעים עכשיו?"}
+},
+{
+ "id": "saving", "schema": 1, "n": 22, "cat": "money", "emoji": "🐷",
+ "title": {"en": "Saving for later", "pt": "Poupar para depois", "he": "לחסוך לאחר כך"},
+ "idea": {"en": "Saving means keeping some money now, so you can buy something bigger later.", "pt": "Poupar é guardar algum dinheiro agora para poderes comprar uma coisa maior depois.", "he": "לחסוך זה לשמור קצת כסף עכשיו, כדי לקנות משהו גדול יותר אחר כך."},
+ "hook": {"en": "Lumi gets 1 euro a week. He wants a ball that costs 10 euros. What can he do?", "pt": "O Lumi recebe 1 euro por semana. Quer uma bola que custa 10 euros. O que pode fazer?", "he": "לומי מקבל 1 יורו כל שבוע. הוא רוצה כדור שעולה 10 יורו. מה הוא יכול לעשות?"},
+ "options": [
+  {"en": "Give up on the ball", "pt": "Desistir da bola", "he": "לוותר על הכדור"},
+  {"en": "Save for 10 weeks", "pt": "Poupar durante 10 semanas", "he": "לחסוך 10 שבועות"},
+  {"en": "Spend it on sweets", "pt": "Gastar em gomas", "he": "לבזבז על ממתקים"}],
+ "answer": 1,
+ "story": [
+  {"scene": "🍬 ⚽", "mood": "think", "say": {"en": "Every Saturday, Lumi spent his euro on sweets. They were gone in five minutes. And the ball stayed in the shop.", "pt": "Todos os sábados, o Lumi gastava o euro em gomas. Acabavam em cinco minutos. E a bola continuava na loja.", "he": "כל שבת לומי בזבז את היורו שלו על ממתקים. הם נגמרו בחמש דקות. והכדור נשאר בחנות."}},
+  {"scene": "🫙 🪙🪙🪙", "mood": "curious", "say": {"en": "So he found a jar and drew a ball on it. Each week, the coin went into the jar. Clink! He could see it growing.", "pt": "Então arranjou um frasco e desenhou-lhe uma bola. Todas as semanas, a moeda ia para o frasco. Tlim! Via-o a encher.", "he": "אז הוא מצא צנצנת וצייר עליה כדור. כל שבוע, המטבע נכנס לצנצנת. קלינג! הוא ראה אותה מתמלאת."}},
+  {"scene": "⚽ 😄", "mood": "happy", "say": {"en": "After ten weeks, he poured out ten coins and bought the ball. It felt better than all those sweets together!", "pt": "Ao fim de dez semanas, despejou as dez moedas e comprou a bola. Soube melhor do que todas aquelas gomas juntas!", "he": "אחרי עשרה שבועות הוא שפך עשרה מטבעות וקנה את הכדור. זה הרגיש יותר טוב מכל הממתקים ביחד!"}}],
+ "reveal": {"en": "Saving is choosing a bigger happy later over a small happy now. A clear goal, like a picture on the jar, makes waiting easier. Grown ups save for holidays, houses and surprises too.", "pt": "Poupar é escolher uma alegria maior depois em vez de uma alegria pequena agora. Um objetivo claro, como um desenho no frasco, ajuda a esperar. Os adultos também poupam para férias, casas e surpresas.", "he": "לחסוך זה לבחור בשמחה גדולה אחר כך במקום שמחה קטנה עכשיו. מטרה ברורה, כמו ציור על הצנצנת, עוזרת לחכות. גם מבוגרים חוסכים לחופשות, לבתים ולהפתעות."},
+ "mission": {"en": "Make a saving jar. Draw on it the thing you are saving for.", "pt": "Faz um frasco de poupança. Desenha nele aquilo para que estás a poupar.", "he": "תכינו צנצנת חיסכון. תציירו עליה את מה שאתם חוסכים בשבילו."},
+ "dinner": {"en": "What would you save up for, if you could choose anything?", "pt": "Para que é que poupavas, se pudesses escolher qualquer coisa?", "he": "בשביל מה הייתם חוסכים, אם הייתם יכולים לבחור כל דבר?"}
+},
+{
+ "id": "listening", "schema": 1, "n": 23, "cat": "people", "emoji": "👂",
+ "title": {"en": "Really listening", "pt": "Ouvir a sério", "he": "להקשיב באמת"},
+ "idea": {"en": "Listening well means paying attention to understand, not just waiting for your turn to talk.", "pt": "Ouvir bem é prestar atenção para perceber, e não só esperar pela tua vez de falar.", "he": "להקשיב טוב זה לשים לב כדי להבין, ולא רק לחכות לתור שלנו לדבר."},
+ "hook": {"en": "Lumi's friend is telling a story. How does Lumi show he is really listening?", "pt": "O amigo do Lumi está a contar uma história. Como mostra o Lumi que está mesmo a ouvir?", "he": "החבר של לומי מספר סיפור. איך לומי מראה שהוא באמת מקשיב?"},
+ "options": [
+  {"en": "He looks at him and asks a question", "pt": "Olha para ele e faz uma pergunta", "he": "מסתכל עליו ושואל שאלה"},
+  {"en": "He plays a game while he talks", "pt": "Joga um jogo enquanto ele fala", "he": "משחק במשחק בזמן שהוא מדבר"},
+  {"en": "He tells his own story instead", "pt": "Conta antes a sua própria história", "he": "מספר במקום זה סיפור משלו"}],
+ "answer": 0,
+ "story": [
+  {"scene": "🗣️ 🎮", "mood": "think", "say": {"en": "His friend was telling him about a dog he saw. Lumi kept playing his game and said: 'Mhm. Mhm.' His friend stopped talking.", "pt": "O amigo estava a contar-lhe sobre um cão que tinha visto. O Lumi continuou a jogar e disse: 'Hum. Hum.' O amigo calou-se.", "he": "החבר סיפר לו על כלב שהוא ראה. לומי המשיך לשחק ואמר: 'אהה. אהה.' החבר הפסיק לדבר."}},
+  {"scene": "🎮 ➡️ 👀", "mood": "curious", "say": {"en": "Lumi put the game down and looked at him. 'Sorry. What did the dog do?' His friend's eyes lit up.", "pt": "O Lumi pousou o jogo e olhou para ele. 'Desculpa. O que fez o cão?' Os olhos do amigo brilharam.", "he": "לומי הניח את המשחק והסתכל עליו. 'סליחה. מה הכלב עשה?' העיניים של החבר נדלקו."}},
+  {"scene": "🐕 😂", "mood": "happy", "say": {"en": "The dog had stolen a whole baguette from a bakery! They laughed and laughed. The story was much better when Lumi listened.", "pt": "O cão tinha roubado uma baguete inteira de uma padaria! Riram-se tanto. A história foi muito melhor quando o Lumi ouviu.", "he": "הכלב גנב באגט שלם ממאפייה! הם צחקו וצחקו. הסיפור היה הרבה יותר טוב כשלומי הקשיב."}}],
+ "reveal": {"en": "Good listeners look at the person, put other things down, and ask questions about what they heard. People feel important when someone really listens to them. It's one of the kindest things you can do.", "pt": "Quem ouve bem olha para a pessoa, pousa as outras coisas e faz perguntas sobre o que ouviu. As pessoas sentem-se importantes quando alguém as ouve a sério. É uma das coisas mais simpáticas que podes fazer.", "he": "מי שמקשיב טוב מסתכל על האדם, מניח דברים אחרים, ושואל שאלות על מה ששמע. אנשים מרגישים חשובים כשמישהו באמת מקשיב להם. זה אחד הדברים הכי נחמדים שאפשר לעשות."},
+ "mission": {"en": "Ask someone about their day. Listen without interrupting, then ask two questions about what they said.", "pt": "Pergunta a alguém como foi o dia. Ouve sem interromper e depois faz duas perguntas sobre o que disse.", "he": "תשאלו מישהו איך עבר עליו היום. תקשיבו בלי להפריע, ואז תשאלו שתי שאלות על מה שהוא סיפר."},
+ "dinner": {"en": "Everyone tells one thing from their day. The next person must repeat it before telling their own!", "pt": "Cada um conta uma coisa do seu dia. O seguinte tem de a repetir antes de contar a sua!", "he": "כל אחד מספר דבר אחד מהיום שלו. הבא בתור צריך לחזור על זה לפני שהוא מספר את שלו!"}
+},
+{
+ "id": "food-chain", "schema": 1, "n": 24, "cat": "nature", "emoji": "🦊",
+ "title": {"en": "Who eats whom", "pt": "Quem come quem", "he": "מי אוכל את מי"},
+ "idea": {"en": "Energy from the sun passes from plants to the animals that eat them, and on to the animals that eat those.", "pt": "A energia do sol passa das plantas para os animais que as comem, e depois para os animais que comem esses.", "he": "האנרגיה מהשמש עוברת מהצמחים לבעלי החיים שאוכלים אותם, והלאה לבעלי החיים שאוכלים אותם."},
+ "hook": {"en": "A fox eats a rabbit. The rabbit ate grass. Where did the grass get its energy?", "pt": "Uma raposa come um coelho. O coelho comeu erva. De onde veio a energia da erva?", "he": "שועל אוכל ארנב. הארנב אכל עשב. מאיפה העשב קיבל אנרגיה?"},
+ "options": [
+  {"en": "From the soil", "pt": "Da terra", "he": "מהאדמה"},
+  {"en": "From the sun", "pt": "Do sol", "he": "מהשמש"},
+  {"en": "From the rain", "pt": "Da chuva", "he": "מהגשם"}],
+ "answer": 1,
+ "story": [
+  {"scene": "☀️ 🌱", "mood": "curious", "say": {"en": "The sun shone on a field. The grass soaked up the light and used it to grow tall and green.", "pt": "O sol brilhava num campo. A erva absorveu a luz e usou-a para crescer alta e verde.", "he": "השמש זרחה על שדה. העשב ספג את האור והשתמש בו כדי לגדול גבוה וירוק."}},
+  {"scene": "🌱 🐇", "mood": "happy", "say": {"en": "A rabbit hopped by and munched the grass. Now the sun's energy was inside the rabbit, helping it run and jump.", "pt": "Passou um coelho aos saltos e mastigou a erva. Agora a energia do sol estava dentro do coelho e ajudava-o a correr e a saltar.", "he": "ארנב קיפץ לשם ולעס את העשב. עכשיו האנרגיה של השמש הייתה בתוך הארנב, ועזרה לו לרוץ ולקפוץ."}},
+  {"scene": "🐇 🦊", "mood": "wow", "say": {"en": "Then a hungry fox came along. The energy moved again, from the rabbit to the fox. It all started with the sun!", "pt": "Depois apareceu uma raposa esfomeada. A energia passou outra vez, do coelho para a raposa. E tudo começou no sol!", "he": "ואז הגיע שועל רעב. האנרגיה עברה שוב, מהארנב לשועל. והכול התחיל מהשמש!"}}],
+ "reveal": {"en": "This is a food chain. Plants catch sunlight, plant eaters eat plants, and meat eaters eat them. When anything dies, tiny creatures in the soil break it down and feed the plants again. Nothing is wasted.", "pt": "Isto é uma cadeia alimentar. As plantas apanham a luz do sol, os herbívoros comem as plantas e os carnívoros comem os herbívoros. Quando alguma coisa morre, bichinhos minúsculos na terra desfazem-na e alimentam outra vez as plantas. Nada se perde.", "he": "זאת שרשרת מזון. צמחים קולטים אור שמש, אוכלי צמחים אוכלים צמחים, ואוכלי בשר אוכלים אותם. כשמשהו מת, יצורים קטנטנים באדמה מפרקים אותו ומזינים שוב את הצמחים. שום דבר לא הולך לפח."},
+ "mission": {"en": "Draw a food chain with at least three steps, starting with the sun. Can you make one from the sea?", "pt": "Desenha uma cadeia alimentar com pelo menos três passos, a começar no sol. Consegues fazer uma do mar?", "he": "תציירו שרשרת מזון עם לפחות שלושה שלבים, שמתחילה בשמש. תצליחו לעשות אחת מהים?"},
+ "dinner": {"en": "Follow one food on your plate back to the sun. How many steps is it?", "pt": "Segue uma comida do teu prato até ao sol. Quantos passos tem?", "he": "תעקבו אחרי מאכל אחד בצלחת עד לשמש. כמה שלבים יש?"}
+},
+{
+ "id": "small-pieces", "schema": 1, "n": 25, "cat": "thinking", "emoji": "🧩",
+ "title": {"en": "Break it into pieces", "pt": "Partir em pedaços", "he": "לפרק לחתיכות"},
+ "idea": {"en": "A big problem becomes easier when you split it into small steps and do them one by one.", "pt": "Um problema grande fica mais fácil quando o divides em passos pequenos e os fazes um a um.", "he": "בעיה גדולה נהיית קלה יותר כשמחלקים אותה לצעדים קטנים ועושים אותם אחד אחד."},
+ "hook": {"en": "Lumi's room is a huge mess. Where should he start?", "pt": "O quarto do Lumi está numa grande confusão. Por onde deve começar?", "he": "החדר של לומי בבלגן ענק. מאיפה כדאי לו להתחיל?"},
+ "options": [
+  {"en": "Everything at once", "pt": "Tudo de uma vez", "he": "הכול בבת אחת"},
+  {"en": "One small thing, like books", "pt": "Uma coisa pequena, como os livros", "he": "דבר קטן אחד, כמו הספרים"},
+  {"en": "Wait until it tidies itself", "pt": "Esperar que se arrume sozinho", "he": "לחכות שיסתדר לבד"}],
+ "answer": 1,
+ "story": [
+  {"scene": "🧸 📚 🧦 🧱", "mood": "wow", "say": {"en": "Toys, books, socks and blocks everywhere! Lumi looked at the mess and felt tired before he even started.", "pt": "Brinquedos, livros, meias e blocos por todo o lado! O Lumi olhou para a confusão e sentiu-se cansado antes de começar.", "he": "צעצועים, ספרים, גרביים וקוביות בכל מקום! לומי הסתכל על הבלגן והרגיש עייף עוד לפני שהתחיל."}},
+  {"scene": "📚 ✅", "mood": "curious", "say": {"en": "'Just the books,' he said. Five minutes later, the books were on the shelf. 'Now just the socks.' Done!", "pt": "'Só os livros', disse ele. Cinco minutos depois, os livros estavam na prateleira. 'Agora só as meias.' Feito!", "he": "'רק הספרים,' הוא אמר. חמש דקות אחר כך הספרים היו על המדף. 'עכשיו רק הגרביים.' בוצע!"}},
+  {"scene": "✨ 🛏️ ✨", "mood": "happy", "say": {"en": "Blocks, then toys. Piece by piece, the big mess turned into a tidy room. It wasn't one huge job. It was many small ones.", "pt": "Os blocos, depois os brinquedos. Pedaço a pedaço, a grande confusão virou um quarto arrumado. Não era um trabalho enorme. Eram muitos pequenos.", "he": "הקוביות, ואז הצעצועים. חתיכה אחרי חתיכה, הבלגן הגדול הפך לחדר מסודר. זו לא הייתה עבודה ענקית אחת. אלה היו הרבה עבודות קטנות."}}],
+ "reveal": {"en": "Builders, scientists and programmers all do this: split a big job into small parts. Each small part is easy to start, and finishing one gives you energy for the next.", "pt": "Os construtores, os cientistas e os programadores fazem todos isto: dividem um trabalho grande em partes pequenas. Cada parte pequena é fácil de começar, e acabar uma dá energia para a seguinte.", "he": "בונים, מדענים ומתכנתים כולם עושים את זה: מחלקים עבודה גדולה לחלקים קטנים. קל להתחיל כל חלק קטן, וכשגומרים אחד יש כוח לבא."},
+ "mission": {"en": "Choose a big job at home. Write or draw its small steps, then do the first one.", "pt": "Escolhe um trabalho grande em casa. Escreve ou desenha os passos pequenos e faz o primeiro.", "he": "תבחרו עבודה גדולה בבית. תכתבו או תציירו את הצעדים הקטנים שלה, ותעשו את הראשון."},
+ "dinner": {"en": "How would you split the job of building a treehouse into small steps?", "pt": "Como dividias o trabalho de construir uma casa na árvore em passos pequenos?", "he": "איך הייתם מחלקים לצעדים קטנים את העבודה של לבנות בית על עץ?"}
+},
+{
+ "id": "sleep-memory", "schema": 1, "n": 26, "cat": "body", "emoji": "😴",
+ "title": {"en": "Sleep helps you learn", "pt": "Dormir ajuda a aprender", "he": "שינה עוזרת ללמוד"},
+ "idea": {"en": "While you sleep, your brain sorts out what you learned during the day and stores it.", "pt": "Enquanto dormes, o cérebro arruma o que aprendeste durante o dia e guarda-o.", "he": "בזמן שישנים, המוח מסדר את מה שלמדנו במשך היום ושומר אותו."},
+ "hook": {"en": "What is your brain doing while you sleep?", "pt": "O que está o teu cérebro a fazer enquanto dormes?", "he": "מה המוח שלכם עושה בזמן שאתם ישנים?"},
+ "options": [
+  {"en": "Nothing, it's switched off", "pt": "Nada, está desligado", "he": "כלום, הוא כבוי"},
+  {"en": "Tidying up your memories", "pt": "A arrumar as memórias", "he": "מסדר את הזיכרונות"},
+  {"en": "Watching TV", "pt": "A ver televisão", "he": "רואה טלוויזיה"}],
+ "answer": 1,
+ "story": [
+  {"scene": "🎹 😣", "mood": "think", "say": {"en": "Lumi practised a new song on the piano. He kept making mistakes. 'I'll never get it,' he said, and went to bed grumpy.", "pt": "O Lumi praticou uma música nova no piano. Enganava-se sempre. 'Nunca vou conseguir', disse, e foi para a cama mal-disposto.", "he": "לומי התאמן על שיר חדש בפסנתר. הוא כל הזמן טעה. 'אני אף פעם לא אצליח,' הוא אמר, והלך לישון ממורמר."}},
+  {"scene": "🌙 🧠 📦", "mood": "sleepy", "say": {"en": "While he slept, his brain was busy. It went over the song again and again, like putting toys into the right boxes.", "pt": "Enquanto dormia, o cérebro estava ocupado. Repassou a música vezes sem conta, como quem arruma brinquedos nas caixas certas.", "he": "בזמן שהוא ישן, המוח שלו היה עסוק. הוא עבר על השיר שוב ושוב, כמו לסדר צעצועים בקופסאות הנכונות."}},
+  {"scene": "☀️ 🎹 🎶", "mood": "wow", "say": {"en": "In the morning, he sat at the piano. His fingers knew the way! It was easier than the night before.", "pt": "De manhã, sentou-se ao piano. Os dedos sabiam o caminho! Estava mais fácil do que na noite anterior.", "he": "בבוקר הוא התיישב ליד הפסנתר. האצבעות ידעו את הדרך! זה היה קל יותר מאשר בערב הקודם."}}],
+ "reveal": {"en": "Scientists found that sleep helps the brain keep new things, like songs, words and skills. Children your age need about 9 to 12 hours of sleep. Sleep is not wasted time. It's when learning gets saved.", "pt": "Os cientistas descobriram que o sono ajuda o cérebro a guardar coisas novas, como músicas, palavras e habilidades. As crianças da tua idade precisam de dormir cerca de 9 a 12 horas. Dormir não é tempo perdido. É quando a aprendizagem fica guardada.", "he": "מדענים גילו ששינה עוזרת למוח לשמור דברים חדשים, כמו שירים, מילים ומיומנויות. ילדים בגיל שלכם צריכים בערך 9 עד 12 שעות שינה. שינה זה לא זמן מבוזבז. זה הזמן שבו הלמידה נשמרת."},
+ "mission": {"en": "Tonight, before sleep, say three new things you learned today. Tomorrow morning, see if you still remember them.", "pt": "Hoje à noite, antes de dormir, diz três coisas novas que aprendeste. Amanhã de manhã, vê se ainda te lembras.", "he": "הלילה, לפני השינה, תגידו שלושה דברים חדשים שלמדתם היום. מחר בבוקר תבדקו אם אתם עדיין זוכרים."},
+ "dinner": {"en": "What was the strangest dream you ever had?", "pt": "Qual foi o sonho mais estranho que já tiveste?", "he": "מה החלום הכי מוזר שחלמתם?"}
+},
+{
+ "id": "patterns", "schema": 1, "n": 27, "cat": "math", "emoji": "🔁",
+ "title": {"en": "Patterns help you guess", "pt": "Os padrões ajudam a adivinhar", "he": "דפוסים עוזרים לנחש"},
+ "idea": {"en": "A pattern is something that repeats. When you find it, you can guess what comes next.", "pt": "Um padrão é algo que se repete. Quando o descobres, consegues adivinhar o que vem a seguir.", "he": "דפוס הוא משהו שחוזר על עצמו. כשמוצאים אותו, אפשר לנחש מה יבוא אחר כך."},
+ "hook": {"en": "Red, blue, blue, red, blue, blue, red... What comes next?", "pt": "Vermelho, azul, azul, vermelho, azul, azul, vermelho... O que vem a seguir?", "he": "אדום, כחול, כחול, אדום, כחול, כחול, אדום... מה בא אחר כך?"},
+ "options": [
+  {"en": "Red", "pt": "Vermelho", "he": "אדום"},
+  {"en": "Blue", "pt": "Azul", "he": "כחול"},
+  {"en": "Green", "pt": "Verde", "he": "ירוק"}],
+ "answer": 1,
+ "story": [
+  {"scene": "🔴 🔵 🔵 🔴 🔵 🔵", "mood": "think", "say": {"en": "Lumi was making a bead necklace. Red, blue, blue. Red, blue, blue. He could keep going with his eyes closed!", "pt": "O Lumi estava a fazer um colar de contas. Vermelho, azul, azul. Vermelho, azul, azul. Conseguia continuar de olhos fechados!", "he": "לומי הכין שרשרת חרוזים. אדום, כחול, כחול. אדום, כחול, כחול. הוא יכול היה להמשיך בעיניים עצומות!"}},
+  {"scene": "🌞 🌙 🌞 🌙", "mood": "curious", "say": {"en": "Then he saw patterns everywhere. Day, night, day, night. Monday comes after Sunday. Summer, autumn, winter, spring, and summer again.", "pt": "Depois começou a ver padrões em todo o lado. Dia, noite, dia, noite. A segunda-feira vem depois do domingo. Verão, outono, inverno, primavera, e outra vez verão.", "he": "ואז הוא ראה דפוסים בכל מקום. יום, לילה, יום, לילה. אחרי ראשון בא שני. קיץ, סתיו, חורף, אביב, ושוב קיץ."}},
+  {"scene": "🐝 ⬡⬡⬡", "mood": "wow", "say": {"en": "Even bees use a pattern: their honeycomb is made of the same six-sided shape, again and again!", "pt": "Até as abelhas usam um padrão: os favos de mel são feitos sempre da mesma forma de seis lados!", "he": "אפילו לדבורים יש דפוס: חלת הדבש עשויה מאותה צורה עם שש צלעות, שוב ושוב!"}}],
+ "reveal": {"en": "Finding patterns is a big part of math. Patterns help us predict: when the tide comes in, when the bus comes, which number is next. Once you see the rule, the future gets easier to guess.", "pt": "Encontrar padrões é uma grande parte da matemática. Os padrões ajudam a prever: quando sobe a maré, quando chega o autocarro, qual é o número seguinte. Quando vês a regra, fica mais fácil adivinhar o futuro.", "he": "למצוא דפוסים זה חלק גדול מהמתמטיקה. דפוסים עוזרים לחזות: מתי הגאות מגיעה, מתי האוטובוס בא, איזה מספר הבא. כשרואים את החוק, קל יותר לנחש את העתיד."},
+ "mission": {"en": "Make a pattern with things from the house, like spoons and forks. Ask someone to guess what comes next.", "pt": "Faz um padrão com coisas de casa, como colheres e garfos. Pede a alguém para adivinhar o que vem a seguir.", "he": "תעשו דפוס עם דברים מהבית, כמו כפיות ומזלגות. תבקשו ממישהו לנחש מה בא אחר כך."},
+ "dinner": {"en": "What pattern happens in our family every week?", "pt": "Que padrão acontece na nossa família todas as semanas?", "he": "איזה דפוס קורה במשפחה שלנו כל שבוע?"}
+},
+{
+ "id": "rules-help", "schema": 1, "n": 28, "cat": "creativity", "emoji": "🎲",
+ "title": {"en": "Limits spark ideas", "pt": "Os limites dão ideias", "he": "גבולות מעוררים רעיונות"},
+ "idea": {"en": "Having fewer things to work with can make you more creative, not less.", "pt": "Ter menos coisas com que trabalhar pode tornar-te mais criativo, e não menos.", "he": "כשיש פחות דברים לעבוד איתם, אפשר להיות יותר יצירתיים, לא פחות."},
+ "hook": {"en": "A famous children's book was written using only 50 different words. Is that possible?", "pt": "Um livro infantil famoso foi escrito só com 50 palavras diferentes. Isso é possível?", "he": "ספר ילדים מפורסם נכתב עם 50 מילים שונות בלבד. זה אפשרי?"},
+ "options": [
+  {"en": "No, too few words", "pt": "Não, são poucas palavras", "he": "לא, זה מעט מדי מילים"},
+  {"en": "Yes, it really happened", "pt": "Sim, aconteceu mesmo", "he": "כן, זה באמת קרה"}],
+ "answer": 1,
+ "story": [
+  {"scene": "✍️ 📖", "mood": "curious", "say": {"en": "A writer named Dr. Seuss had a friend who bet him he couldn't write a whole book with just 50 different words.", "pt": "Um escritor chamado Dr. Seuss tinha um amigo que apostou que ele não conseguia escrever um livro inteiro só com 50 palavras diferentes.", "he": "לסופר בשם ד\"ר סוס היה חבר שהתערב איתו שהוא לא יצליח לכתוב ספר שלם עם 50 מילים שונות בלבד."}},
+  {"scene": "🤔 💭", "mood": "think", "say": {"en": "Only 50 words! He had to use them in clever ways, repeat them, rhyme them, and make every one count.", "pt": "Só 50 palavras! Teve de as usar de maneiras espertas, repeti-las, fazê-las rimar e aproveitar cada uma.", "he": "רק 50 מילים! הוא היה צריך להשתמש בהן בדרכים חכמות, לחזור עליהן, לחרוז אותן ולנצל כל אחת."}},
+  {"scene": "📗 🎉", "mood": "happy", "say": {"en": "He won the bet! The book became one of the best-loved children's books ever. The limit made it special.", "pt": "Ganhou a aposta! O livro tornou-se um dos livros infantis mais queridos de sempre. O limite tornou-o especial.", "he": "הוא ניצח בהתערבות! הספר נהיה אחד מספרי הילדים האהובים ביותר אי פעם. הגבול הפך אותו למיוחד."}}],
+ "reveal": {"en": "When you can use anything, it's hard to start. When you have only a few things, your brain starts looking for new tricks. Artists and inventors give themselves limits on purpose!", "pt": "Quando podes usar tudo, é difícil começar. Quando só tens poucas coisas, o cérebro começa a procurar truques novos. Os artistas e os inventores impõem-se limites de propósito!", "he": "כשאפשר להשתמש בכל דבר, קשה להתחיל. כשיש רק כמה דברים, המוח מתחיל לחפש טריקים חדשים. אמנים וממציאים שמים לעצמם גבולות בכוונה!"},
+ "mission": {"en": "Build something using only 5 objects from the house. Give it a name.", "pt": "Constrói uma coisa só com 5 objetos de casa. Dá-lhe um nome.", "he": "תבנו משהו רק עם 5 חפצים מהבית. תנו לו שם."},
+ "dinner": {"en": "Tell a story about your day using only 10 words.", "pt": "Conta o teu dia numa história só com 10 palavras.", "he": "תספרו סיפור על היום שלכם רק ב-10 מילים."}
+},
+{
+ "id": "promises", "schema": 1, "n": 29, "cat": "ethics", "emoji": "🤙",
+ "title": {"en": "A promise is a promise", "pt": "Prometido é devido", "he": "הבטחה היא הבטחה"},
+ "idea": {"en": "When you make a promise, people count on you. Keeping it shows they can trust your word.", "pt": "Quando prometes, as pessoas contam contigo. Cumprir mostra que podem confiar na tua palavra.", "he": "כשמבטיחים, אנשים סומכים עלינו. כשמקיימים, הם יודעים שאפשר לסמוך על המילה שלנו."},
+ "hook": {"en": "Lumi promised to help his friend build a fort. Then another friend invited him to the beach. What should he do?", "pt": "O Lumi prometeu ajudar um amigo a construir uma cabana. Depois outro amigo convidou-o para a praia. O que deve fazer?", "he": "לומי הבטיח לעזור לחבר לבנות מבצר. ואז חבר אחר הזמין אותו לים. מה הוא צריך לעשות?"},
+ "options": [
+  {"en": "Go to the beach, say nothing", "pt": "Ir à praia sem dizer nada", "he": "ללכת לים ולא להגיד כלום"},
+  {"en": "Keep his promise", "pt": "Cumprir a promessa", "he": "לקיים את ההבטחה"},
+  {"en": "Ask his friend if they can move it", "pt": "Perguntar ao amigo se podem mudar o dia", "he": "לשאול את החבר אם אפשר להזיז"}],
+ "answer": null,
+ "story": [
+  {"scene": "🏰 🤙", "mood": "happy", "say": {"en": "'I promise I'll come on Saturday to build the fort,' Lumi told his friend. His friend collected sticks all week.", "pt": "'Prometo que vou no sábado construir a cabana', disse o Lumi ao amigo. O amigo passou a semana a juntar paus.", "he": "'אני מבטיח שאבוא בשבת לבנות את המבצר,' אמר לומי לחבר. החבר אסף מקלות כל השבוע."}},
+  {"scene": "🏖️ ❓", "mood": "think", "say": {"en": "On Saturday morning, another friend called: 'Come to the beach!' Lumi loved the beach. But he remembered the sticks.", "pt": "No sábado de manhã, outro amigo telefonou: 'Anda à praia!' O Lumi adorava a praia. Mas lembrou-se dos paus.", "he": "בשבת בבוקר חבר אחר התקשר: 'בוא לים!' לומי אהב את הים. אבל הוא נזכר במקלות."}},
+  {"scene": "🏰 😄😄", "mood": "happy", "say": {"en": "He went to build the fort. It was the best fort ever. And next week, they all went to the beach together!", "pt": "Foi construir a cabana. Foi a melhor cabana de sempre. E na semana seguinte foram todos juntos à praia!", "he": "הוא הלך לבנות את המבצר. זה היה המבצר הכי טוב אי פעם. ובשבוע אחרי זה כולם הלכו יחד לים!"}}],
+ "reveal": {"en": "Keeping promises makes people trust you. Sometimes plans really must change. Then the honest thing is to tell the person and ask, never just disappear. And make only promises you can keep!", "pt": "Cumprir promessas faz com que as pessoas confiem em ti. Às vezes os planos têm mesmo de mudar. Aí, o mais honesto é falar com a pessoa e perguntar, e nunca desaparecer. E só faças promessas que consegues cumprir!", "he": "כשמקיימים הבטחות, אנשים סומכים עלינו. לפעמים תוכניות באמת חייבות להשתנות. אז הדבר הכן הוא לספר לאדם ולשאול, אף פעם לא פשוט להיעלם. ותבטיחו רק מה שאתם יכולים לקיים!"},
+ "mission": {"en": "Make one small promise today, like helping set the table, and keep it.", "pt": "Faz hoje uma promessa pequena, como ajudar a pôr a mesa, e cumpre-a.", "he": "תבטיחו היום הבטחה קטנה, כמו לעזור לערוך את השולחן, ותקיימו אותה."},
+ "dinner": {"en": "Was there a time someone kept a promise to you that made you really happy?", "pt": "Houve alguma vez em que alguém cumpriu uma promessa e te deixou muito contente?", "he": "היה מקרה שמישהו קיים הבטחה ושימח אתכם מאוד?"}
+},
+{
+ "id": "mistakes-are-clues", "schema": 1, "n": 30, "cat": "growth", "emoji": "🏀",
+ "title": {"en": "Mistakes are clues", "pt": "Os erros são pistas", "he": "טעויות הן רמזים"},
+ "idea": {"en": "A mistake tells you something useful. Each miss shows you what to change next time.", "pt": "Um erro diz-te uma coisa útil. Cada falhanço mostra o que mudar da próxima vez.", "he": "טעות מספרת לנו משהו שימושי. כל פספוס מראה מה לשנות בפעם הבאה."},
+ "hook": {"en": "Lumi throws a ball at the basket and it lands too short. What does that tell him?", "pt": "O Lumi atira a bola ao cesto e ela fica curta. O que é que isso lhe diz?", "he": "לומי זורק כדור לסל והוא נופל קצר מדי. מה זה אומר לו?"},
+ "options": [
+  {"en": "He is bad at basketball", "pt": "Que é mau a basquetebol", "he": "שהוא גרוע בכדורסל"},
+  {"en": "Throw a bit harder", "pt": "Atirar com mais força", "he": "לזרוק קצת יותר חזק"},
+  {"en": "The basket is broken", "pt": "Que o cesto está estragado", "he": "שהסל שבור"}],
+ "answer": 1,
+ "story": [
+  {"scene": "🏀 ⬇️", "mood": "think", "say": {"en": "Lumi's first throw fell short. 'I'm terrible!' he said. His coach smiled: 'No. Your ball just told you something.'", "pt": "O primeiro lançamento do Lumi ficou curto. 'Sou péssimo!', disse ele. O treinador sorriu: 'Não. A bola acabou de te dizer uma coisa.'", "he": "הזריקה הראשונה של לומי נפלה קצר. 'אני גרוע!' הוא אמר. המאמן חייך: 'לא. הכדור רק סיפר לך משהו.'"}},
+  {"scene": "🏀 ↗️", "mood": "curious", "say": {"en": "Too short means: a bit harder. He threw harder. Now too far! That means: a bit softer. Each miss was a clue.", "pt": "Curto quer dizer: um bocadinho mais forte. Atirou com mais força. Agora longe demais! Isso quer dizer: um bocadinho mais suave. Cada falhanço era uma pista.", "he": "קצר אומר: קצת יותר חזק. הוא זרק חזק יותר. עכשיו רחוק מדי! זה אומר: קצת יותר חלש. כל פספוס היה רמז."}},
+  {"scene": "🏀 🗑️ 🎉", "mood": "happy", "say": {"en": "Swish! Right in. He didn't get it by luck. The mistakes showed him the way.", "pt": "Cesto! Entrou mesmo. Não foi sorte. Os erros mostraram-lhe o caminho.", "he": "סוויש! ישר פנימה. זה לא היה מזל. הטעויות הראו לו את הדרך."}}],
+ "reveal": {"en": "Scientists, athletes and artists all make lots of mistakes. They don't hide them. They ask: what is this mistake telling me? A mistake is not the end. It's information.", "pt": "Os cientistas, os atletas e os artistas cometem todos muitos erros. Não os escondem. Perguntam: o que é que este erro me está a dizer? Um erro não é o fim. É informação.", "he": "מדענים, ספורטאים ואמנים כולם עושים המון טעויות. הם לא מסתירים אותן. הם שואלים: מה הטעות הזאת מספרת לי? טעות היא לא הסוף. היא מידע."},
+ "mission": {"en": "Throw a rolled-up sock into a basket from far away. After each miss, say what you'll change.", "pt": "Atira uma meia enrolada para um cesto, de longe. Depois de cada falhanço, diz o que vais mudar.", "he": "תזרקו גרב מגולגלת לסל מרחוק. אחרי כל פספוס, תגידו מה תשנו."},
+ "dinner": {"en": "What mistake did you make this week that taught you something?", "pt": "Que erro fizeste esta semana que te ensinou alguma coisa?", "he": "איזו טעות עשיתם השבוע שלימדה אתכם משהו?"}
+}
+]

@@ -1,0 +1,179 @@
+[
+{
+ "id": "win-win", "schema": 1, "n": 41, "cat": "people", "emoji": "🍊",
+ "title": {"en": "Both can win", "pt": "Podem ganhar os dois", "he": "שניים יכולים לנצח"},
+ "idea": {"en": "In an argument, asking 'what do you really need?' can find a solution where both people win.", "pt": "Numa discussão, perguntar 'do que precisas mesmo?' pode encontrar uma solução em que os dois ganham.", "he": "בוויכוח, השאלה 'מה אתה באמת צריך?' יכולה למצוא פתרון ששניים מנצחים בו."},
+ "hook": {"en": "Two sisters both want the last orange. What's the fairest thing to do?", "pt": "Duas irmãs querem as duas a última laranja. O que é mais justo?", "he": "שתי אחיות רוצות את התפוז האחרון. מה הכי הוגן?"},
+ "options": [
+  {"en": "Cut it in half", "pt": "Cortá-la ao meio", "he": "לחתוך אותו לשניים"},
+  {"en": "Ask why each one wants it", "pt": "Perguntar para que a quer cada uma", "he": "לשאול למה כל אחת רוצה אותו"},
+  {"en": "The older one gets it", "pt": "Fica com ela a mais velha", "he": "הגדולה מקבלת אותו"}],
+ "answer": 1,
+ "story": [
+  {"scene": "🍊 😠 😠", "mood": "wow", "say": {"en": "'It's mine!' 'No, mine!' Two sisters pulled the last orange back and forth. Lumi said: 'Wait! Why do you each want it?'", "pt": "'É minha!' 'Não, é minha!' Duas irmãs puxavam a última laranja para um lado e para o outro. O Lumi disse: 'Esperem! Para que é que cada uma a quer?'", "he": "'שלי!' 'לא, שלי!' שתי אחיות משכו את התפוז האחרון הלוך וחזור. לומי אמר: 'רגע! בשביל מה כל אחת רוצה אותו?'"}},
+  {"scene": "🧃 🍰", "mood": "curious", "say": {"en": "'I want juice,' said one. 'I need the peel for a cake,' said the other. They looked at each other. Oh!", "pt": "'Eu quero sumo', disse uma. 'Eu preciso da casca para um bolo', disse a outra. Olharam uma para a outra. Oh!", "he": "'אני רוצה מיץ,' אמרה אחת. 'אני צריכה את הקליפה בשביל עוגה,' אמרה השנייה. הן הסתכלו אחת על השנייה. אה!"}},
+  {"scene": "🧃 😄 🍰 😄", "mood": "happy", "say": {"en": "One got all the juice. The other got all the peel. If they had cut it in half, each would have got only half of what she needed!", "pt": "Uma ficou com o sumo todo. A outra ficou com a casca toda. Se a tivessem cortado ao meio, cada uma tinha ficado só com metade do que precisava!", "he": "אחת קיבלה את כל המיץ. השנייה קיבלה את כל הקליפה. אם היו חותכות לשניים, כל אחת הייתה מקבלת רק חצי ממה שהיא צריכה!"}}],
+ "reveal": {"en": "Often people fight about what they say they want, but the real need is different. Asking 'why?' turns a fight into a puzzle you solve together. That's called a win-win.", "pt": "Muitas vezes as pessoas lutam por aquilo que dizem querer, mas a necessidade verdadeira é outra. Perguntar 'porquê?' transforma uma luta num quebra-cabeças que resolvem juntos. Chama-se a isto ganhar-ganhar.", "he": "הרבה פעמים אנשים רבים על מה שהם אומרים שהם רוצים, אבל הצורך האמיתי שונה. לשאול 'למה?' הופך ריב לחידה שפותרים ביחד. לזה קוראים פתרון שבו כולם מנצחים."},
+ "mission": {"en": "Next time you disagree with someone today, ask: 'Why do you want that?' Look for a way you both win.", "pt": "Da próxima vez que discordares de alguém hoje, pergunta: 'Porque é que queres isso?' Procura uma maneira de ganharem os dois.", "he": "בפעם הבאה שתתווכחו היום עם מישהו, תשאלו: 'למה אתה רוצה את זה?' תחפשו דרך ששניכם תנצחו."},
+ "dinner": {"en": "Two kids want the same swing. Can you think of three ways both could win?", "pt": "Duas crianças querem o mesmo baloiço. Consegues pensar em três maneiras de ganharem as duas?", "he": "שני ילדים רוצים את אותה נדנדה. תצליחו לחשוב על שלוש דרכים ששניהם ינצחו?"}
+},
+{
+ "id": "friction", "schema": 1, "n": 42, "cat": "science", "emoji": "🧦",
+ "title": {"en": "The rubbing force", "pt": "A força que trava", "he": "הכוח שבולם"},
+ "idea": {"en": "Friction is a force that appears when two surfaces rub. It slows things down and makes heat.", "pt": "O atrito é uma força que aparece quando duas superfícies se esfregam. Trava as coisas e faz calor.", "he": "חיכוך הוא כוח שמופיע כששני משטחים משתפשפים. הוא מאט דברים ויוצר חום."},
+ "hook": {"en": "Where will you slide further in socks: on a smooth floor or on a carpet?", "pt": "Onde escorregas mais longe de meias: num chão liso ou num tapete?", "he": "איפה תחליקו רחוק יותר בגרביים: על רצפה חלקה או על שטיח?"},
+ "options": [
+  {"en": "Smooth floor", "pt": "Chão liso", "he": "רצפה חלקה"},
+  {"en": "Carpet", "pt": "Tapete", "he": "שטיח"},
+  {"en": "The same", "pt": "É igual", "he": "אותו דבר"}],
+ "answer": 0,
+ "story": [
+  {"scene": "🧦 💨", "mood": "wow", "say": {"en": "Wheee! Lumi slid across the kitchen floor in his socks, all the way to the fridge.", "pt": "Uiii! O Lumi escorregou de meias pelo chão da cozinha até ao frigorífico.", "he": "וווי! לומי החליק בגרביים על רצפת המטבח, עד המקרר."}},
+  {"scene": "🧦 🟫 🛑", "mood": "think", "say": {"en": "Then he tried on the carpet. He ran, jumped... and stopped right away. The carpet grabbed his socks!", "pt": "Depois experimentou no tapete. Correu, saltou... e parou logo. O tapete agarrou-lhe as meias!", "he": "אחר כך ניסה על השטיח. רץ, קפץ... ונעצר מיד. השטיח תפס לו את הגרביים!"}},
+  {"scene": "👐 🔥", "mood": "curious", "say": {"en": "Then he rubbed his hands together fast. They got warm! That was friction too.", "pt": "Depois esfregou as mãos uma na outra muito depressa. Ficaram quentes! Também era atrito.", "he": "אחר כך הוא שפשף את הידיים מהר. הן התחממו! גם זה היה חיכוך."}}],
+ "reveal": {"en": "Rough surfaces rub more and slow you down. Smooth ones let you slide. Friction is useful: it stops shoes slipping and lets car brakes work. Without it, you couldn't even walk!", "pt": "As superfícies ásperas esfregam mais e travam-te. As lisas deixam-te escorregar. O atrito é útil: impede os sapatos de escorregar e faz os travões dos carros funcionarem. Sem ele, nem conseguias andar!", "he": "משטחים מחוספסים משתפשפים יותר ומאטים אותנו. חלקים נותנים להחליק. חיכוך שימושי: הוא מונע מנעליים להחליק ועוזר לבלמים של מכוניות לעבוד. בלעדיו אפילו לא הייתם יכולים ללכת!"},
+ "mission": {"en": "Slide a toy car on three different surfaces, like wood, carpet and a towel. Which goes furthest?", "pt": "Faz deslizar um carrinho em três superfícies diferentes, como madeira, tapete e uma toalha. Qual vai mais longe?", "he": "תגלגלו מכונית צעצוע על שלושה משטחים שונים, כמו עץ, שטיח ומגבת. איפה היא מגיעה הכי רחוק?"},
+ "dinner": {"en": "Why do you think ice is so slippery?", "pt": "Porque achas que o gelo é tão escorregadio?", "he": "למה לדעתכם קרח כל כך חלק?"}
+},
+{
+ "id": "scarcity", "schema": 1, "n": 43, "cat": "money", "emoji": "💎",
+ "title": {"en": "Rare things cost more", "pt": "O que é raro é mais caro", "he": "דברים נדירים יקרים יותר"},
+ "idea": {"en": "When many people want something and there is only a little of it, the price goes up.", "pt": "Quando muita gente quer uma coisa e há pouca, o preço sobe.", "he": "כשהרבה אנשים רוצים משהו ויש ממנו מעט, המחיר עולה."},
+ "hook": {"en": "Water keeps us alive, but diamonds cost much more. Why?", "pt": "A água mantém-nos vivos, mas os diamantes são muito mais caros. Porquê?", "he": "מים שומרים עלינו בחיים, אבל יהלומים יקרים הרבה יותר. למה?"},
+ "options": [
+  {"en": "Diamonds are more useful", "pt": "Os diamantes são mais úteis", "he": "יהלומים שימושיים יותר"},
+  {"en": "Diamonds are rare, water is plentiful", "pt": "Os diamantes são raros e a água é muita", "he": "יהלומים נדירים, ומים יש הרבה"},
+  {"en": "Water is free forever", "pt": "A água é sempre de graça", "he": "מים תמיד בחינם"}],
+ "answer": 1,
+ "story": [
+  {"scene": "🍒 ❄️", "mood": "think", "say": {"en": "In winter, Lumi wanted cherries. They were very expensive, flown in from far away. Only a few boxes in the shop.", "pt": "No inverno, o Lumi queria cerejas. Eram caríssimas, vinham de avião de muito longe. Só havia umas caixinhas na loja.", "he": "בחורף לומי רצה דובדבנים. הם היו יקרים מאוד, הגיעו במטוס מרחוק. היו רק כמה קופסאות בחנות."}},
+  {"scene": "🍒🍒🍒 ☀️", "mood": "happy", "say": {"en": "In June, the market was full of cherries. Boxes and boxes! And the price? Much lower.", "pt": "Em junho, o mercado estava cheio de cerejas. Caixas e mais caixas! E o preço? Muito mais baixo.", "he": "ביוני השוק היה מלא דובדבנים. קופסאות על קופסאות! והמחיר? הרבה יותר נמוך."}},
+  {"scene": "⚖️ 💭", "mood": "curious", "say": {"en": "Same cherries. Different price. Lumi understood: it's not only what something is. It's how many there are, and how many people want them.", "pt": "As mesmas cerejas. Preço diferente. O Lumi percebeu: não depende só do que a coisa é. Depende de quantas há, e de quantas pessoas as querem.", "he": "אותם דובדבנים. מחיר אחר. לומי הבין: זה לא רק מה הדבר. זה כמה יש ממנו, וכמה אנשים רוצים אותו."}}],
+ "reveal": {"en": "This is called supply and demand. Lots of something and few buyers: cheap. Little of something and many buyers: expensive. That's why trading cards that are hard to find cost more.", "pt": "Isto chama-se oferta e procura. Muita coisa e poucos compradores: barato. Pouca coisa e muitos compradores: caro. É por isso que os cromos difíceis de encontrar custam mais.", "he": "לזה קוראים היצע וביקוש. הרבה מדבר מסוים ומעט קונים: זול. מעט ממנו והרבה קונים: יקר. בגלל זה קלפים שקשה למצוא עולים יותר."},
+ "mission": {"en": "At the shop or market, find one fruit that is in season and one that isn't. Compare their prices.", "pt": "Na loja ou no mercado, encontra uma fruta da época e outra que não é. Compara os preços.", "he": "בחנות או בשוק, מצאו פרי אחד של העונה ואחד שלא. תשוו את המחירים."},
+ "dinner": {"en": "What is something rare in our house that you'd never sell?", "pt": "Que coisa rara há na nossa casa que nunca venderias?", "he": "מה יש בבית שלנו שהוא נדיר ולעולם לא הייתם מוכרים?"}
+},
+{
+ "id": "compost", "schema": 1, "n": 44, "cat": "nature", "emoji": "🪱",
+ "title": {"en": "Nature recycles", "pt": "A natureza recicla", "he": "הטבע ממחזר"},
+ "idea": {"en": "Tiny living things break down dead leaves and food scraps into soil that feeds new plants.", "pt": "Seres vivos minúsculos desfazem folhas mortas e restos de comida em terra que alimenta plantas novas.", "he": "יצורים חיים קטנטנים מפרקים עלים מתים ושאריות אוכל לאדמה שמזינה צמחים חדשים."},
+ "hook": {"en": "Every autumn, millions of leaves fall in the forest. Why isn't the forest buried in leaves?", "pt": "Todos os outonos, caem milhões de folhas na floresta. Porque é que a floresta não fica enterrada em folhas?", "he": "כל סתיו נופלים ביער מיליוני עלים. למה היער לא נקבר בתוך עלים?"},
+ "options": [
+  {"en": "The wind blows them away", "pt": "O vento leva-as", "he": "הרוח מעיפה אותם"},
+  {"en": "Little creatures turn them into soil", "pt": "Uns bichinhos transformam-nas em terra", "he": "יצורים קטנים הופכים אותם לאדמה"},
+  {"en": "People sweep them up", "pt": "As pessoas varrem-nas", "he": "אנשים מטאטאים אותם"}],
+ "answer": 1,
+ "story": [
+  {"scene": "🍂 🍂 🍂", "mood": "curious", "say": {"en": "Lumi jumped into a big pile of crunchy leaves. 'Where do they all go?' he asked. He dug down to look.", "pt": "O Lumi saltou para um monte grande de folhas estaladiças. 'Para onde vão todas?', perguntou. Escavou para ver.", "he": "לומי קפץ לתוך ערימה גדולה של עלים פריכים. 'לאן כולם הולכים?' הוא שאל. הוא חפר למטה כדי לראות."}},
+  {"scene": "🍂 🟫 🪱", "mood": "wow", "say": {"en": "At the top: crunchy leaves. Lower: soft, broken leaves. At the bottom: dark, crumbly soil with wriggling worms!", "pt": "Em cima: folhas estaladiças. Mais abaixo: folhas moles e desfeitas. No fundo: terra escura e fofa, com minhocas a mexer!", "he": "למעלה: עלים פריכים. נמוך יותר: עלים רכים ומפורקים. בתחתית: אדמה כהה ופירורית עם תולעים מתפתלות!"}},
+  {"scene": "🌱 💚", "mood": "happy", "say": {"en": "Worms, fungi and tiny germs had been eating the old leaves. They turned them into food for the trees. Nothing wasted!", "pt": "As minhocas, os fungos e uns micróbios pequeninos tinham estado a comer as folhas velhas. Transformaram-nas em comida para as árvores. Nada se perdeu!", "he": "תולעים, פטריות וחיידקים זעירים אכלו את העלים הישנים. הם הפכו אותם לאוכל בשביל העצים. שום דבר לא הלך לפח!"}}],
+ "reveal": {"en": "This is called decomposing. In nature there's no rubbish: one thing's end is another thing's food. A compost bin at home does the same with apple cores and vegetable peels.", "pt": "A isto chama-se decomposição. Na natureza não há lixo: o fim de uma coisa é a comida de outra. Um compostor em casa faz o mesmo com os caroços de maçã e as cascas dos legumes.", "he": "לזה קוראים פירוק. בטבע אין זבל: הסוף של דבר אחד הוא האוכל של דבר אחר. פח קומפוסט בבית עושה אותו דבר עם ליבות תפוחים וקליפות ירקות."},
+ "mission": {"en": "Go outside and lift a log or a stone gently. Who lives underneath? Put it back carefully.", "pt": "Vai lá fora e levanta com cuidado um tronco ou uma pedra. Quem vive lá debaixo? Volta a pô-la no sítio com cuidado.", "he": "צאו החוצה ותרימו בעדינות בול עץ או אבן. מי גר מתחת? תחזירו אותה בזהירות."},
+ "dinner": {"en": "Which scraps from tonight's dinner could become soil?", "pt": "Que restos do jantar de hoje podiam virar terra?", "he": "אילו שאריות מארוחת הערב יכולות להפוך לאדמה?"}
+},
+{
+ "id": "simplest-answer", "schema": 1, "n": 45, "cat": "thinking", "emoji": "🐴",
+ "title": {"en": "Try the simple answer first", "pt": "Primeiro a resposta simples", "he": "קודם התשובה הפשוטה"},
+ "idea": {"en": "When something strange happens, the simplest explanation is usually the right one.", "pt": "Quando acontece uma coisa estranha, a explicação mais simples costuma ser a certa.", "he": "כשקורה משהו מוזר, ההסבר הכי פשוט הוא בדרך כלל הנכון."},
+ "hook": {"en": "A cookie is missing from the jar, and there are crumbs near the dog's bed. What happened?", "pt": "Falta uma bolacha no frasco e há migalhas perto da cama do cão. O que aconteceu?", "he": "חסרה עוגייה בצנצנת, ויש פירורים ליד המיטה של הכלב. מה קרה?"},
+ "options": [
+  {"en": "Aliens took it", "pt": "Foram extraterrestres", "he": "חייזרים לקחו אותה"},
+  {"en": "The dog ate it", "pt": "Foi o cão que a comeu", "he": "הכלב אכל אותה"},
+  {"en": "It disappeared by magic", "pt": "Desapareceu por magia", "he": "היא נעלמה בקסם"}],
+ "answer": 1,
+ "story": [
+  {"scene": "🫙 ❓", "mood": "wow", "say": {"en": "'The cookie is gone!' shouted Lumi. 'Maybe a spaceship came through the window and beamed it up!'", "pt": "'A bolacha desapareceu!', gritou o Lumi. 'Se calhar entrou uma nave pela janela e levou-a com um raio!'", "he": "'העוגייה נעלמה!' צעק לומי. 'אולי חללית נכנסה מהחלון ושאבה אותה בקרן!'"}},
+  {"scene": "🐕 🍪", "mood": "think", "say": {"en": "Then he saw crumbs by the dog's bed. And the dog looked very, very innocent. Hmm.", "pt": "Depois viu migalhas ao pé da cama do cão. E o cão estava com um ar muito, muito inocente. Hum.", "he": "ואז הוא ראה פירורים ליד המיטה של הכלב. והכלב נראה מאוד, מאוד תמים. הממ."}},
+  {"scene": "🐴 🦓", "mood": "curious", "say": {"en": "Grandpa laughed: 'When you hear hooves outside, think horses, not zebras.' Usually, the boring answer is the true one.", "pt": "O avô riu-se: 'Quando ouves cascos lá fora, pensa em cavalos, não em zebras.' Normalmente, a resposta aborrecida é a verdadeira.", "he": "סבא צחק: 'כששומעים פרסות בחוץ, חושבים על סוסים, לא על זברות.' בדרך כלל, התשובה המשעממת היא האמיתית."}}],
+ "reveal": {"en": "Thinkers have a rule for this: don't pick a complicated story when a simple one explains everything. Doctors use it too. Strange things do happen sometimes, but check the simple answer first.", "pt": "Quem pensa bem tem uma regra para isto: não escolhas uma história complicada quando uma simples explica tudo. Os médicos também a usam. Às vezes acontecem coisas estranhas, mas verifica primeiro a resposta simples.", "he": "לחושבים יש כלל לזה: לא לבחור סיפור מסובך כשסיפור פשוט מסביר הכול. גם רופאים משתמשים בו. לפעמים דברים מוזרים באמת קורים, אבל קודם בודקים את התשובה הפשוטה."},
+ "mission": {"en": "Make up a small mystery at home, like hiding someone's shoe. Can they find the simple answer?", "pt": "Inventa um pequeno mistério em casa, como esconder o sapato de alguém. Conseguem descobrir a resposta simples?", "he": "תמציאו תעלומה קטנה בבית, כמו להחביא נעל של מישהו. הוא יצליח למצוא את התשובה הפשוטה?"},
+ "dinner": {"en": "The lights go out at home. What's the simplest explanation? What's the craziest one?", "pt": "As luzes apagam-se em casa. Qual é a explicação mais simples? E a mais maluca?", "he": "האור בבית נכבה. מה ההסבר הכי פשוט? ומה ההסבר הכי משוגע?"}
+},
+{
+ "id": "germs-soap", "schema": 1, "n": 46, "cat": "body", "emoji": "🧼",
+ "title": {"en": "Invisible germs", "pt": "Micróbios invisíveis", "he": "חיידקים בלתי נראים"},
+ "idea": {"en": "Germs are too small to see, but they can make us sick. Soap and water wash them away.", "pt": "Os micróbios são tão pequenos que não se veem, mas podem pôr-nos doentes. A água e o sabão levam-nos embora.", "he": "חיידקים קטנים מכדי לראות אותם, אבל הם יכולים לגרום לנו לחלות. מים וסבון שוטפים אותם."},
+ "hook": {"en": "Lumi's hands look clean. Are they?", "pt": "As mãos do Lumi parecem limpas. Estão mesmo?", "he": "הידיים של לומי נראות נקיות. הן באמת נקיות?"},
+ "options": [
+  {"en": "Yes, they look clean", "pt": "Sim, parecem limpas", "he": "כן, הן נראות נקיות"},
+  {"en": "Maybe not: germs are invisible", "pt": "Talvez não: os micróbios não se veem", "he": "אולי לא: חיידקים לא רואים"}],
+ "answer": 1,
+ "story": [
+  {"scene": "🌳 👐", "mood": "happy", "say": {"en": "Lumi played in the park, touched the slide, petted a dog, and picked up a stick. His hands looked fine.", "pt": "O Lumi brincou no parque, tocou no escorrega, fez festas a um cão e apanhou um pau. As mãos pareciam bem.", "he": "לומי שיחק בפארק, נגע במגלשה, ליטף כלב והרים מקל. הידיים שלו נראו בסדר."}},
+  {"scene": "✨ 🦠 ✨", "mood": "wow", "say": {"en": "But Grandma sprinkled glitter on his hands and said: 'Pretend this is germs. Now wash with just water.' The glitter stayed!", "pt": "Mas a avó pôs-lhe purpurinas nas mãos e disse: 'Faz de conta que são micróbios. Agora lava só com água.' As purpurinas ficaram!", "he": "אבל סבתא פיזרה נצנצים על הידיים שלו ואמרה: 'תדמיין שזה חיידקים. עכשיו תשטוף רק במים.' הנצנצים נשארו!"}},
+  {"scene": "🧼 🫧 🎶", "mood": "happy", "say": {"en": "Then he used soap, rubbed between his fingers and sang 'Happy Birthday' twice. The glitter was gone!", "pt": "Depois usou sabão, esfregou entre os dedos e cantou os 'Parabéns' duas vezes. As purpurinas desapareceram!", "he": "אחר כך הוא השתמש בסבון, שפשף בין האצבעות ושר 'היום יום הולדת' פעמיים. הנצנצים נעלמו!"}}],
+ "reveal": {"en": "Germs are tiny living things. Most are harmless, and some even help us, but a few make us sick. Soap grabs germs and dirt so water can rinse them off. Washing for about 20 seconds works best.", "pt": "Os micróbios são seres vivos minúsculos. A maioria não faz mal, e alguns até nos ajudam, mas uns poucos põem-nos doentes. O sabão agarra os micróbios e a sujidade para a água os levar. Lavar durante uns 20 segundos é o que resulta melhor.", "he": "חיידקים הם יצורים חיים זעירים. רובם לא מזיקים, וחלקם אפילו עוזרים לנו, אבל מעטים גורמים למחלות. הסבון תופס את החיידקים והלכלוך כדי שהמים ישטפו אותם. הכי טוב לשטוף בערך 20 שניות."},
+ "mission": {"en": "Try the glitter test with a grown up: wash once with only water and once with soap. Which works better?", "pt": "Faz o teste das purpurinas com um adulto: lava uma vez só com água e outra com sabão. O que resulta melhor?", "he": "תעשו עם מבוגר את ניסוי הנצנצים: לשטוף פעם אחת רק במים ופעם עם סבון. מה עובד יותר טוב?"},
+ "dinner": {"en": "What song would you sing for 20 seconds while washing your hands?", "pt": "Que canção cantavas durante 20 segundos a lavar as mãos?", "he": "איזה שיר הייתם שרים 20 שניות בזמן ששוטפים ידיים?"}
+},
+{
+ "id": "cut-and-choose", "schema": 1, "n": 47, "cat": "math", "emoji": "🍕",
+ "title": {"en": "You cut, I choose", "pt": "Tu cortas, eu escolho", "he": "אתה חותך, אני בוחר"},
+ "idea": {"en": "A clever way to share fairly: one person cuts, the other chooses first. Halves are two equal parts.", "pt": "Uma maneira esperta de dividir com justiça: um corta, o outro escolhe primeiro. Metades são duas partes iguais.", "he": "דרך חכמה לחלק בהוגנות: אחד חותך, והשני בוחר ראשון. חצאים הם שני חלקים שווים."},
+ "hook": {"en": "Lumi and his sister share the last slice of cake. Lumi cuts it. Who should choose first?", "pt": "O Lumi e a irmã vão dividir a última fatia de bolo. O Lumi corta. Quem deve escolher primeiro?", "he": "לומי ואחותו מתחלקים בפרוסת העוגה האחרונה. לומי חותך. מי צריך לבחור ראשון?"},
+ "options": [
+  {"en": "Lumi", "pt": "O Lumi", "he": "לומי"},
+  {"en": "His sister", "pt": "A irmã", "he": "אחותו"},
+  {"en": "Whoever shouts first", "pt": "Quem gritar primeiro", "he": "מי שצועק ראשון"}],
+ "answer": 1,
+ "story": [
+  {"scene": "🍰 🔪", "mood": "think", "say": {"en": "Every time Lumi cut the cake, one piece was a tiny bit bigger. And somehow, he always took that one!", "pt": "Sempre que o Lumi cortava o bolo, uma fatia ficava um bocadinho maior. E não se sabe como, era sempre ele que ficava com ela!", "he": "כל פעם שלומי חתך את העוגה, חתיכה אחת יצאה קצת יותר גדולה. ואיכשהו, הוא תמיד לקח אותה!"}},
+  {"scene": "📏 🍰", "mood": "curious", "say": {"en": "Mum had an idea: 'Lumi cuts, and his sister chooses first.' Suddenly Lumi cut very, very carefully.", "pt": "A mãe teve uma ideia: 'O Lumi corta e a irmã escolhe primeiro.' De repente, o Lumi passou a cortar com muito, muito cuidado.", "he": "לאמא היה רעיון: 'לומי חותך, ואחותו בוחרת ראשונה.' פתאום לומי חתך בזהירות רבה מאוד."}},
+  {"scene": "🍰 ½ ½", "mood": "happy", "say": {"en": "Two perfect halves! If one piece was bigger, his sister would take it. So the best plan was to make them equal.", "pt": "Duas metades perfeitas! Se uma fatia fosse maior, a irmã ficava com ela. Por isso, o melhor plano era fazê-las iguais.", "he": "שני חצאים מושלמים! אם חתיכה אחת הייתה גדולה יותר, אחותו הייתה לוקחת אותה. אז התוכנית הכי טובה הייתה לעשות אותן שוות."}}],
+ "reveal": {"en": "A half is one of two equal parts, written ½. 'You cut, I choose' makes the cutter want equal halves, so nobody needs to argue. Mathematicians have studied this fair-sharing trick for a long time.", "pt": "Metade é uma de duas partes iguais, e escreve-se ½. 'Tu cortas, eu escolho' faz quem corta querer metades iguais, por isso ninguém precisa de discutir. Os matemáticos estudam este truque de dividir com justiça há muito tempo.", "he": "חצי זה אחד משני חלקים שווים, וכותבים אותו ½. 'אתה חותך, אני בוחר' גורם למי שחותך לרצות חצאים שווים, ואז אף אחד לא צריך להתווכח. מתמטיקאים חוקרים את הטריק הזה של חלוקה הוגנת כבר הרבה זמן."},
+ "mission": {"en": "Use 'you cut, I choose' the next time you share something today: a snack, toys, or turns.", "pt": "Usa o 'tu cortas, eu escolho' da próxima vez que dividires alguma coisa hoje: um lanche, brinquedos ou vezes.", "he": "תשתמשו ב'אתה חותך, אני בוחר' בפעם הבאה שאתם מתחלקים במשהו היום: חטיף, צעצועים או תורות."},
+ "dinner": {"en": "How could three people share a cake fairly?", "pt": "Como podiam três pessoas dividir um bolo com justiça?", "he": "איך שלושה אנשים יכולים להתחלק בעוגה בהוגנות?"}
+},
+{
+ "id": "speak-up", "schema": 1, "n": 48, "cat": "ethics", "emoji": "📣",
+ "title": {"en": "Speaking up", "pt": "Ter coragem de falar", "he": "לא לשתוק"},
+ "idea": {"en": "When you see someone being treated badly, doing something, even small, is better than just watching.", "pt": "Quando vês alguém a ser maltratado, fazer alguma coisa, mesmo pequena, é melhor do que só ficar a ver.", "he": "כשרואים שמישהו מתנהגים אליו רע, לעשות משהו, אפילו קטן, עדיף על רק להסתכל."},
+ "hook": {"en": "Some kids are laughing at a boy's drawing and he looks sad. What can Lumi do?", "pt": "Uns miúdos estão a gozar com o desenho de um menino, e ele parece triste. O que pode o Lumi fazer?", "he": "כמה ילדים צוחקים על הציור של ילד, והוא נראה עצוב. מה לומי יכול לעשות?"},
+ "options": [
+  {"en": "Tell a grown up", "pt": "Contar a um adulto", "he": "לספר למבוגר"},
+  {"en": "Say 'Stop, that's not nice'", "pt": "Dizer 'Parem, isso não se faz'", "he": "להגיד 'תפסיקו, זה לא יפה'"},
+  {"en": "Go and stand next to the boy", "pt": "Ir para ao pé do menino", "he": "ללכת לעמוד ליד הילד"}],
+ "answer": null,
+ "story": [
+  {"scene": "🖍️ 😂 😢", "mood": "think", "say": {"en": "'Look at his horse, it looks like a potato!' Some kids laughed. The boy hid his drawing. Lumi felt bad, but he stayed still.", "pt": "'Olhem para o cavalo dele, parece uma batata!' Alguns miúdos riram-se. O menino escondeu o desenho. O Lumi sentiu-se mal, mas ficou quieto.", "he": "'תראו את הסוס שלו, הוא נראה כמו תפוח אדמה!' כמה ילדים צחקו. הילד החביא את הציור. ללומי היה רע, אבל הוא לא זז."}},
+  {"scene": "💭 💪", "mood": "curious", "say": {"en": "His heart beat fast. 'If I say something, they might laugh at me too.' But then he thought: what if it was my drawing?", "pt": "O coração batia depressa. 'Se eu disser alguma coisa, podem gozar comigo também.' Mas depois pensou: e se fosse o meu desenho?", "he": "הלב שלו פעם מהר. 'אם אגיד משהו, אולי יצחקו גם עליי.' אבל אז הוא חשב: ומה אם זה היה הציור שלי?"}},
+  {"scene": "🧍 🧍 🐴", "mood": "happy", "say": {"en": "He walked over and said: 'I like your horse.' Another kid came too. The laughing stopped. Sometimes one brave person is all it takes.", "pt": "Foi ter com ele e disse: 'Gosto do teu cavalo.' Outro miúdo também veio. As gargalhadas pararam. Às vezes basta uma pessoa corajosa.", "he": "הוא ניגש ואמר: 'אני אוהב את הסוס שלך.' עוד ילד הצטרף. הצחוק נפסק. לפעמים מספיק אדם אחד אמיץ."}}],
+ "reveal": {"en": "All three ideas show something important: you can speak up, stand by the person, or tell a grown up. Each one helps. When one person does something, others often follow.", "pt": "As três ideias mostram uma coisa importante: podes falar, ficar ao lado da pessoa, ou contar a um adulto. Todas ajudam. Quando uma pessoa faz alguma coisa, os outros muitas vezes vão atrás.", "he": "כל שלושת הרעיונות מראים משהו חשוב: אפשר להגיד משהו, לעמוד ליד האדם, או לספר למבוגר. כל אחד מהם עוזר. כשאדם אחד עושה משהו, אחרים הרבה פעמים מצטרפים."},
+ "mission": {"en": "With a grown up, practise a short sentence you could say if someone is being mean, like 'Stop, that's not OK.'", "pt": "Com um adulto, pratica uma frase curta que podias dizer se alguém estiver a ser mau, como 'Para, isso não está bem.'", "he": "עם מבוגר, תתאמנו על משפט קצר שאפשר להגיד אם מישהו מתנהג רע, כמו 'תפסיק, זה לא בסדר.'"},
+ "dinner": {"en": "Have you ever seen someone stand up for another person? What happened?", "pt": "Já viste alguém defender outra pessoa? O que aconteceu?", "he": "ראיתם פעם מישהו שעמד לצד מישהו אחר? מה קרה?"}
+},
+{
+ "id": "boredom-ideas", "schema": 1, "n": 49, "cat": "creativity", "emoji": "🥱",
+ "title": {"en": "Bored is a beginning", "pt": "O tédio é um começo", "he": "שעמום הוא התחלה"},
+ "idea": {"en": "When you're bored, your mind starts to wander, and that's often when new ideas appear.", "pt": "Quando estás aborrecido, a cabeça começa a passear, e é muitas vezes aí que aparecem ideias novas.", "he": "כשמשתעממים, המחשבות מתחילות לשוטט, והרבה פעמים דווקא אז מופיעים רעיונות חדשים."},
+ "hook": {"en": "There's nothing to do and no screens. What happens if Lumi just waits a bit?", "pt": "Não há nada para fazer e não há ecrãs. O que acontece se o Lumi esperar um bocadinho?", "he": "אין מה לעשות ואין מסכים. מה יקרה אם לומי רק יחכה קצת?"},
+ "options": [
+  {"en": "He'll be bored forever", "pt": "Fica aborrecido para sempre", "he": "ישתעמם לנצח"},
+  {"en": "He'll probably think of something", "pt": "Provavelmente lembra-se de alguma coisa", "he": "כנראה יעלה לו רעיון"}],
+ "answer": 1,
+ "story": [
+  {"scene": "😩 🛋️", "mood": "sleepy", "say": {"en": "'I'm SO bored,' groaned Lumi, lying upside down on the sofa. 'There's nothing to do!' Nobody answered.", "pt": "'Estou TÃO aborrecido', resmungou o Lumi, deitado de pernas para o ar no sofá. 'Não há nada para fazer!' Ninguém respondeu.", "he": "'משעמם לי נורא,' נאנח לומי, שוכב הפוך על הספה. 'אין מה לעשות!' אף אחד לא ענה."}},
+  {"scene": "📦 👀", "mood": "think", "say": {"en": "He stared at the ceiling. Then at an empty box. Then at the box again. Hmm. A box could be... a robot head? A boat? A rocket?", "pt": "Olhou para o teto. Depois para uma caixa vazia. Depois outra vez para a caixa. Hum. Uma caixa podia ser... uma cabeça de robô? Um barco? Um foguetão?", "he": "הוא בהה בתקרה. אחר כך בקופסה ריקה. ואז שוב בקופסה. הממ. קופסה יכולה להיות... ראש של רובוט? סירה? טיל?"}},
+  {"scene": "🚀 📦 😄", "mood": "happy", "say": {"en": "An hour later, Lumi was flying a cardboard rocket to Mars. The boredom had turned into an adventure.", "pt": "Uma hora depois, o Lumi estava a voar para Marte num foguetão de cartão. O tédio tinha-se transformado numa aventura.", "he": "שעה אחר כך, לומי טס למאדים בטיל מקרטון. השעמום הפך להרפתקה."}}],
+ "reveal": {"en": "Boredom is your brain asking for something new. If you don't fill it right away, your imagination switches on. Many people say their best ideas came in the shower or on a walk, with nothing to do.", "pt": "O tédio é o cérebro a pedir uma coisa nova. Se não o encheres logo, a imaginação acende-se. Muitas pessoas dizem que as melhores ideias lhes vieram no duche ou a passear, sem nada para fazer.", "he": "שעמום זה המוח שמבקש משהו חדש. אם לא ממלאים אותו מיד, הדמיון נדלק. הרבה אנשים אומרים שהרעיונות הכי טובים שלהם הגיעו במקלחת או בהליכה, כשלא היה מה לעשות."},
+ "mission": {"en": "Spend 15 minutes today with no screens and no plan. See what idea shows up.", "pt": "Passa hoje 15 minutos sem ecrãs e sem plano. Vê que ideia aparece.", "he": "תבלו היום 15 דקות בלי מסכים ובלי תוכנית. תראו איזה רעיון יופיע."},
+ "dinner": {"en": "What's the best thing you ever made when you were bored?", "pt": "Qual foi a melhor coisa que fizeste quando estavas aborrecido?", "he": "מה הדבר הכי טוב שעשיתם פעם כשהשתעממתם?"}
+},
+{
+ "id": "habits", "schema": 1, "n": 50, "cat": "growth", "emoji": "🪥",
+ "title": {"en": "Habits run on autopilot", "pt": "Os hábitos andam sozinhos", "he": "הרגלים עובדים לבד"},
+ "idea": {"en": "A habit is something you do so often that you don't need to think about it. Stick a new habit to an old one.", "pt": "Um hábito é uma coisa que fazes tantas vezes que já nem pensas nela. Cola um hábito novo a um antigo.", "he": "הרגל זה משהו שעושים כל כך הרבה פעמים שכבר לא צריך לחשוב עליו. מדביקים הרגל חדש להרגל ישן."},
+ "hook": {"en": "Do you think about every step when you brush your teeth?", "pt": "Pensas em cada passo quando lavas os dentes?", "he": "אתם חושבים על כל שלב כשאתם מצחצחים שיניים?"},
+ "options": [
+  {"en": "Yes, every step", "pt": "Sim, em todos", "he": "כן, על כל שלב"},
+  {"en": "No, I just do it", "pt": "Não, faço e pronto", "he": "לא, פשוט עושה"}],
+ "answer": 1,
+ "story": [
+  {"scene": "🪥 😐", "mood": "curious", "say": {"en": "Every morning, Lumi brushed his teeth without thinking. His hands just knew. 'How did that happen?' he wondered.", "pt": "Todas as manhãs, o Lumi lavava os dentes sem pensar. As mãos já sabiam. 'Como é que isto aconteceu?', perguntou-se.", "he": "כל בוקר לומי צחצח שיניים בלי לחשוב. הידיים פשוט ידעו. 'איך זה קרה?' הוא תהה."}},
+  {"scene": "📖 ❌", "mood": "think", "say": {"en": "He wanted a new habit: reading every day. But he kept forgetting. Days went by and the book stayed closed.", "pt": "Queria um hábito novo: ler todos os dias. Mas esquecia-se sempre. Os dias passavam e o livro continuava fechado.", "he": "הוא רצה הרגל חדש: לקרוא כל יום. אבל הוא כל הזמן שכח. ימים עברו והספר נשאר סגור."}},
+  {"scene": "🪥 ➕ 📖", "mood": "happy", "say": {"en": "So he put the book next to his toothbrush. Brush teeth, then read one page. Soon, it happened by itself!", "pt": "Então pôs o livro ao lado da escova de dentes. Lavar os dentes, e depois ler uma página. Pouco tempo depois, já acontecia sozinho!", "he": "אז הוא שם את הספר ליד מברשת השיניים. מצחצחים שיניים, ואז קוראים עמוד. תוך זמן קצר זה קרה מעצמו!"}}],
+ "reveal": {"en": "Your brain loves to save energy, so it turns repeated actions into autopilot. To build a new habit, attach it to one you already have, keep it tiny, and do it at the same time every day.", "pt": "O cérebro adora poupar energia, por isso transforma as ações repetidas em piloto automático. Para criar um hábito novo, junta-o a um que já tens, faz com que seja pequenino e fá-lo à mesma hora todos os dias.", "he": "המוח אוהב לחסוך כוח, אז הוא הופך פעולות שחוזרות לטייס אוטומטי. כדי לבנות הרגל חדש, מחברים אותו להרגל שכבר יש, משאירים אותו קטנטן, ועושים אותו באותה שעה כל יום."},
+ "mission": {"en": "Choose a new tiny habit and stick it to an old one. Example: after I put on my shoes, I drink a glass of water.", "pt": "Escolhe um hábito novo pequenino e cola-o a um antigo. Por exemplo: depois de calçar os sapatos, bebo um copo de água.", "he": "תבחרו הרגל חדש קטנטן ותדביקו אותו להרגל ישן. למשל: אחרי שאני נועל נעליים, אני שותה כוס מים."},
+ "dinner": {"en": "Which habit in our family would you like to start? Which would you like to stop?", "pt": "Que hábito gostavas de começar na nossa família? E qual gostavas de acabar?", "he": "איזה הרגל הייתם רוצים להתחיל במשפחה שלנו? ואיזה הייתם רוצים להפסיק?"}
+}
+]

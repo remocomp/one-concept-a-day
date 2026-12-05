@@ -1,0 +1,182 @@
+[
+{
+ "id": "needs-wants", "schema": 1, "n": 11, "cat": "money", "emoji": "🧥",
+ "title": {"en": "Needs and wants", "pt": "Precisar e querer", "he": "צריך ורוצה"},
+ "idea": {"en": "A need is something you must have to live well. A want is something nice to have. Needs come first.", "pt": "Uma necessidade é algo de que precisas para viver bem. Um desejo é algo bom de ter. Primeiro vêm as necessidades.", "he": "צורך זה משהו שחייבים כדי לחיות טוב. רצון זה משהו שנחמד שיהיה. קודם באים הצרכים."},
+ "hook": {"en": "It's winter and cold. Lumi has money for only one thing. Which is a need?", "pt": "É inverno e está frio. O Lumi só tem dinheiro para uma coisa. Qual é uma necessidade?", "he": "חורף וקר. ללומי יש כסף רק לדבר אחד. מה מהם צורך?"},
+ "options": [
+  {"en": "A warm coat", "pt": "Um casaco quente", "he": "מעיל חם"},
+  {"en": "A new video game", "pt": "Um jogo novo", "he": "משחק מחשב חדש"},
+  {"en": "A giant lollipop", "pt": "Um chupa-chupa gigante", "he": "סוכרייה על מקל ענקית"}],
+ "answer": 0,
+ "story": [
+  {"scene": "❄️ 🥶", "mood": "think", "say": {"en": "Brrr! Lumi's old coat had a big hole. The wind came straight in. But in the shop window there was a shiny new game.", "pt": "Brrr! O casaco velho do Lumi tinha um buraco enorme. O vento entrava por ali dentro. Mas na montra havia um jogo novo e brilhante.", "he": "ברררר! במעיל הישן של לומי היה חור גדול. הרוח נכנסה ישר פנימה. אבל בחלון הראווה היה משחק חדש ונוצץ."}},
+  {"scene": "🎮 ❓ 🧥", "mood": "curious", "say": {"en": "Lumi asked himself: can I live without this? Without the game, I'm a bit bored. Without a coat, I'm cold and maybe sick.", "pt": "O Lumi perguntou a si mesmo: consigo viver sem isto? Sem o jogo, fico um bocadinho aborrecido. Sem casaco, fico com frio e talvez doente.", "he": "לומי שאל את עצמו: אפשר לחיות בלי זה? בלי המשחק, קצת משעמם לי. בלי מעיל, קר לי ואולי אהיה חולה."}},
+  {"scene": "🧥 😊", "mood": "happy", "say": {"en": "He bought the coat. The game went on his wish list. Maybe for his birthday!", "pt": "Comprou o casaco. O jogo foi para a lista de desejos. Talvez no dia de anos!", "he": "הוא קנה את המעיל. המשחק נכנס לרשימת המשאלות. אולי ליום ההולדת!"}}],
+ "reveal": {"en": "Needs are things like food, water, a home, clothes and care. Wants make life more fun, and that's fine too. Smart spenders cover the needs first, then choose their wants carefully.", "pt": "As necessidades são coisas como comida, água, casa, roupa e cuidados. Os desejos tornam a vida mais divertida, e isso também é bom. Quem gasta bem trata primeiro das necessidades e depois escolhe bem os desejos.", "he": "צרכים הם דברים כמו אוכל, מים, בית, בגדים וטיפול. רצונות הופכים את החיים לכיפיים יותר, וגם זה בסדר. מי שמוציא כסף בחוכמה דואג קודם לצרכים, ואז בוחר בזהירות את הרצונות."},
+ "mission": {"en": "Look in the fridge or the cupboard. Find three needs and three wants.", "pt": "Espreita no frigorífico ou no armário. Encontra três necessidades e três desejos.", "he": "תציצו במקרר או בארון. מצאו שלושה צרכים ושלושה רצונות."},
+ "dinner": {"en": "What is one want you would give up for a whole week?", "pt": "De que desejo abdicavas durante uma semana inteira?", "he": "על איזה רצון אחד הייתם מוותרים לשבוע שלם?"}
+},
+{
+ "id": "why-ships-float", "schema": 1, "n": 12, "cat": "science", "emoji": "🚢",
+ "title": {"en": "Why ships float", "pt": "Porque flutuam os barcos", "he": "למה ספינות צפות"},
+ "idea": {"en": "Shape matters: a heavy thing can float if it is shaped to push away lots of water.", "pt": "A forma conta: uma coisa pesada pode flutuar se tiver uma forma que afaste muita água.", "he": "הצורה חשובה: דבר כבד יכול לצוף אם יש לו צורה שדוחקת הרבה מים הצידה."},
+ "hook": {"en": "A metal nail sinks in water. A giant ship is made of metal. Why doesn't the ship sink?", "pt": "Um prego de metal vai ao fundo. Um navio enorme é feito de metal. Porque é que o navio não vai ao fundo?", "he": "מסמר מתכת שוקע במים. ספינה ענקית עשויה ממתכת. למה הספינה לא שוקעת?"},
+ "options": [
+  {"en": "It has a motor", "pt": "Tem motor", "he": "יש לה מנוע"},
+  {"en": "Its shape is hollow and wide", "pt": "É oca e larga", "he": "היא חלולה ורחבה"},
+  {"en": "The sea is very strong", "pt": "O mar é muito forte", "he": "הים מאוד חזק"}],
+ "answer": 1,
+ "story": [
+  {"scene": "🟤 💧", "mood": "think", "say": {"en": "Lumi squeezed some clay into a ball and put it in the bath. Plop! Straight to the bottom.", "pt": "O Lumi apertou um bocado de plasticina numa bola e pô-la na banheira. Ploc! Foi logo ao fundo.", "he": "לומי לחץ פלסטלינה לכדור ושם אותו באמבטיה. פלופ! ישר לתחתית."}},
+  {"scene": "🥣 💧", "mood": "curious", "say": {"en": "Then he pressed the same clay into a wide, thin bowl, like a little boat. He put it on the water very gently...", "pt": "Depois espalmou a mesma plasticina numa taça larga e fina, como um barquinho. Pousou-a na água com muito cuidado...", "he": "אחר כך הוא לחץ את אותה פלסטלינה לקערה רחבה ודקה, כמו סירה קטנה. הוא הניח אותה על המים בעדינות..."}},
+  {"scene": "⛵ 😮", "mood": "wow", "say": {"en": "It floated! Same clay, same weight. Only the shape had changed.", "pt": "Flutuou! A mesma plasticina, o mesmo peso. Só a forma tinha mudado.", "he": "היא צפה! אותה פלסטלינה, אותו משקל. רק הצורה השתנתה."}}],
+ "reveal": {"en": "When something sits in water, it pushes water out of the way, and the water pushes back up. A wide, hollow shape pushes away lots of water, so the push back is strong enough to hold it up. That's how huge ships float.", "pt": "Quando uma coisa está na água, empurra água para o lado, e a água empurra-a para cima. Uma forma larga e oca afasta muita água, e esse empurrão chega para a segurar. É assim que os navios enormes flutuam.", "he": "כשמשהו נמצא במים, הוא דוחק מים הצידה, והמים דוחפים אותו בחזרה למעלה. צורה רחבה וחלולה דוחקת הרבה מים, אז הדחיפה למעלה מספיק חזקה כדי להחזיק אותה. ככה ספינות ענקיות צפות."},
+ "mission": {"en": "Make a ball of aluminium foil and a little foil boat. Put both in water. How many coins can the boat carry?", "pt": "Faz uma bola de papel de alumínio e um barquinho de alumínio. Põe os dois na água. Quantas moedas aguenta o barco?", "he": "תעשו כדור מנייר כסף וסירה קטנה מנייר כסף. שימו את שניהם במים. כמה מטבעות הסירה יכולה לשאת?"},
+ "dinner": {"en": "Why do you think you float better when you lie flat on the water?", "pt": "Porque achas que flutuas melhor deitado de barriga para cima na água?", "he": "למה לדעתכם צפים טוב יותר כששוכבים שטוח על המים?"}
+},
+{
+ "id": "teamwork-geese", "schema": 1, "n": 13, "cat": "people", "emoji": "🪿",
+ "title": {"en": "Stronger together", "pt": "Juntos somos mais fortes", "he": "ביחד חזקים יותר"},
+ "idea": {"en": "When people help each other and take turns, everyone can go further than alone.", "pt": "Quando as pessoas se ajudam e trocam de vez, todos chegam mais longe do que sozinhos.", "he": "כשאנשים עוזרים זה לזה ומתחלפים, כולם מגיעים רחוק יותר מאשר לבד."},
+ "hook": {"en": "Why do big birds often fly in the shape of a V?", "pt": "Porque é que muitas aves grandes voam em forma de V?", "he": "למה ציפורים גדולות עפות הרבה פעמים בצורת V?"},
+ "options": [
+  {"en": "It looks nice", "pt": "Fica bonito", "he": "זה יפה"},
+  {"en": "To save energy", "pt": "Para pouparem energia", "he": "כדי לחסוך כוח"},
+  {"en": "The leader is the boss", "pt": "O da frente é o chefe", "he": "מי שמקדימה הוא הבוס"}],
+ "answer": 1,
+ "story": [
+  {"scene": "🪿 🌍", "mood": "curious", "say": {"en": "Every autumn, a flock of geese flies thousands of kilometres to a warmer place. That's a very long trip for small wings!", "pt": "Todos os outonos, um bando de gansos voa milhares de quilómetros até um sítio mais quente. É uma viagem muito comprida para umas asas tão pequenas!", "he": "כל סתיו להקת אווזים עפה אלפי קילומטרים למקום חם יותר. זה מסע ארוך מאוד בשביל כנפיים קטנות!"}},
+  {"scene": "🪿🪿🪿", "mood": "wow", "say": {"en": "Each bird flies a little behind the one in front. The air from the wings ahead helps lift it, so flying is easier.", "pt": "Cada ave voa um pouco atrás da da frente. O ar das asas da frente ajuda a levantá-la, por isso voar fica mais fácil.", "he": "כל ציפור עפה קצת מאחורי זו שלפניה. האוויר מהכנפיים שלפנים עוזר להרים אותה, וככה קל יותר לעוף."}},
+  {"scene": "🔄 🪿", "mood": "happy", "say": {"en": "But the bird at the front works hardest. So they take turns! When the leader gets tired, it moves back and another one goes first.", "pt": "Mas a ave da frente é a que se cansa mais. Por isso, trocam! Quando a da frente se cansa, vai para trás e outra passa para a frente.", "he": "אבל הציפור שבראש מתאמצת הכי הרבה. אז הן מתחלפות! כשהמובילה מתעייפת, היא עוברת אחורה ומישהי אחרת מובילה."}}],
+ "reveal": {"en": "Scientists found that birds flying in a V really do save energy, and they swap places at the front. Teams work the same way: share the hard jobs, help the one behind, and everyone gets there.", "pt": "Os cientistas descobriram que as aves que voam em V poupam mesmo energia, e trocam de lugar à frente. As equipas funcionam assim: dividem os trabalhos difíceis, ajudam quem vem atrás, e todos chegam lá.", "he": "מדענים גילו שציפורים שעפות בצורת V באמת חוסכות כוח, והן מתחלפות בראש. צוותים עובדים אותו דבר: מתחלקים בעבודה הקשה, עוזרים למי שמאחור, וכולם מגיעים."},
+ "mission": {"en": "Do a hard job at home as a team, like tidying a room. Take turns doing the hardest part.", "pt": "Façam um trabalho difícil em casa em equipa, como arrumar um quarto. Troquem de vez na parte mais difícil.", "he": "תעשו משימה קשה בבית כצוות, כמו לסדר חדר. תתחלפו בחלק הכי קשה."},
+ "dinner": {"en": "Who helped you today without being asked?", "pt": "Quem te ajudou hoje sem tu pedires?", "he": "מי עזר לכם היום בלי שביקשתם?"}
+},
+{
+ "id": "fact-or-opinion", "schema": 1, "n": 14, "cat": "thinking", "emoji": "🔍",
+ "title": {"en": "Fact or opinion?", "pt": "Facto ou opinião?", "he": "עובדה או דעה?"},
+ "idea": {"en": "A fact can be checked and is true for everyone. An opinion is what someone thinks or feels.", "pt": "Um facto pode ser verificado e é verdade para todos. Uma opinião é o que alguém pensa ou sente.", "he": "עובדה אפשר לבדוק, והיא נכונה לכולם. דעה היא מה שמישהו חושב או מרגיש."},
+ "hook": {"en": "Which one is a fact?", "pt": "Qual destas é um facto?", "he": "מה מהם עובדה?"},
+ "options": [
+  {"en": "Pizza is the best food", "pt": "A pizza é a melhor comida", "he": "פיצה זה האוכל הכי טוב"},
+  {"en": "A spider has eight legs", "pt": "Uma aranha tem oito patas", "he": "לעכביש יש שמונה רגליים"},
+  {"en": "Spiders are scary", "pt": "As aranhas metem medo", "he": "עכבישים מפחידים"}],
+ "answer": 1,
+ "story": [
+  {"scene": "🍕 😋", "mood": "happy", "say": {"en": "'Pizza is the best food in the world!' said Lumi. 'No, sushi is!' said his friend. They argued and argued.", "pt": "'A pizza é a melhor comida do mundo!', disse o Lumi. 'Não, é o sushi!', disse o amigo. Discutiram e discutiram.", "he": "'פיצה זה האוכל הכי טוב בעולם!' אמר לומי. 'לא, סושי!' אמר החבר שלו. הם התווכחו והתווכחו."}},
+  {"scene": "🕷️ 🔍", "mood": "curious", "say": {"en": "Then a spider walked by. 'It has eight legs,' said Lumi. They counted together: one, two... eight! No arguing this time.", "pt": "De repente passou uma aranha. 'Tem oito patas', disse o Lumi. Contaram juntos: uma, duas... oito! Desta vez ninguém discutiu.", "he": "פתאום עבר עכביש. 'יש לו שמונה רגליים,' אמר לומי. הם ספרו יחד: אחת, שתיים... שמונה! הפעם אף אחד לא התווכח."}},
+  {"scene": "🤝", "mood": "think", "say": {"en": "Lumi understood: you can check a fact. But 'best food' is a feeling. They can both be right about what they like!", "pt": "O Lumi percebeu: um facto pode-se verificar. Mas 'a melhor comida' é um gosto. Os dois podem ter razão sobre aquilo de que gostam!", "he": "לומי הבין: עובדה אפשר לבדוק. אבל 'האוכל הכי טוב' זה טעם אישי. שניהם יכולים להיות צודקים לגבי מה שהם אוהבים!"}}],
+ "reveal": {"en": "Facts can be counted, measured or looked up. Opinions use words like best, ugly, boring or scary. Both are useful, but it helps to know which one you are hearing.", "pt": "Os factos podem ser contados, medidos ou procurados. As opiniões usam palavras como melhor, feio, aborrecido ou assustador. Os dois são úteis, mas ajuda saber qual estás a ouvir.", "he": "עובדות אפשר לספור, למדוד או לחפש. בדעות יש מילים כמו הכי טוב, מכוער, משעמם או מפחיד. שתיהן שימושיות, אבל עוזר לדעת מה שומעים."},
+ "mission": {"en": "Today, catch three facts and three opinions that people say at home. Say them out loud: fact or opinion?", "pt": "Hoje, apanha três factos e três opiniões que as pessoas digam em casa. Diz em voz alta: facto ou opinião?", "he": "היום, תתפסו שלוש עובדות ושלוש דעות שאנשים אומרים בבית. תגידו בקול: עובדה או דעה?"},
+ "dinner": {"en": "Say one fact and one opinion about the food on your plate.", "pt": "Diz um facto e uma opinião sobre a comida do teu prato.", "he": "תגידו עובדה אחת ודעה אחת על האוכל שבצלחת שלכם."}
+},
+{
+ "id": "bees-pollination", "schema": 1, "n": 15, "cat": "nature", "emoji": "🐝",
+ "title": {"en": "Bees make fruit happen", "pt": "As abelhas fazem nascer fruta", "he": "דבורים עוזרות לפירות לגדול"},
+ "idea": {"en": "Many plants need animals like bees to carry pollen from flower to flower, so fruit can grow.", "pt": "Muitas plantas precisam de animais como as abelhas para levar o pólen de flor em flor, para a fruta poder crescer.", "he": "הרבה צמחים צריכים בעלי חיים כמו דבורים שיעבירו אבקה מפרח לפרח, כדי שיגדלו פירות."},
+ "hook": {"en": "Where does an apple come from, before it is an apple?", "pt": "De onde vem uma maçã, antes de ser maçã?", "he": "מאיפה מגיע תפוח, לפני שהוא תפוח?"},
+ "options": [
+  {"en": "From a flower", "pt": "De uma flor", "he": "מפרח"},
+  {"en": "From a leaf", "pt": "De uma folha", "he": "מעלה"},
+  {"en": "From the roots", "pt": "Das raízes", "he": "מהשורשים"}],
+ "answer": 0,
+ "story": [
+  {"scene": "🌸 🌳", "mood": "curious", "say": {"en": "In spring, the apple tree was covered in white and pink flowers. Lumi saw a bee buzzing from one flower to the next.", "pt": "Na primavera, a macieira ficou coberta de flores brancas e cor-de-rosa. O Lumi viu uma abelha a zumbir de flor em flor.", "he": "באביב, עץ התפוח התכסה בפרחים לבנים וורודים. לומי ראה דבורה מזמזמת מפרח לפרח."}},
+  {"scene": "🐝 ✨ 🌸", "mood": "think", "say": {"en": "The bee was drinking sweet nectar. But yellow dust, called pollen, stuck to her fuzzy body, and she carried it to the next flower.", "pt": "A abelha estava a beber néctar doce. Mas um pó amarelo, chamado pólen, colava-se ao corpo peludo dela, e ela levava-o para a flor seguinte.", "he": "הדבורה שתתה צוף מתוק. אבל אבקה צהובה נדבקה לגוף השעיר שלה, והיא העבירה אותה לפרח הבא."}},
+  {"scene": "🍎 🍎 🍎", "mood": "wow", "say": {"en": "In autumn, Lumi came back. Where the flowers had been, there were apples! The bee had helped make them.", "pt": "No outono, o Lumi voltou. Onde antes havia flores, agora havia maçãs! A abelha tinha ajudado a fazê-las.", "he": "בסתיו לומי חזר. איפה שהיו הפרחים, היו תפוחים! הדבורה עזרה ליצור אותם."}}],
+ "reveal": {"en": "When pollen moves from flower to flower, the flower can turn into a fruit with seeds inside. Bees, butterflies and even bats do this job. Without them we would have far fewer apples, strawberries and almonds.", "pt": "Quando o pólen passa de flor em flor, a flor pode transformar-se num fruto com sementes lá dentro. As abelhas, as borboletas e até os morcegos fazem este trabalho. Sem eles, haveria muito menos maçãs, morangos e amêndoas.", "he": "כשאבקה עוברת מפרח לפרח, הפרח יכול להפוך לפרי עם זרעים בפנים. דבורים, פרפרים ואפילו עטלפים עושים את העבודה הזאת. בלעדיהם היו לנו הרבה פחות תפוחים, תותים ושקדים."},
+ "mission": {"en": "Find a flower outside and look inside it. Can you see the yellow pollen? Count how many different insects visit flowers today.", "pt": "Encontra uma flor lá fora e espreita lá para dentro. Consegues ver o pólen amarelo? Conta quantos insetos diferentes visitam flores hoje.", "he": "מצאו פרח בחוץ ותציצו לתוכו. רואים את האבקה הצהובה? תספרו כמה חרקים שונים מבקרים בפרחים היום."},
+ "dinner": {"en": "Which food on the table started as a flower?", "pt": "Que comida na mesa começou por ser uma flor?", "he": "איזה אוכל על השולחן התחיל בתור פרח?"}
+},
+{
+ "id": "heart-pump", "schema": 1, "n": 16, "cat": "body", "emoji": "❤️",
+ "title": {"en": "The pump that never stops", "pt": "A bomba que nunca para", "he": "המשאבה שלא עוצרת"},
+ "idea": {"en": "Your heart is a muscle that pumps blood around your body, day and night, all your life.", "pt": "O coração é um músculo que bombeia sangue pelo corpo todo, dia e noite, a vida inteira.", "he": "הלב הוא שריר ששואב דם לכל הגוף, ביום ובלילה, כל החיים."},
+ "hook": {"en": "How big is your heart?", "pt": "De que tamanho é o teu coração?", "he": "כמה גדול הלב שלכם?"},
+ "options": [
+  {"en": "Like a pea", "pt": "Como uma ervilha", "he": "כמו אפונה"},
+  {"en": "Like your fist", "pt": "Como o teu punho", "he": "כמו האגרוף שלכם"},
+  {"en": "Like a football", "pt": "Como uma bola de futebol", "he": "כמו כדורגל"}],
+ "answer": 1,
+ "story": [
+  {"scene": "✊ ❤️", "mood": "curious", "say": {"en": "Lumi made a fist and squeezed it. Open, close. Open, close. 'That's what my heart is doing right now,' he said.", "pt": "O Lumi fechou a mão e apertou-a. Abre, fecha. Abre, fecha. 'É isto que o meu coração está a fazer agora', disse ele.", "he": "לומי קפץ אגרוף ולחץ. פותח, סוגר. פותח, סוגר. 'זה מה שהלב שלי עושה עכשיו,' הוא אמר."}},
+  {"scene": "🏃 💓💓💓", "mood": "wow", "say": {"en": "He ran around the garden ten times. Then he put his hand on his chest. Boom boom boom! So fast!", "pt": "Deu dez voltas ao jardim a correr. Depois pôs a mão no peito. Bum bum bum! Tão rápido!", "he": "הוא רץ עשר פעמים מסביב לגינה. ואז שם יד על החזה. בום בום בום! כל כך מהר!"}},
+  {"scene": "😴 💓", "mood": "sleepy", "say": {"en": "At night, while he slept, his heart kept going, slower and calmer. It never takes a day off.", "pt": "À noite, enquanto ele dormia, o coração continuou a bater, mais devagar e mais calmo. Nunca tira um dia de folga.", "he": "בלילה, כשהוא ישן, הלב המשיך לפעום, לאט יותר ורגוע יותר. הוא אף פעם לא לוקח יום חופש."}}],
+ "reveal": {"en": "Your heart is about the size of your fist. It beats around 100,000 times every day, pushing blood that carries air and food to every part of you. When you run, your muscles need more, so it beats faster.", "pt": "O teu coração é mais ou menos do tamanho do teu punho. Bate cerca de 100 000 vezes por dia e empurra o sangue que leva ar e alimento a todas as partes do corpo. Quando corres, os músculos precisam de mais, por isso bate mais depressa.", "he": "הלב שלכם בערך בגודל האגרוף שלכם. הוא פועם בערך 100,000 פעמים ביום, ודוחף דם שמביא אוויר ומזון לכל חלק בגוף. כשרצים, השרירים צריכים יותר, אז הוא פועם מהר יותר."},
+ "mission": {"en": "Put two fingers on your neck or wrist and count your heartbeats for 15 seconds. Then jump 20 times and count again.", "pt": "Põe dois dedos no pescoço ou no pulso e conta os batimentos durante 15 segundos. Depois salta 20 vezes e conta outra vez.", "he": "שימו שתי אצבעות על הצוואר או על פרק היד ותספרו את פעימות הלב במשך 15 שניות. אחר כך תקפצו 20 פעמים ותספרו שוב."},
+ "dinner": {"en": "What makes your heart beat fast: running, being scared, or being excited?", "pt": "O que faz o teu coração bater depressa: correr, ter medo ou estar entusiasmado?", "he": "מה גורם ללב שלכם לפעום מהר: לרוץ, לפחד או להתרגש?"}
+},
+{
+ "id": "chance-coin", "schema": 1, "n": 17, "cat": "math", "emoji": "🪙",
+ "title": {"en": "The coin has no memory", "pt": "A moeda não tem memória", "he": "למטבע אין זיכרון"},
+ "idea": {"en": "Each coin flip is new. What happened before does not change the chance of what comes next.", "pt": "Cada lançamento da moeda é novo. O que aconteceu antes não muda a probabilidade do que vem a seguir.", "he": "כל הטלת מטבע היא חדשה. מה שקרה קודם לא משנה את הסיכוי של מה שיקרה עכשיו."},
+ "hook": {"en": "Lumi flipped a coin 5 times and got heads every time. What will the next flip be?", "pt": "O Lumi atirou uma moeda ao ar 5 vezes e saiu sempre cara. O que vai sair a seguir?", "he": "לומי הטיל מטבע 5 פעמים, ובכל פעם יצא עץ. מה ייצא בפעם הבאה?"},
+ "options": [
+  {"en": "Surely tails now", "pt": "Agora tem de sair coroa", "he": "עכשיו בטוח פלי"},
+  {"en": "Surely heads again", "pt": "Vai sair cara outra vez", "he": "בטוח שוב עץ"},
+  {"en": "Either one, half and half", "pt": "Qualquer uma, metade e metade", "he": "כל אחד מהם, חצי חצי"}],
+ "answer": 2,
+ "story": [
+  {"scene": "🪙 🪙 🪙 🪙 🪙", "mood": "wow", "say": {"en": "Heads, heads, heads, heads, heads! 'Next one has to be tails,' said Lumi. 'It's tails' turn!'", "pt": "Cara, cara, cara, cara, cara! 'A próxima tem de ser coroa', disse o Lumi. 'É a vez da coroa!'", "he": "עץ, עץ, עץ, עץ, עץ! 'הבא חייב להיות פלי,' אמר לומי. 'עכשיו תור הפלי!'"}},
+  {"scene": "🤔 🪙", "mood": "think", "say": {"en": "But the coin doesn't know what happened before. It has no eyes, no brain, no memory. It just spins and lands.", "pt": "Mas a moeda não sabe o que aconteceu antes. Não tem olhos, nem cérebro, nem memória. Só gira e cai.", "he": "אבל המטבע לא יודע מה קרה קודם. אין לו עיניים, אין לו מוח, אין לו זיכרון. הוא רק מסתובב ונוחת."}},
+  {"scene": "⚖️", "mood": "curious", "say": {"en": "Lumi flipped it 100 times and wrote it all down. About half heads, half tails, and sometimes long runs of the same one!", "pt": "O Lumi atirou-a 100 vezes e apontou tudo. Mais ou menos metade cara, metade coroa, e às vezes saía muitas vezes seguidas a mesma!", "he": "לומי הטיל אותו 100 פעמים ורשם הכול. בערך חצי עץ, חצי פלי, ולפעמים יצא אותו דבר הרבה פעמים ברצף!"}}],
+ "reveal": {"en": "Each flip has the same chance: one in two. Long runs happen more often than people think. Thinking 'it's due now' is a common mistake, even for grown ups.", "pt": "Cada lançamento tem a mesma probabilidade: uma em duas. As sequências longas acontecem mais vezes do que as pessoas pensam. Achar que 'agora tem de sair' é um erro comum, até nos adultos.", "he": "בכל הטלה יש אותו סיכוי: אחד משניים. רצפים ארוכים קורים יותר ממה שאנשים חושבים. לחשוב ש'עכשיו זה חייב לקרות' זו טעות נפוצה, גם אצל מבוגרים."},
+ "mission": {"en": "Flip a coin 20 times and write H or T each time. What was your longest run?", "pt": "Atira uma moeda ao ar 20 vezes e escreve cara ou coroa de cada vez. Qual foi a sequência mais longa?", "he": "תטילו מטבע 20 פעמים ותרשמו כל פעם עץ או פלי. מה היה הרצף הכי ארוך?"},
+ "dinner": {"en": "If it rained for five days, is tomorrow sure to be sunny?", "pt": "Se choveu cinco dias, amanhã vai estar sol de certeza?", "he": "אם ירד גשם חמישה ימים, מחר בטוח יהיה שמש?"}
+},
+{
+ "id": "honesty", "schema": 1, "n": 18, "cat": "ethics", "emoji": "🏺",
+ "title": {"en": "Telling the truth", "pt": "Dizer a verdade", "he": "להגיד את האמת"},
+ "idea": {"en": "Honesty builds trust. Telling the truth can be hard, but a lie usually makes things worse.", "pt": "A honestidade cria confiança. Dizer a verdade pode ser difícil, mas uma mentira normalmente piora as coisas.", "he": "כנות בונה אמון. להגיד את האמת יכול להיות קשה, אבל שקר בדרך כלל עושה את המצב גרוע יותר."},
+ "hook": {"en": "Lumi broke a vase by accident. Nobody saw. What should he do?", "pt": "O Lumi partiu uma jarra sem querer. Ninguém viu. O que deve ele fazer?", "he": "לומי שבר אגרטל בטעות. אף אחד לא ראה. מה הוא צריך לעשות?"},
+ "options": [
+  {"en": "Hide the pieces", "pt": "Esconder os cacos", "he": "להחביא את השברים"},
+  {"en": "Say the cat did it", "pt": "Dizer que foi o gato", "he": "להגיד שהחתול עשה את זה"},
+  {"en": "Tell the truth", "pt": "Dizer a verdade", "he": "להגיד את האמת"}],
+ "answer": 2,
+ "story": [
+  {"scene": "🏺 💥", "mood": "wow", "say": {"en": "Crash! The ball hit the vase and it broke into pieces. Lumi's tummy felt tight. Nobody was home.", "pt": "Catrapum! A bola bateu na jarra e ela partiu-se em bocados. O Lumi sentiu um nó na barriga. Não estava ninguém em casa.", "he": "טראח! הכדור פגע באגרטל והוא נשבר לחתיכות. ללומי התכווצה הבטן. אף אחד לא היה בבית."}},
+  {"scene": "🐱 ❓", "mood": "think", "say": {"en": "He looked at the cat. 'I could say it was you,' he whispered. The cat looked back. That felt even worse.", "pt": "Olhou para o gato. 'Podia dizer que foste tu', sussurrou. O gato olhou para ele. Isso ainda o fez sentir pior.", "he": "הוא הסתכל על החתול. 'אני יכול להגיד שזה אתה,' הוא לחש. החתול הסתכל עליו בחזרה. זה הרגיש עוד יותר רע."}},
+  {"scene": "🗣️ 🤗", "mood": "happy", "say": {"en": "When Mum came home, Lumi told her everything. She was sad about the vase, but she hugged him. 'Thank you for telling me.'", "pt": "Quando a mãe chegou, o Lumi contou-lhe tudo. Ela ficou triste com a jarra, mas abraçou-o. 'Obrigada por me contares.'", "he": "כשאמא חזרה הביתה, לומי סיפר לה הכול. היא הצטערה על האגרטל, אבל חיבקה אותו. 'תודה שסיפרת לי.'"}}],
+ "reveal": {"en": "A broken vase can be swept up. Broken trust is much harder to fix. When people know you tell the truth, they believe you, even about hard things. That's worth more than any vase.", "pt": "Uma jarra partida varre-se. A confiança partida é muito mais difícil de arranjar. Quando as pessoas sabem que dizes a verdade, acreditam em ti, mesmo nas coisas difíceis. Isso vale mais do que qualquer jarra.", "he": "אגרטל שבור אפשר לטאטא. אמון שבור הרבה יותר קשה לתקן. כשאנשים יודעים שאתם אומרים את האמת, הם מאמינים לכם, גם בדברים קשים. זה שווה יותר מכל אגרטל."},
+ "mission": {"en": "Ask a grown up: when was a time telling the truth was hard for you? Listen to their story.", "pt": "Pergunta a um adulto: houve alguma vez em que foi difícil dizeres a verdade? Ouve a história.", "he": "תשאלו מבוגר: מתי היה לך קשה להגיד את האמת? תקשיבו לסיפור."},
+ "dinner": {"en": "Is it ever OK to keep a secret? What's the difference between a secret and a lie?", "pt": "Alguma vez é bom guardar um segredo? Qual é a diferença entre um segredo e uma mentira?", "he": "האם לפעמים זה בסדר לשמור סוד? מה ההבדל בין סוד לשקר?"}
+},
+{
+ "id": "lots-of-ideas", "schema": 1, "n": 19, "cat": "creativity", "emoji": "📎",
+ "title": {"en": "Many ideas first", "pt": "Primeiro, muitas ideias", "he": "קודם הרבה רעיונות"},
+ "idea": {"en": "To find a great idea, first think of lots of ideas, even silly ones. Choose later.", "pt": "Para encontrar uma grande ideia, primeiro pensa em muitas, mesmo nas tolas. Escolhe depois.", "he": "כדי למצוא רעיון מעולה, קודם חושבים על הרבה רעיונות, גם מצחיקים. בוחרים אחר כך."},
+ "hook": {"en": "How many different things can you do with one paper clip?", "pt": "Quantas coisas diferentes consegues fazer com um clipe?", "he": "כמה דברים שונים אפשר לעשות עם אטב משרדי אחד?"},
+ "options": [
+  {"en": "Just one: hold paper", "pt": "Só uma: prender papéis", "he": "רק אחד: להחזיק דפים"},
+  {"en": "About five", "pt": "Umas cinco", "he": "בערך חמישה"},
+  {"en": "More than twenty", "pt": "Mais de vinte", "he": "יותר מעשרים"}],
+ "answer": null,
+ "story": [
+  {"scene": "📎", "mood": "think", "say": {"en": "Lumi held a paper clip. 'It holds paper. That's it,' he said. Then Grandma said: 'Give me ten more ideas. Silly ones count!'", "pt": "O Lumi tinha um clipe na mão. 'Prende papéis. Mais nada', disse ele. Então a avó disse: 'Dá-me mais dez ideias. As tolas também contam!'", "he": "לומי החזיק אטב. 'הוא מחזיק דפים. זהו,' הוא אמר. ואז סבתא אמרה: 'תן לי עוד עשרה רעיונות. גם מצחיקים נחשבים!'"}},
+  {"scene": "🎣 🔑 💍", "mood": "curious", "say": {"en": "A tiny fishing hook. A key for a doll's house. A ring. A zipper pull. A bookmark. A hook to hang a picture. The ideas kept coming!", "pt": "Um anzol pequenino. Uma chave para uma casa de bonecas. Um anel. Um puxador para o fecho. Um marcador de livro. Um gancho para pendurar um quadro. As ideias não paravam!", "he": "קרס דיג קטנטן. מפתח לבית בובות. טבעת. ידית לרוכסן. סימנייה. וו לתלות תמונה. הרעיונות לא הפסיקו!"}},
+  {"scene": "💡 💡 💡", "mood": "wow", "say": {"en": "His first idea was the most boring one. The good ones came after he kept going.", "pt": "A primeira ideia foi a mais aborrecida. As boas vieram depois de continuar.", "he": "הרעיון הראשון היה הכי משעמם. הטובים הגיעו אחרי שהוא המשיך."}}],
+ "reveal": {"en": "Every answer is fine here, and some people find over a hundred uses! The trick: don't judge ideas while you make them. First make many, then pick the best. Your tenth idea is often better than your first.", "pt": "Aqui todas as respostas servem, e há quem encontre mais de cem usos! O truque é não julgar as ideias enquanto as tens. Primeiro muitas, depois escolhe a melhor. A décima ideia é muitas vezes melhor do que a primeira.", "he": "כל תשובה טובה כאן, ויש אנשים שמוצאים יותר ממאה שימושים! הטריק: לא לשפוט רעיונות בזמן שממציאים אותם. קודם הרבה, ואז בוחרים את הכי טוב. הרעיון העשירי הרבה פעמים טוב יותר מהראשון."},
+ "mission": {"en": "Pick one ordinary thing, like a spoon or a sock. Together, think of 15 different uses for it.", "pt": "Escolhe uma coisa normal, como uma colher ou uma meia. Juntos, pensem em 15 usos diferentes.", "he": "תבחרו חפץ רגיל, כמו כפית או גרב. ביחד, תחשבו על 15 שימושים שונים בשבילו."},
+ "dinner": {"en": "What's the silliest way to use a fork you can think of?", "pt": "Qual é a maneira mais tola de usar um garfo que te lembras?", "he": "מה השימוש הכי מצחיק במזלג שאתם יכולים לחשוב עליו?"}
+},
+{
+ "id": "little-every-day", "schema": 1, "n": 20, "cat": "growth", "emoji": "🐢",
+ "title": {"en": "A little every day", "pt": "Um bocadinho todos os dias", "he": "קצת כל יום"},
+ "idea": {"en": "Small steps, done every day, add up to big results.", "pt": "Passos pequenos, dados todos os dias, dão resultados grandes.", "he": "צעדים קטנים, כל יום, מצטברים לתוצאות גדולות."},
+ "hook": {"en": "If Lumi reads just one page every day, how many pages will he read in a year?", "pt": "Se o Lumi ler só uma página por dia, quantas páginas lê num ano?", "he": "אם לומי יקרא רק עמוד אחד כל יום, כמה עמודים הוא יקרא בשנה?"},
+ "options": [
+  {"en": "About 30", "pt": "Umas 30", "he": "בערך 30"},
+  {"en": "About 100", "pt": "Umas 100", "he": "בערך 100"},
+  {"en": "365", "pt": "365", "he": "365"}],
+ "answer": 2,
+ "story": [
+  {"scene": "📚 😩", "mood": "think", "say": {"en": "Lumi looked at a thick book. 'It's too big! I'll never finish it,' he sighed.", "pt": "O Lumi olhou para um livro grosso. 'É grande demais! Nunca o vou acabar', suspirou.", "he": "לומי הסתכל על ספר עבה. 'הוא גדול מדי! אני אף פעם לא אגמור אותו,' הוא נאנח."}},
+  {"scene": "📄 📅", "mood": "curious", "say": {"en": "So he made a deal with himself: one page every night before bed. Just one. Some nights it took only a minute.", "pt": "Então fez um acordo consigo mesmo: uma página todas as noites antes de dormir. Só uma. Algumas noites, demorava só um minuto.", "he": "אז הוא עשה עם עצמו עסקה: עמוד אחד כל ערב לפני השינה. רק אחד. בחלק מהערבים זה לקח רק דקה."}},
+  {"scene": "📚 🎉", "mood": "happy", "say": {"en": "One day he turned the last page. He had finished the whole book, one little page at a time!", "pt": "Um dia, virou a última página. Tinha acabado o livro todo, uma paginazinha de cada vez!", "he": "יום אחד הוא הפך את העמוד האחרון. הוא גמר את כל הספר, עמוד קטן אחד בכל פעם!"}}],
+ "reveal": {"en": "One page a day is 365 pages in a year: that's several whole books! The tortoise beat the hare by never stopping. Big things are built from small things done again and again.", "pt": "Uma página por dia são 365 páginas num ano: vários livros inteiros! A tartaruga ganhou à lebre porque nunca parou. As coisas grandes fazem-se com coisas pequenas repetidas muitas vezes.", "he": "עמוד ביום זה 365 עמודים בשנה: כמה ספרים שלמים! הצב ניצח את הארנב כי הוא אף פעם לא עצר. דברים גדולים נבנים מדברים קטנים שעושים שוב ושוב."},
+ "mission": {"en": "Choose one tiny thing to do every day this week, like 5 push-ups or one drawing. Start today.", "pt": "Escolhe uma coisinha para fazer todos os dias desta semana, como 5 flexões ou um desenho. Começa hoje.", "he": "תבחרו דבר אחד קטנטן לעשות כל יום השבוע, כמו 5 שכיבות סמיכה או ציור אחד. תתחילו היום."},
+ "dinner": {"en": "What tiny thing could our family do every day together?", "pt": "Que coisinha podia a nossa família fazer junta todos os dias?", "he": "איזה דבר קטן המשפחה שלנו יכולה לעשות ביחד כל יום?"}
+}
+]

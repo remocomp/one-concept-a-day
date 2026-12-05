@@ -1,0 +1,180 @@
+[
+{
+ "id": "and-then-what", "schema": 1, "n": 31, "cat": "thinking", "emoji": "🎳",
+ "title": {"en": "And then what?", "pt": "E depois?", "he": "ומה אז?"},
+ "idea": {"en": "Before you decide, ask what will happen next, and what will happen after that.", "pt": "Antes de decidires, pergunta o que acontece a seguir, e o que acontece depois disso.", "he": "לפני שמחליטים, שואלים מה יקרה אחר כך, ומה יקרה אחרי זה."},
+ "hook": {"en": "Lumi wants to eat the whole chocolate bar now. Before he does, what is a smart question to ask?", "pt": "O Lumi quer comer a tablete de chocolate inteira agora. Antes disso, que pergunta esperta deve fazer?", "he": "לומי רוצה לאכול עכשיו את כל חפיסת השוקולד. לפני כן, איזו שאלה חכמה כדאי לשאול?"},
+ "options": [
+  {"en": "Is it tasty?", "pt": "É bom?", "he": "זה טעים?"},
+  {"en": "And then what will happen?", "pt": "E depois, o que acontece?", "he": "ומה יקרה אחר כך?"},
+  {"en": "Is anyone watching?", "pt": "Está alguém a ver?", "he": "מישהו רואה?"}],
+ "answer": 1,
+ "story": [
+  {"scene": "🍫 😋", "mood": "happy", "say": {"en": "The chocolate bar was big and sweet. Lumi was about to eat it all. Then he asked himself: and then what?", "pt": "A tablete era grande e doce. O Lumi estava prestes a comê-la toda. Então perguntou a si mesmo: e depois?", "he": "חפיסת השוקולד הייתה גדולה ומתוקה. לומי עמד לאכול את כולה. ואז הוא שאל את עצמו: ומה אז?"}},
+  {"scene": "🤢 🍝", "mood": "think", "say": {"en": "Then my tummy will hurt. And then? I won't want dinner. And then? I'll be hungry at bedtime. Hmm!", "pt": "Depois dói-me a barriga. E depois? Não vou querer jantar. E depois? Vou ter fome à hora de dormir. Hum!", "he": "אז תכאב לי הבטן. ומה אז? לא ארצה ארוחת ערב. ומה אז? אהיה רעב לפני השינה. הממ!"}},
+  {"scene": "🍫 ✂️ 🍫", "mood": "happy", "say": {"en": "So he ate two squares and saved the rest for tomorrow. Happy now, and happy later too.", "pt": "Então comeu dois quadradinhos e guardou o resto para amanhã. Contente agora, e contente depois também.", "he": "אז הוא אכל שתי קוביות ושמר את השאר למחר. שמח עכשיו, וגם שמח אחר כך."}}],
+ "reveal": {"en": "Most choices have a first result and then more results after it, like dominoes falling. Asking 'and then what?' two or three times helps you see further than other people.", "pt": "A maioria das escolhas tem um primeiro resultado e depois mais resultados, como peças de dominó a cair. Perguntar 'e depois?' duas ou três vezes ajuda-te a ver mais longe do que os outros.", "he": "לרוב הבחירות יש תוצאה ראשונה ואחריה עוד תוצאות, כמו אבני דומינו שנופלות. לשאול 'ומה אז?' פעמיים או שלוש עוזר לראות רחוק יותר מאחרים."},
+ "mission": {"en": "Before one choice today, ask 'and then what?' three times out loud.", "pt": "Antes de uma escolha de hoje, pergunta 'e depois?' três vezes em voz alta.", "he": "לפני בחירה אחת היום, תשאלו 'ומה אז?' שלוש פעמים בקול."},
+ "dinner": {"en": "If we had no school for a whole year, what would happen? And then what?", "pt": "Se não houvesse escola durante um ano inteiro, o que acontecia? E depois?", "he": "אם לא היה בית ספר שנה שלמה, מה היה קורה? ומה אז?"}
+},
+{
+ "id": "trade", "schema": 1, "n": 32, "cat": "money", "emoji": "🔄",
+ "title": {"en": "A good swap", "pt": "Uma boa troca", "he": "החלפה טובה"},
+ "idea": {"en": "In a fair trade, both sides give something they value less and get something they value more. Both win.", "pt": "Numa troca justa, cada lado dá uma coisa que valoriza menos e recebe uma que valoriza mais. Ganham os dois.", "he": "בהחלפה הוגנת, כל צד נותן משהו ששווה לו פחות ומקבל משהו ששווה לו יותר. שניהם מרוויחים."},
+ "hook": {"en": "Lumi has two red stickers and wants a blue one. His friend has two blue and wants a red one. If they swap, who wins?", "pt": "O Lumi tem dois cromos vermelhos e quer um azul. O amigo tem dois azuis e quer um vermelho. Se trocarem, quem ganha?", "he": "ללומי יש שתי מדבקות אדומות והוא רוצה כחולה. לחבר שלו יש שתי כחולות והוא רוצה אדומה. אם יחליפו, מי מרוויח?"},
+ "options": [
+  {"en": "Only Lumi", "pt": "Só o Lumi", "he": "רק לומי"},
+  {"en": "Only his friend", "pt": "Só o amigo", "he": "רק החבר"},
+  {"en": "Both of them", "pt": "Os dois", "he": "שניהם"}],
+ "answer": 2,
+ "story": [
+  {"scene": "🟥🟥 🟦🟦", "mood": "think", "say": {"en": "Lumi had two of the same red sticker. His friend had two of the same blue. Each one already had the other's missing sticker!", "pt": "O Lumi tinha dois cromos vermelhos iguais. O amigo tinha dois azuis iguais. Cada um tinha o cromo que faltava ao outro!", "he": "ללומי היו שתי מדבקות אדומות זהות. לחבר היו שתי כחולות זהות. לכל אחד היה בדיוק מה שחסר לשני!"}},
+  {"scene": "🟥 🔄 🟦", "mood": "curious", "say": {"en": "'Swap?' asked Lumi. 'Swap!' said his friend. Red for blue. Nobody lost anything they needed.", "pt": "'Trocamos?', perguntou o Lumi. 'Trocamos!', disse o amigo. Vermelho por azul. Ninguém perdeu nada de que precisasse.", "he": "'נחליף?' שאל לומי. 'נחליף!' אמר החבר. אדומה תמורת כחולה. אף אחד לא הפסיד משהו שהוא צריך."}},
+  {"scene": "😄 🤝 😄", "mood": "happy", "say": {"en": "Now both albums were fuller. The same two stickers, just in better places. Both were happier than before!", "pt": "Agora as duas cadernetas estavam mais completas. Os mesmos dois cromos, só que em sítios melhores. Ficaram os dois mais contentes!", "he": "עכשיו בשני האלבומים היו יותר מדבקות. אותן שתי מדבקות, רק במקומות טובים יותר. שניהם שמחו יותר מקודם!"}}],
+ "reveal": {"en": "A good trade doesn't need a loser. Things are worth more to some people than to others. Long ago people swapped fish for bread. Money just makes swapping easier.", "pt": "Uma boa troca não precisa de um perdedor. As coisas valem mais para umas pessoas do que para outras. Há muito tempo, as pessoas trocavam peixe por pão. O dinheiro só torna as trocas mais fáceis.", "he": "בהחלפה טובה לא צריך מפסיד. דברים שווים יותר לאנשים מסוימים מאשר לאחרים. פעם אנשים החליפו דגים בלחם. כסף רק עושה את ההחלפה קלה יותר."},
+ "mission": {"en": "Offer someone at home a swap: a toy, a job or a snack. Can you make a swap where both of you are happier?", "pt": "Propõe uma troca a alguém em casa: um brinquedo, uma tarefa ou um lanche. Consegues uma troca que deixe os dois mais contentes?", "he": "תציעו למישהו בבית החלפה: צעצוע, מטלה או חטיף. תצליחו לעשות החלפה ששניכם שמחים ממנה?"},
+ "dinner": {"en": "If there was no money, what would you trade to get a new bike?", "pt": "Se não houvesse dinheiro, o que trocavas por uma bicicleta nova?", "he": "אם לא היה כסף, מה הייתם מחליפים כדי לקבל אופניים חדשים?"}
+},
+{
+ "id": "sorry-repair", "schema": 1, "n": 33, "cat": "people", "emoji": "🩹",
+ "title": {"en": "Saying sorry for real", "pt": "Pedir desculpa a sério", "he": "להתנצל באמת"},
+ "idea": {"en": "A real sorry says what you did, shows you understand how it felt, and tries to fix it.", "pt": "Um pedido de desculpa a sério diz o que fizeste, mostra que percebes o que o outro sentiu e tenta reparar.", "he": "התנצלות אמיתית אומרת מה עשינו, מראה שאנחנו מבינים איך זה הרגיש, ומנסה לתקן."},
+ "hook": {"en": "Lumi knocked down his sister's tower. Which sorry is best?", "pt": "O Lumi deitou abaixo a torre da irmã. Qual é o melhor pedido de desculpa?", "he": "לומי הפיל את המגדל של אחותו. איזו התנצלות הכי טובה?"},
+ "options": [
+  {"en": "'Sorry.' (and walks away)", "pt": "'Desculpa.' (e vai-se embora)", "he": "'סליחה.' (והולך)"},
+  {"en": "'Sorry, but it was ugly anyway'", "pt": "'Desculpa, mas era feia na mesma'", "he": "'סליחה, אבל הוא היה מכוער בכל מקרה'"},
+  {"en": "'Sorry I broke it. Can I help rebuild it?'", "pt": "'Desculpa ter partido. Posso ajudar a refazer?'", "he": "'סליחה ששברתי. אפשר לעזור לבנות מחדש?'"}],
+ "answer": 2,
+ "story": [
+  {"scene": "🏗️ 💥", "mood": "wow", "say": {"en": "Lumi ran past and his foot hit his sister's block tower. Crash! She had worked on it all morning. Her face went red.", "pt": "O Lumi passou a correr e o pé bateu na torre de blocos da irmã. Catrapum! Ela tinha estado a manhã toda a fazê-la. Ficou vermelha.", "he": "לומי רץ ליד, והרגל שלו פגעה במגדל הקוביות של אחותו. טראח! היא עבדה עליו כל הבוקר. הפנים שלה האדימו."}},
+  {"scene": "😠 🧱", "mood": "think", "say": {"en": "'Sorry!' Lumi shouted, still running. But she was still angry. A quick sorry didn't fix anything.", "pt": "'Desculpa!', gritou o Lumi, sem parar de correr. Mas ela continuava zangada. Um desculpa à pressa não resolveu nada.", "he": "'סליחה!' צעק לומי, עדיין רץ. אבל היא עדיין כעסה. סליחה מהירה לא תיקנה כלום."}},
+  {"scene": "🧱 🤝 🏗️", "mood": "happy", "say": {"en": "So Lumi came back, sat down and said: 'I'm sorry I broke your tower. You worked so hard. Can I help build it again?' She smiled.", "pt": "Então o Lumi voltou, sentou-se e disse: 'Desculpa ter partido a tua torre. Trabalhaste tanto. Posso ajudar a construí-la outra vez?' Ela sorriu.", "he": "אז לומי חזר, התיישב ואמר: 'סליחה ששברתי לך את המגדל. עבדת כל כך קשה. אפשר לעזור לבנות אותו שוב?' היא חייכה."}}],
+ "reveal": {"en": "A real sorry has three parts: say what you did, show you understand how they feel, and offer to make it better. Even accidents deserve a real sorry. It helps friendships heal.", "pt": "Um pedido de desculpa a sério tem três partes: dizer o que fizeste, mostrar que percebes o que o outro sente e oferecer-te para melhorar as coisas. Até os acidentes merecem um desculpa a sério. Ajuda as amizades a sarar.", "he": "להתנצלות אמיתית יש שלושה חלקים: להגיד מה עשינו, להראות שאנחנו מבינים מה השני מרגיש, ולהציע לתקן. גם תאונה מגיעה לה התנצלות אמיתית. זה עוזר לחברויות להחלים."},
+ "mission": {"en": "Practise a three-part sorry with a grown up, using a pretend story. Then swap roles.", "pt": "Pratica um pedido de desculpa em três partes com um adulto, numa história a fingir. Depois troquem de papéis.", "he": "תתאמנו על התנצלות בשלושה חלקים עם מבוגר, עם סיפור דמיוני. ואז תתחלפו בתפקידים."},
+ "dinner": {"en": "What makes it hard to say sorry?", "pt": "O que torna difícil pedir desculpa?", "he": "מה עושה את זה קשה להגיד סליחה?"}
+},
+{
+ "id": "lightning-thunder", "schema": 1, "n": 34, "cat": "science", "emoji": "⚡",
+ "title": {"en": "Light is faster than sound", "pt": "A luz é mais rápida que o som", "he": "אור מהיר יותר מקול"},
+ "idea": {"en": "Light travels almost instantly, but sound is much slower. That's why you see lightning before you hear thunder.", "pt": "A luz chega quase logo, mas o som é muito mais lento. Por isso vês o relâmpago antes de ouvires o trovão.", "he": "אור מגיע כמעט מיד, אבל קול איטי הרבה יותר. בגלל זה רואים ברק לפני ששומעים רעם."},
+ "hook": {"en": "In a storm, you see the flash first and hear the boom later. Why?", "pt": "Numa trovoada, primeiro vês o clarão e só depois ouves o estrondo. Porquê?", "he": "בסערה רואים קודם את ההבזק ורק אחר כך שומעים את הבום. למה?"},
+ "options": [
+  {"en": "The boom happens later", "pt": "O estrondo acontece depois", "he": "הבום קורה מאוחר יותר"},
+  {"en": "Light travels faster than sound", "pt": "A luz viaja mais depressa do que o som", "he": "אור נע מהר יותר מקול"},
+  {"en": "Our ears are slow", "pt": "Os ouvidos são lentos", "he": "האוזניים איטיות"}],
+ "answer": 1,
+ "story": [
+  {"scene": "🌩️ 🏠", "mood": "wow", "say": {"en": "Flash! The sky lit up white. Lumi hid under the blanket and waited. One, two, three... BOOM!", "pt": "Clarão! O céu ficou todo branco. O Lumi escondeu-se debaixo da manta e esperou. Um, dois, três... BUM!", "he": "הבזק! השמיים נדלקו בלבן. לומי התחבא מתחת לשמיכה וחיכה. אחת, שתיים, שלוש... בום!"}},
+  {"scene": "⚡ 🏃", "mood": "think", "say": {"en": "Grandpa said: 'The flash and the boom happen at the same time. But the boom walks to us, and the light flies.'", "pt": "O avô disse: 'O clarão e o estrondo acontecem ao mesmo tempo. Mas o estrondo vem a pé, e a luz vem a voar.'", "he": "סבא אמר: 'ההבזק והבום קורים באותו רגע. אבל הבום הולך אלינו ברגל, והאור עף.'"}},
+  {"scene": "⏱️ 📏", "mood": "curious", "say": {"en": "'Count the seconds and divide by three. That's how many kilometres away the storm is.' Three seconds: one kilometre away!", "pt": "'Conta os segundos e divide por três. É a quantos quilómetros está a trovoada.' Três segundos: está a um quilómetro!", "he": "'תספור את השניות ותחלק בשלוש. ככה תדע כמה קילומטרים הסערה רחוקה.' שלוש שניות: היא במרחק קילומטר אחד!"}}],
+ "reveal": {"en": "Light is so fast it could go around the Earth seven times in one second. Sound travels about one kilometre in three seconds. If the gap gets shorter, the storm is coming closer.", "pt": "A luz é tão rápida que podia dar sete voltas à Terra num segundo. O som anda cerca de um quilómetro em três segundos. Se o intervalo ficar mais curto, a trovoada está a aproximar-se.", "he": "אור כל כך מהיר שהוא יכול להקיף את כדור הארץ שבע פעמים בשנייה אחת. קול עובר בערך קילומטר בשלוש שניות. אם הזמן בין ההבזק לרעם מתקצר, הסערה מתקרבת."},
+ "mission": {"en": "Stand far from someone in a park. Ask them to clap their hands high. Do you see the clap and hear it at exactly the same time?", "pt": "Fica longe de alguém num parque. Pede-lhe para bater palmas no ar. Vês e ouves as palmas exatamente ao mesmo tempo?", "he": "תעמדו רחוק ממישהו בפארק. תבקשו ממנו למחוא כפיים למעלה. אתם רואים ושומעים את המחיאה בדיוק באותו רגע?"},
+ "dinner": {"en": "What's faster than you can imagine?", "pt": "O que é mais rápido do que consegues imaginar?", "he": "מה מהיר יותר ממה שאתם יכולים לדמיין?"}
+},
+{
+ "id": "migration", "schema": 1, "n": 35, "cat": "nature", "emoji": "🐦",
+ "title": {"en": "The great journeys", "pt": "As grandes viagens", "he": "המסעות הגדולים"},
+ "idea": {"en": "Many animals travel huge distances every year to find food and warmth, and they know the way.", "pt": "Muitos animais fazem viagens enormes todos os anos à procura de comida e calor, e sabem o caminho.", "he": "הרבה בעלי חיים עושים כל שנה מסעות ענקיים כדי למצוא אוכל וחום, והם יודעים את הדרך."},
+ "hook": {"en": "A small bird called the Arctic tern flies from one end of the Earth to the other and back every year. How far is that?", "pt": "Uma ave pequena, a andorinha-do-ártico, voa de uma ponta da Terra à outra e volta todos os anos. Quanto é isso?", "he": "ציפור קטנה בשם שחפית קוטבית עפה כל שנה מקצה אחד של כדור הארץ לקצה השני וחזרה. כמה זה?"},
+ "options": [
+  {"en": "About 100 km", "pt": "Uns 100 km", "he": "בערך 100 ק\"מ"},
+  {"en": "About 1,000 km", "pt": "Uns 1000 km", "he": "בערך 1,000 ק\"מ"},
+  {"en": "More than 50,000 km", "pt": "Mais de 50 000 km", "he": "יותר מ-50,000 ק\"מ"}],
+ "answer": 2,
+ "story": [
+  {"scene": "❄️ 🐦", "mood": "curious", "say": {"en": "In the far north, summer was ending. The tern felt the days getting shorter. Something inside said: time to go!", "pt": "Lá no norte, o verão estava a acabar. A andorinha-do-ártico sentiu os dias a ficarem mais curtos. Uma coisa lá dentro disse: está na hora de partir!", "he": "בצפון הרחוק הקיץ נגמר. השחפית הרגישה שהימים מתקצרים. משהו בפנים אמר: הגיע הזמן לצאת!"}},
+  {"scene": "🌍 ➡️ 🌍", "mood": "wow", "say": {"en": "She flew south over oceans, day after day, all the way to the ice near the South Pole, where summer was just beginning.", "pt": "Voou para sul por cima dos oceanos, dia após dia, até ao gelo perto do Polo Sul, onde o verão estava a começar.", "he": "היא עפה דרומה מעל אוקיינוסים, יום אחרי יום, עד הקרח ליד הקוטב הדרומי, שם הקיץ רק התחיל."}},
+  {"scene": "🧭 ☀️ ⭐", "mood": "think", "say": {"en": "How does she know the way? Birds may use the sun, the stars and even the Earth's magnetism, like a built-in compass!", "pt": "Como sabe o caminho? As aves podem usar o sol, as estrelas e até o magnetismo da Terra, como uma bússola lá dentro!", "he": "איך היא יודעת את הדרך? ציפורים יכולות להיעזר בשמש, בכוכבים ואפילו במגנטיות של כדור הארץ, כמו מצפן בתוך הגוף!"}}],
+ "reveal": {"en": "This travelling is called migration. Arctic terns may fly 70,000 kilometres in a year. Storks, whales, butterflies and turtles migrate too. They go where the food and warmth are.", "pt": "Estas viagens chamam-se migração. As andorinhas-do-ártico podem voar 70 000 quilómetros num ano. As cegonhas, as baleias, as borboletas e as tartarugas também migram. Vão para onde há comida e calor.", "he": "למסעות האלה קוראים נדידה. שחפית קוטבית יכולה לעוף 70,000 קילומטרים בשנה. גם חסידות, לווייתנים, פרפרים וצבים נודדים. הם הולכים למקום שבו יש אוכל וחום."},
+ "mission": {"en": "Look at a world map or globe with a grown up. Trace the tern's trip from the top to the bottom and back.", "pt": "Olha para um mapa-múndi ou um globo com um adulto. Segue com o dedo a viagem da andorinha-do-ártico, de cima até baixo e de volta.", "he": "תסתכלו עם מבוגר על מפת עולם או גלובוס. תעקבו עם האצבע אחרי המסע של השחפית מלמעלה עד למטה וחזרה."},
+ "dinner": {"en": "If our family had to migrate every winter, where would we go?", "pt": "Se a nossa família tivesse de migrar todos os invernos, para onde íamos?", "he": "אם המשפחה שלנו הייתה צריכה לנדוד כל חורף, לאן היינו הולכים?"}
+},
+{
+ "id": "muscles-pull", "schema": 1, "n": 36, "cat": "body", "emoji": "💪",
+ "title": {"en": "Muscles only pull", "pt": "Os músculos só puxam", "he": "שרירים רק מושכים"},
+ "idea": {"en": "Muscles can only pull, never push. So they work in pairs: one bends a joint, the other straightens it.", "pt": "Os músculos só conseguem puxar, nunca empurrar. Por isso trabalham aos pares: um dobra uma articulação e o outro estica-a.", "he": "שרירים יכולים רק למשוך, אף פעם לא לדחוף. לכן הם עובדים בזוגות: אחד מכופף מפרק והשני מיישר אותו."},
+ "hook": {"en": "When you straighten your arm, which muscle does the work?", "pt": "Quando esticas o braço, que músculo faz o trabalho?", "he": "כשמיישרים את היד, איזה שריר עושה את העבודה?"},
+ "options": [
+  {"en": "The one on top pushes", "pt": "O de cima empurra", "he": "השריר שלמעלה דוחף"},
+  {"en": "The one underneath pulls", "pt": "O de baixo puxa", "he": "השריר שלמטה מושך"},
+  {"en": "No muscle, it falls", "pt": "Nenhum, o braço cai", "he": "אף אחד, היד נופלת"}],
+ "answer": 1,
+ "story": [
+  {"scene": "💪 🤔", "mood": "curious", "say": {"en": "Lumi bent his arm and felt the muscle on top get hard. 'That's my strong muscle! It's pulling my arm up.'", "pt": "O Lumi dobrou o braço e sentiu o músculo de cima a ficar duro. 'É o meu músculo forte! Está a puxar o braço para cima.'", "he": "לומי כופף את היד והרגיש שהשריר שלמעלה מתקשה. 'זה השריר החזק שלי! הוא מושך את היד למעלה.'"}},
+  {"scene": "🦾 ➡️", "mood": "think", "say": {"en": "'But who straightens it again?' He put his hand under his arm and stretched it out. The muscle underneath went hard!", "pt": "'Mas quem é que o estica outra vez?' Pôs a mão por baixo do braço e esticou-o. O músculo de baixo ficou duro!", "he": "'אבל מי מיישר אותה שוב?' הוא שם את היד מתחת לזרוע ויישר אותה. השריר שלמטה התקשה!"}},
+  {"scene": "↔️ 🤝", "mood": "wow", "say": {"en": "Two muscles, taking turns. One pulls this way, the other pulls back. Like two friends with a rope!", "pt": "Dois músculos, à vez. Um puxa para um lado, o outro puxa de volta. Como dois amigos com uma corda!", "he": "שני שרירים, מתחלפים. אחד מושך לכאן, השני מושך בחזרה. כמו שני חברים עם חבל!"}}],
+ "reveal": {"en": "Muscles get shorter to pull your bones, but they can't push. So almost every movement uses a team of muscles pulling in opposite directions. You have more than 600 muscles!", "pt": "Os músculos encolhem para puxar os ossos, mas não conseguem empurrar. Por isso, quase todos os movimentos usam uma equipa de músculos a puxar para lados opostos. Tens mais de 600 músculos!", "he": "שרירים מתקצרים כדי למשוך את העצמות, אבל הם לא יכולים לדחוף. לכן כמעט כל תנועה משתמשת בצוות של שרירים שמושכים לכיוונים הפוכים. יש לכם יותר מ-600 שרירים!"},
+ "mission": {"en": "Find muscle pairs in your leg: hold the top of your leg while you bend and straighten your knee. Which side goes hard?", "pt": "Descobre pares de músculos na perna: segura a coxa enquanto dobras e esticas o joelho. Que lado fica duro?", "he": "תמצאו זוגות שרירים ברגל: תחזיקו את הירך בזמן שאתם מכופפים ומיישרים את הברך. איזה צד מתקשה?"},
+ "dinner": {"en": "Which muscles did you use most today?", "pt": "Que músculos usaste mais hoje?", "he": "באילו שרירים השתמשתם הכי הרבה היום?"}
+},
+{
+ "id": "symmetry", "schema": 1, "n": 37, "cat": "math", "emoji": "🦋",
+ "title": {"en": "Mirror shapes", "pt": "Formas espelho", "he": "צורות מראה"},
+ "idea": {"en": "A shape is symmetrical when one half is a mirror copy of the other half.", "pt": "Uma forma é simétrica quando uma metade é a cópia ao espelho da outra.", "he": "צורה היא סימטרית כשחצי אחד שלה הוא העתק במראה של החצי השני."},
+ "hook": {"en": "Fold a butterfly picture down the middle. What happens to the two wings?", "pt": "Dobra o desenho de uma borboleta ao meio. O que acontece às duas asas?", "he": "מקפלים ציור של פרפר באמצע. מה קורה לשתי הכנפיים?"},
+ "options": [
+  {"en": "They match perfectly", "pt": "Encaixam perfeitamente", "he": "הן מתאימות בדיוק"},
+  {"en": "One is bigger", "pt": "Uma é maior", "he": "אחת גדולה יותר"},
+  {"en": "They point the same way", "pt": "Apontam para o mesmo lado", "he": "הן פונות לאותו כיוון"}],
+ "answer": 0,
+ "story": [
+  {"scene": "🎨 📄", "mood": "curious", "say": {"en": "Lumi dropped blobs of paint on one side of a paper. Then he folded it in half and pressed hard.", "pt": "O Lumi pingou manchas de tinta num lado de uma folha. Depois dobrou-a ao meio e carregou com força.", "he": "לומי טפטף כתמי צבע על צד אחד של דף. אחר כך הוא קיפל אותו לשניים ולחץ חזק."}},
+  {"scene": "🦋", "mood": "wow", "say": {"en": "He opened it: a butterfly! Both sides were exactly the same, but flipped, like in a mirror.", "pt": "Abriu: uma borboleta! Os dois lados eram iguaizinhos, mas virados ao contrário, como num espelho.", "he": "הוא פתח: פרפר! שני הצדדים היו בדיוק אותו דבר, אבל הפוכים, כמו במראה."}},
+  {"scene": "🍁 ❄️ 🙂", "mood": "happy", "say": {"en": "Then he found mirror shapes everywhere: a leaf, a snowflake, a heart, and almost his own face!", "pt": "Depois encontrou formas espelho por todo o lado: uma folha, um floco de neve, um coração e quase a sua própria cara!", "he": "ואז הוא מצא צורות מראה בכל מקום: עלה, פתית שלג, לב, וכמעט גם הפנים שלו!"}}],
+ "reveal": {"en": "The fold line is called the line of symmetry. Many animals are symmetrical, which helps them move straight and balance. Some shapes have many lines: a snowflake has six!", "pt": "A linha da dobra chama-se eixo de simetria. Muitos animais são simétricos, o que os ajuda a andar a direito e a equilibrar-se. Algumas formas têm muitos eixos: um floco de neve tem seis!", "he": "לקו הקיפול קוראים ציר סימטריה. הרבה בעלי חיים הם סימטריים, וזה עוזר להם לנוע ישר ולשמור על שיווי משקל. לחלק מהצורות יש הרבה צירים: לפתית שלג יש שישה!"},
+ "mission": {"en": "Make a paint butterfly by folding paper. Then find five symmetrical things at home.", "pt": "Faz uma borboleta de tinta a dobrar papel. Depois encontra cinco coisas simétricas em casa.", "he": "תכינו פרפר מצבע על ידי קיפול דף. אחר כך מצאו חמישה דברים סימטריים בבית."},
+ "dinner": {"en": "Is your face exactly the same on both sides? Look closely at each other!", "pt": "A tua cara é exatamente igual dos dois lados? Olhem bem uns para os outros!", "he": "הפנים שלכם זהות בדיוק בשני הצדדים? תסתכלו טוב אחד על השני!"}
+},
+{
+ "id": "what-if", "schema": 1, "n": 38, "cat": "creativity", "emoji": "💭",
+ "title": {"en": "The magic of 'What if?'", "pt": "A magia do 'E se?'", "he": "הקסם של 'ומה אם?'"},
+ "idea": {"en": "Asking 'What if?' lets your imagination try new worlds and find new ideas.", "pt": "Perguntar 'E se?' deixa a imaginação experimentar mundos novos e encontrar ideias novas.", "he": "לשאול 'ומה אם?' נותן לדמיון לנסות עולמות חדשים ולמצוא רעיונות חדשים."},
+ "hook": {"en": "What if cats could talk? What's the first thing your cat (or any cat) would say?", "pt": "E se os gatos falassem? Qual era a primeira coisa que um gato dizia?", "he": "ומה אם חתולים היו מדברים? מה הדבר הראשון שחתול היה אומר?"},
+ "options": [
+  {"en": "'Feed me now!'", "pt": "'Dá-me comida já!'", "he": "'תאכילו אותי עכשיו!'"},
+  {"en": "'Stop looking at me'", "pt": "'Para de olhar para mim'", "he": "'תפסיקו להסתכל עליי'"},
+  {"en": "'I love you'", "pt": "'Gosto muito de ti'", "he": "'אני אוהב אתכם'"}],
+ "answer": null,
+ "story": [
+  {"scene": "🌧️ 🪟", "mood": "sleepy", "say": {"en": "It was a rainy day and Lumi was bored. He stared out of the window. Then he whispered: 'What if...?'", "pt": "Era um dia de chuva e o Lumi estava aborrecido. Olhava pela janela. De repente sussurrou: 'E se...?'", "he": "זה היה יום גשום ולומי השתעמם. הוא בהה בחלון. ואז לחש: 'ומה אם...?'"}},
+  {"scene": "🌧️ 🍬", "mood": "wow", "say": {"en": "'What if rain was made of lemonade? What if houses could walk? What if I could shrink to the size of an ant?'", "pt": "'E se a chuva fosse de limonada? E se as casas andassem? E se eu ficasse do tamanho de uma formiga?'", "he": "'ומה אם הגשם היה עשוי מלימונדה? ומה אם בתים יכלו ללכת? ומה אם הייתי מתכווץ לגודל של נמלה?'"}},
+  {"scene": "📝 🏰", "mood": "happy", "say": {"en": "One 'what if' led to another. Soon Lumi had a whole story about a tiny explorer in a giant kitchen. Bored? Not anymore!", "pt": "Um 'e se' levou a outro. Em pouco tempo, o Lumi tinha uma história inteira sobre um explorador minúsculo numa cozinha gigante. Aborrecido? Já não!", "he": "'ומה אם' אחד הוביל לעוד אחד. עד מהרה היה ללומי סיפור שלם על חוקר קטנטן במטבח ענק. משעמם? כבר לא!"}}],
+ "reveal": {"en": "There's no wrong answer to 'What if?'. Writers, scientists and inventors all start this way. 'What if we could fly?' led to aeroplanes. Your imagination is a free playground.", "pt": "Não há respostas erradas para 'E se?'. Os escritores, os cientistas e os inventores começam todos assim. 'E se pudéssemos voar?' levou aos aviões. A tua imaginação é um parque de diversões grátis.", "he": "אין תשובה לא נכונה ל'ומה אם?'. סופרים, מדענים וממציאים כולם מתחילים ככה. 'ומה אם היינו יכולים לעוף?' הוביל למטוסים. הדמיון שלכם הוא מגרש משחקים בחינם."},
+ "mission": {"en": "Ask three 'What if?' questions today. Pick your favourite and draw it.", "pt": "Faz hoje três perguntas 'E se?'. Escolhe a tua preferida e desenha-a.", "he": "תשאלו היום שלוש שאלות 'ומה אם?'. תבחרו את האהובה עליכם ותציירו אותה."},
+ "dinner": {"en": "What if we could only eat food of one colour for a week? Which colour would you choose?", "pt": "E se durante uma semana só pudéssemos comer comida de uma cor? Que cor escolhias?", "he": "ומה אם במשך שבוע היינו יכולים לאכול רק אוכל בצבע אחד? איזה צבע הייתם בוחרים?"}
+},
+{
+ "id": "golden-rule", "schema": 1, "n": 39, "cat": "ethics", "emoji": "✨",
+ "title": {"en": "The golden rule", "pt": "A regra de ouro", "he": "כלל הזהב"},
+ "idea": {"en": "Treat other people the way you would like to be treated.", "pt": "Trata os outros como gostavas de ser tratado.", "he": "להתנהג לאחרים כמו שהיינו רוצים שיתנהגו אלינו."},
+ "hook": {"en": "A new kid joins the class and sits alone at lunch. What would you want, if it were you?", "pt": "Chega um menino novo à turma e senta-se sozinho ao almoço. O que gostavas que te fizessem, se fosses tu?", "he": "ילד חדש מגיע לכיתה ויושב לבד בהפסקת האוכל. מה הייתם רוצים, אם זה הייתם אתם?"},
+ "options": [
+  {"en": "Someone to invite me to sit with them", "pt": "Que alguém me convidasse para a mesa", "he": "שמישהו יזמין אותי לשבת איתו"},
+  {"en": "Everyone to ignore me", "pt": "Que todos me ignorassem", "he": "שכולם יתעלמו ממני"}],
+ "answer": 0,
+ "story": [
+  {"scene": "🍱 🧒", "mood": "think", "say": {"en": "On the first day, a new boy sat alone. He looked at his lunch and didn't eat. Everyone else was laughing with friends.", "pt": "No primeiro dia, um menino novo sentou-se sozinho. Olhava para o lanche e não comia. Os outros riam-se com os amigos.", "he": "ביום הראשון ילד חדש ישב לבד. הוא הסתכל על האוכל שלו ולא אכל. כל השאר צחקו עם חברים."}},
+  {"scene": "💭 👟", "mood": "curious", "say": {"en": "Lumi remembered his first day at a new place. How scary it felt. How much he had wished someone would say hello.", "pt": "O Lumi lembrou-se do seu primeiro dia num sítio novo. O medo que sentiu. O quanto desejou que alguém lhe dissesse olá.", "he": "לומי נזכר ביום הראשון שלו במקום חדש. כמה זה היה מפחיד. כמה הוא רצה שמישהו יגיד לו שלום."}},
+  {"scene": "👋 🍱 😊", "mood": "happy", "say": {"en": "So Lumi walked over: 'Hi! Want to sit with us?' The new boy smiled for the first time that day.", "pt": "Então o Lumi foi ter com ele: 'Olá! Queres sentar-te connosco?' O menino novo sorriu pela primeira vez nesse dia.", "he": "אז לומי ניגש אליו: 'היי! רוצה לשבת איתנו?' הילד החדש חייך בפעם הראשונה באותו יום."}}],
+ "reveal": {"en": "This rule is so old and so wise that almost every culture and religion in the world has its own version of it. It's simple: before you act, ask yourself how you would feel.", "pt": "Esta regra é tão antiga e tão sábia que quase todas as culturas e religiões do mundo têm uma versão dela. É simples: antes de agires, pergunta-te como te sentirias.", "he": "הכלל הזה כל כך עתיק וחכם, שכמעט לכל תרבות ודת בעולם יש גרסה משלה שלו. הוא פשוט: לפני שעושים משהו, שואלים את עצמנו איך היינו מרגישים."},
+ "mission": {"en": "Do one thing today for someone that you would love someone to do for you.", "pt": "Faz hoje uma coisa por alguém que adorarias que fizessem por ti.", "he": "תעשו היום משהו בשביל מישהו, שהייתם שמחים שיעשו בשבילכם."},
+ "dinner": {"en": "What's something kind someone did for you that you could do for someone else?", "pt": "Que coisa simpática alguém te fez que podias fazer a outra pessoa?", "he": "איזה דבר נחמד מישהו עשה לכם, שאתם יכולים לעשות למישהו אחר?"}
+},
+{
+ "id": "waiting-for-two", "schema": 1, "n": 40, "cat": "growth", "emoji": "🍪",
+ "title": {"en": "Waiting for more", "pt": "Esperar para ter mais", "he": "לחכות כדי לקבל יותר"},
+ "idea": {"en": "Sometimes waiting a little gives you something better. Clever tricks make waiting easier.", "pt": "Às vezes, esperar um bocadinho dá-te uma coisa melhor. Há truques espertos que ajudam a esperar.", "he": "לפעמים לחכות קצת נותן משהו טוב יותר. יש טריקים חכמים שעוזרים לחכות."},
+ "hook": {"en": "You can eat one cookie now, or two cookies if you wait 15 minutes alone in a room with it. What would you do?", "pt": "Podes comer uma bolacha agora, ou duas se esperares 15 minutos sozinho numa sala com ela. O que fazias?", "he": "אפשר לאכול עוגייה אחת עכשיו, או שתיים אם מחכים 15 דקות לבד בחדר איתה. מה הייתם עושים?"},
+ "options": [
+  {"en": "Eat it now!", "pt": "Comia já!", "he": "אוכל עכשיו!"},
+  {"en": "Wait for two", "pt": "Esperava pelas duas", "he": "מחכה לשתיים"}],
+ "answer": null,
+ "story": [
+  {"scene": "🍪 ⏳", "mood": "think", "say": {"en": "Long ago, scientists gave children this exact choice. Lumi imagined it: one cookie, sitting right there, smelling delicious.", "pt": "Há muitos anos, uns cientistas deram exatamente esta escolha a umas crianças. O Lumi imaginou: uma bolacha, ali mesmo à frente, com um cheiro delicioso.", "he": "לפני הרבה שנים, מדענים נתנו לילדים בדיוק את הבחירה הזאת. לומי דמיין את זה: עוגייה אחת, ממש מולו, עם ריח טעים."}},
+  {"scene": "🙈 🎵", "mood": "curious", "say": {"en": "The children who waited used tricks. Some covered their eyes. Some sang songs. Some turned the cookie into a pretend toy!", "pt": "As crianças que esperaram usaram truques. Umas taparam os olhos. Outras cantaram. Outras fingiram que a bolacha era um brinquedo!", "he": "הילדים שחיכו השתמשו בטריקים. חלק כיסו את העיניים. חלק שרו שירים. חלק העמידו פנים שהעוגייה היא צעצוע!"}},
+  {"scene": "🍪🍪 😄", "mood": "happy", "say": {"en": "Lumi tried it with his own snack. He sang a silly song, looked away... and got two!", "pt": "O Lumi experimentou com o seu lanche. Cantou uma canção tola, olhou para o lado... e ganhou duas!", "he": "לומי ניסה את זה עם החטיף שלו. הוא שר שיר מטופש, הסתכל לצד השני... וקיבל שתיים!"}}],
+ "reveal": {"en": "There's no wrong answer: sometimes now is right! But waiting is a skill you can learn, and it's easier with tricks: look away, keep busy, think of the bigger prize.", "pt": "Não há respostas erradas: às vezes agora é que está certo! Mas esperar é uma habilidade que se aprende, e é mais fácil com truques: olhar para o lado, estar ocupado, pensar no prémio maior.", "he": "אין תשובה לא נכונה: לפעמים עכשיו זה נכון! אבל לחכות זו מיומנות שאפשר ללמוד, וזה קל יותר עם טריקים: להסתכל לצד, להעסיק את עצמנו, לחשוב על הפרס הגדול."},
+ "mission": {"en": "Try it with a grown up: one small treat now or two after dinner. If you wait, which trick did you use?", "pt": "Experimenta com um adulto: um miminho agora ou dois depois do jantar. Se esperares, que truque usaste?", "he": "תנסו עם מבוגר: פינוק קטן אחד עכשיו או שניים אחרי ארוחת הערב. אם חיכיתם, באיזה טריק השתמשתם?"},
+ "dinner": {"en": "What is the hardest thing for you to wait for?", "pt": "Qual é a coisa mais difícil de esperar para ti?", "he": "למה הכי קשה לכם לחכות?"}
+}
+]
