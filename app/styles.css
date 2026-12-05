@@ -154,3 +154,7 @@ svg { display: block; }
 .toast { position: fixed; bottom: 20px; left: 50%; transform: translateX(-50%); background: var(--ink); color: #fff; padding: 12px 20px; border-radius: 22px; font-weight: 800; }
 
 @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+.ask-head .ccard { padding: 16px 4px 8px; }
+.ask-head .ccard .ct { font-size: 10px; }
+.ask-head .ccard .em { font-size: 30px; }
+.ask-head .ccard .cat { display: none; }
