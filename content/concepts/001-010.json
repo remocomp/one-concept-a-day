@@ -1,0 +1,180 @@
+[
+{
+ "id": "falling-together", "schema": 1, "n": 1, "cat": "science", "emoji": "🪶",
+ "title": {"en": "Everything falls together", "pt": "Tudo cai ao mesmo tempo", "he": "הכול נופל יחד"},
+ "idea": {"en": "Without air in the way, heavy and light things fall at the same speed.", "pt": "Sem o ar a atrapalhar, as coisas pesadas e as leves caem à mesma velocidade.", "he": "בלי אוויר שמפריע, דברים כבדים ודברים קלים נופלים באותה מהירות."},
+ "hook": {"en": "Lumi drops a big book and a small coin from the same height. Which lands first?", "pt": "O Lumi deixa cair um livro grande e uma moeda pequena da mesma altura. Qual chega primeiro ao chão?", "he": "לומי מפיל ספר גדול ומטבע קטן מאותו גובה. מה יגיע לרצפה ראשון?"},
+ "options": [
+  {"en": "The book", "pt": "O livro", "he": "הספר"},
+  {"en": "The coin", "pt": "A moeda", "he": "המטבע"},
+  {"en": "Both together", "pt": "Os dois ao mesmo tempo", "he": "שניהם יחד"}],
+ "answer": 2,
+ "story": [
+  {"scene": "📕 🪙", "mood": "think", "say": {"en": "Lumi was sure the heavy book would win. Heavy things are strong, so they must be faster! He held them up high and counted: one, two, three!", "pt": "O Lumi tinha a certeza de que o livro pesado ia ganhar. As coisas pesadas são fortes, por isso devem ser mais rápidas! Levantou os dois bem alto e contou: um, dois, três!", "he": "לומי היה בטוח שהספר הכבד ינצח. דברים כבדים הם חזקים, אז הם בטח מהירים יותר! הוא הרים את שניהם גבוה וספר: אחת, שתיים, שלוש!"}},
+  {"scene": "💥", "mood": "wow", "say": {"en": "Bang! They hit the floor at the same moment. Lumi tried again, and again. Every time: together!", "pt": "Pum! Bateram no chão no mesmo instante. O Lumi tentou outra vez, e mais outra. Sempre ao mesmo tempo!", "he": "בום! הם נחתו על הרצפה באותו רגע. לומי ניסה שוב, ועוד פעם. כל פעם: ביחד!"}},
+  {"scene": "🪶 📄", "mood": "think", "say": {"en": "But a feather floats down slowly. Why? The air pushes against it, like a tiny wind. A crumpled paper ball falls fast, because the air can't catch it.", "pt": "Mas uma pena cai devagarinho. Porquê? O ar empurra-a, como um ventinho. Uma bola de papel amarrotado cai depressa, porque o ar não a consegue apanhar.", "he": "אבל נוצה נופלת לאט לאט. למה? האוויר דוחף אותה, כמו רוח קטנה. כדור נייר מקומט נופל מהר, כי האוויר לא מצליח לתפוס אותו."}}],
+ "reveal": {"en": "Long ago, people thought heavy things fall faster. Galileo tested it and found they fall together. On the Moon, where there is no air, an astronaut dropped a hammer and a feather. They landed at the same time!", "pt": "Há muito tempo, as pessoas achavam que as coisas pesadas caíam mais depressa. O Galileu experimentou e viu que caem juntas. Na Lua, onde não há ar, um astronauta deixou cair um martelo e uma pena. Chegaram ao chão ao mesmo tempo!", "he": "פעם אנשים חשבו שדברים כבדים נופלים מהר יותר. גלילאו בדק וגילה שהם נופלים יחד. על הירח, שאין בו אוויר, אסטרונאוט הפיל פטיש ונוצה. הם נחתו באותו רגע!"},
+ "mission": {"en": "Drop a flat sheet of paper and a book at the same time. Then crumple the paper into a ball and try again. What changed?", "pt": "Deixa cair uma folha de papel lisa e um livro ao mesmo tempo. Depois amarrota a folha numa bola e tenta outra vez. O que mudou?", "he": "תפילו דף נייר שטוח וספר באותו רגע. אחר כך תקמטו את הדף לכדור ותנסו שוב. מה השתנה?"},
+ "dinner": {"en": "Why do you think a parachute makes people fall slowly?", "pt": "Porque é que achas que um paraquedas faz as pessoas cair devagar?", "he": "למה לדעתכם מצנח גורם לאנשים ליפול לאט?"}
+},
+{
+ "id": "opportunity-cost", "schema": 1, "n": 2, "cat": "money", "emoji": "🍦",
+ "title": {"en": "Choosing means giving up", "pt": "Escolher é deixar algo para trás", "he": "לבחור זה לוותר"},
+ "idea": {"en": "When you choose one thing, you give up the other things you could have had. That is the hidden price.", "pt": "Quando escolhes uma coisa, abdicas das outras que podias ter. Esse é o preço escondido.", "he": "כשבוחרים דבר אחד, מוותרים על הדברים האחרים שיכולנו לקבל. זה המחיר הנסתר."},
+ "hook": {"en": "Lumi has 2 euros. An ice cream costs 2 euros. A sticker book costs 2 euros. What does the ice cream really cost him?", "pt": "O Lumi tem 2 euros. Um gelado custa 2 euros. Uma caderneta de cromos custa 2 euros. Quanto lhe custa mesmo o gelado?", "he": "ללומי יש 2 יורו. גלידה עולה 2 יורו. חוברת מדבקות עולה 2 יורו. כמה הגלידה עולה לו באמת?"},
+ "options": [
+  {"en": "2 euros", "pt": "2 euros", "he": "2 יורו"},
+  {"en": "The sticker book", "pt": "A caderneta de cromos", "he": "חוברת המדבקות"},
+  {"en": "Nothing", "pt": "Nada", "he": "כלום"}],
+ "answer": 1,
+ "story": [
+  {"scene": "🍦 📒", "mood": "think", "say": {"en": "Lumi stood in the shop with two shiny coins. The ice cream looked cold and sweet. The sticker book had dinosaurs on the cover.", "pt": "O Lumi estava na loja com duas moedas brilhantes. O gelado parecia fresco e doce. A caderneta tinha dinossauros na capa.", "he": "לומי עמד בחנות עם שני מטבעות נוצצים. הגלידה נראתה קרה ומתוקה. על חוברת המדבקות היו דינוזאורים."}},
+  {"scene": "🍦😋", "mood": "happy", "say": {"en": "He chose the ice cream. Yum! But when it was gone, he looked at the sticker book on the shelf. He couldn't have both.", "pt": "Escolheu o gelado. Que bom! Mas quando acabou, olhou para a caderneta na prateleira. Não podia ter as duas coisas.", "he": "הוא בחר בגלידה. יאמי! אבל כשהיא נגמרה, הוא הסתכל על החוברת שעל המדף. אי אפשר לקבל את שניהם."}},
+  {"scene": "⚽ 🎨", "mood": "think", "say": {"en": "Every choice is like this. If you play football, you are not drawing. If you sleep late, you miss the morning. Something always stays behind.", "pt": "Todas as escolhas são assim. Se jogas à bola, não estás a desenhar. Se dormes até tarde, perdes a manhã. Há sempre alguma coisa que fica para trás.", "he": "כל בחירה היא ככה. אם משחקים כדורגל, לא מציירים. אם ישנים עד מאוחר, מפספסים את הבוקר. תמיד משהו נשאר מאחור."}}],
+ "reveal": {"en": "The ice cream cost 2 euros, but it also cost the sticker book. The real price of a choice is the best thing you gave up for it. Grown ups call this opportunity cost.", "pt": "O gelado custou 2 euros, mas também custou a caderneta. O preço verdadeiro de uma escolha é a melhor coisa de que abdicaste. Os adultos chamam a isto custo de oportunidade.", "he": "הגלידה עלתה 2 יורו, אבל היא עלתה גם את חוברת המדבקות. המחיר האמיתי של בחירה הוא הדבר הכי טוב שוויתרנו עליו. מבוגרים קוראים לזה עלות אלטרנטיבית."},
+ "mission": {"en": "Today, notice a choice someone in the family makes. Ask them: what did you give up?", "pt": "Hoje, repara numa escolha que alguém da família faz. Pergunta-lhe: de que é que abdicaste?", "he": "היום, שימו לב לבחירה שמישהו במשפחה עושה. תשאלו אותו: על מה ויתרת?"},
+ "dinner": {"en": "What did you choose today, and what did you give up for it?", "pt": "O que escolheste hoje, e do que abdicaste por isso?", "he": "מה בחרתם היום, ועל מה ויתרתם בשביל זה?"}
+},
+{
+ "id": "empathy", "schema": 1, "n": 3, "cat": "people", "emoji": "👟",
+ "title": {"en": "In someone else's shoes", "pt": "No lugar do outro", "he": "בנעליים של מישהו אחר"},
+ "idea": {"en": "Empathy means imagining how someone else feels, even when you feel something different.", "pt": "Empatia é imaginar o que o outro sente, mesmo quando tu sentes outra coisa.", "he": "אמפתיה זה לדמיין מה מישהו אחר מרגיש, גם כשאנחנו מרגישים משהו אחר."},
+ "hook": {"en": "Lumi's friend dropped his sandwich in the mud and is crying. Lumi isn't hungry at all. What should Lumi think about?", "pt": "O amigo do Lumi deixou cair a sandes na lama e está a chorar. O Lumi não tem fome nenhuma. Em que deve o Lumi pensar?", "he": "הכריך של החבר של לומי נפל לבוץ, והוא בוכה. לומי בכלל לא רעב. על מה לומי צריך לחשוב?"},
+ "options": [
+  {"en": "How his friend feels", "pt": "No que o amigo sente", "he": "על מה שהחבר מרגיש"},
+  {"en": "His own lunch", "pt": "No seu próprio lanche", "he": "על האוכל שלו"},
+  {"en": "Nothing, it's just a sandwich", "pt": "Em nada, é só uma sandes", "he": "על כלום, זה רק כריך"}],
+ "answer": 0,
+ "story": [
+  {"scene": "🥪 💧 😢", "mood": "think", "say": {"en": "Splat! His friend's sandwich fell into a puddle. 'It's only a sandwich,' said Lumi. But his friend cried even more.", "pt": "Splash! A sandes do amigo caiu numa poça. 'É só uma sandes', disse o Lumi. Mas o amigo chorou ainda mais.", "he": "שפלאט! הכריך של החבר נפל לשלולית. 'זה רק כריך,' אמר לומי. אבל החבר בכה עוד יותר."}},
+  {"scene": "👟 👟", "mood": "curious", "say": {"en": "Lumi closed his eyes and imagined: I am very hungry. My favourite sandwich is in the mud. Lunch is far away. Oh! That feels bad.", "pt": "O Lumi fechou os olhos e imaginou: tenho muita fome. A minha sandes preferida está na lama. O almoço ainda vem longe. Oh! Isso é mesmo mau.", "he": "לומי עצם עיניים ודמיין: אני מאוד רעב. הכריך האהוב עליי בבוץ. ארוחת הצהריים עוד רחוקה. אוי! זה מרגיש רע."}},
+  {"scene": "🥪 🤝 😊", "mood": "happy", "say": {"en": "Lumi broke his own sandwich in half and shared it. His friend smiled. Lumi wasn't hungry, but now he understood.", "pt": "O Lumi partiu a sua sandes ao meio e partilhou-a. O amigo sorriu. O Lumi não tinha fome, mas agora percebia.", "he": "לומי חצה את הכריך שלו לשניים ונתן חצי לחבר. החבר חייך. ללומי לא היה רעב, אבל עכשיו הוא הבין."}}],
+ "reveal": {"en": "Empathy is like trying on someone else's shoes for a moment. You don't have to feel the same, but you can imagine their feelings. Then you know how to help.", "pt": "A empatia é como calçar os sapatos de outra pessoa por um bocadinho. Não precisas de sentir o mesmo, mas podes imaginar o que ela sente. Assim sabes como ajudar.", "he": "אמפתיה זה כמו לנעול לרגע את הנעליים של מישהו אחר. לא צריך להרגיש אותו דבר, אבל אפשר לדמיין מה הוא מרגיש. ואז יודעים איך לעזור."},
+ "mission": {"en": "Today, when someone looks sad or angry, ask: how are you feeling? Then just listen.", "pt": "Hoje, quando alguém parecer triste ou zangado, pergunta: como te sentes? E depois só ouve.", "he": "היום, כשמישהו נראה עצוב או כועס, תשאלו: איך אתה מרגיש? ואז רק תקשיבו."},
+ "dinner": {"en": "When did someone understand how you felt, without you saying it?", "pt": "Quando é que alguém percebeu o que sentias, sem tu dizeres nada?", "he": "מתי מישהו הבין מה הרגשתם, בלי שאמרתם?"}
+},
+{
+ "id": "camouflage", "schema": 1, "n": 4, "cat": "nature", "emoji": "🦎",
+ "title": {"en": "Hiding in plain sight", "pt": "Escondidos à vista", "he": "מסתתרים מול העיניים"},
+ "idea": {"en": "Many animals have colors and shapes that match their home, so they are hard to see.", "pt": "Muitos animais têm cores e formas iguais às do sítio onde vivem, por isso é difícil vê-los.", "he": "להרבה בעלי חיים יש צבעים וצורות שמתאימים למקום שבו הם חיים, ולכן קשה לראות אותם."},
+ "hook": {"en": "A grasshopper lives in green grass, and it is green too. Why?", "pt": "Um gafanhoto vive na relva verde, e também é verde. Porquê?", "he": "חגב חי בדשא ירוק, וגם הוא ירוק. למה?"},
+ "options": [
+  {"en": "It eats grass", "pt": "Come relva", "he": "הוא אוכל דשא"},
+  {"en": "To hide from birds", "pt": "Para se esconder dos pássaros", "he": "כדי להסתתר מציפורים"},
+  {"en": "It likes green", "pt": "Gosta de verde", "he": "הוא אוהב ירוק"}],
+ "answer": 1,
+ "story": [
+  {"scene": "🌿 🦗 🌿", "mood": "curious", "say": {"en": "Lumi looked at the grass for a long time. Nothing. Then a blade of grass jumped! It was a grasshopper, green like the leaves.", "pt": "O Lumi olhou para a relva durante muito tempo. Nada. De repente, uma folha de relva saltou! Era um gafanhoto, verde como as folhas.", "he": "לומי הסתכל על הדשא הרבה זמן. כלום. פתאום עלה של דשא קפץ! זה היה חגב, ירוק כמו העלים."}},
+  {"scene": "🐦 👀", "mood": "think", "say": {"en": "A bird flew over, looking for lunch. It looked and looked, but it saw only grass. The grasshopper stayed still and safe.", "pt": "Passou um pássaro à procura de almoço. Olhou e voltou a olhar, mas só viu relva. O gafanhoto ficou quieto e a salvo.", "he": "ציפור עפה מעל, מחפשת ארוחת צהריים. היא הסתכלה והסתכלה, אבל ראתה רק דשא. החגב נשאר בשקט ובטוח."}},
+  {"scene": "🦎 🦉 🐙", "mood": "wow", "say": {"en": "Lumi found more hiders: a lizard the color of a rock, an owl like tree bark, and an octopus that can change color in a second!", "pt": "O Lumi encontrou mais escondidos: um lagarto da cor de uma pedra, uma coruja parecida com a casca de uma árvore e um polvo que muda de cor num segundo!", "he": "לומי מצא עוד מסתתרים: לטאה בצבע של סלע, ינשוף שנראה כמו קליפת עץ, ותמנון שמשנה צבע בשנייה!"}}],
+ "reveal": {"en": "This is called camouflage. Animals that blend in are harder to catch, so they live longer and have babies that look like them. Predators use it too: a tiger's stripes hide it in tall grass.", "pt": "Isto chama-se camuflagem. Os animais que se confundem com o ambiente são mais difíceis de apanhar, por isso vivem mais e têm filhos parecidos com eles. Os predadores também a usam: as riscas do tigre escondem-no na erva alta.", "he": "לזה קוראים הסוואה. בעלי חיים שמתמזגים עם הסביבה קשה יותר לתפוס, אז הם חיים יותר זמן ויש להם צאצאים שדומים להם. גם טורפים משתמשים בזה: הפסים של הנמר מסתירים אותו בעשב גבוה."},
+ "mission": {"en": "Hide a small toy somewhere in the house where its color matches. Can anyone find it?", "pt": "Esconde um brinquedo pequeno num sítio da casa com a mesma cor. Alguém o consegue encontrar?", "he": "תחביאו צעצוע קטן בבית במקום שהצבע שלו מתאים לו. מישהו יצליח למצוא אותו?"},
+ "dinner": {"en": "If you were an animal, what colors would help you hide in our garden?", "pt": "Se fosses um animal, que cores te ajudavam a esconder no nosso jardim?", "he": "אם הייתם בעל חיים, אילו צבעים היו עוזרים לכם להסתתר בגינה שלנו?"}
+},
+{
+ "id": "together-not-because", "schema": 1, "n": 5, "cat": "thinking", "emoji": "🐓",
+ "title": {"en": "Together is not because", "pt": "Juntos não quer dizer porquê", "he": "ביחד זה לא בגלל"},
+ "idea": {"en": "Two things can happen at the same time without one causing the other.", "pt": "Duas coisas podem acontecer ao mesmo tempo sem que uma seja a causa da outra.", "he": "שני דברים יכולים לקרות באותו זמן, בלי שאחד גורם לשני."},
+ "hook": {"en": "Every morning the rooster crows, and then the sun comes up. Does the rooster make the sun rise?", "pt": "Todas as manhãs o galo canta, e depois o sol nasce. É o galo que faz o sol nascer?", "he": "כל בוקר התרנגול קורא, ואז השמש זורחת. האם התרנגול גורם לשמש לזרוח?"},
+ "options": [
+  {"en": "Yes", "pt": "Sim", "he": "כן"},
+  {"en": "No", "pt": "Não", "he": "לא"},
+  {"en": "Only on sunny days", "pt": "Só nos dias de sol", "he": "רק בימים שמשיים"}],
+ "answer": 1,
+ "story": [
+  {"scene": "🐓 ☀️", "mood": "curious", "say": {"en": "On the farm, the rooster crowed: cock-a-doodle-doo! And up came the sun. Every single day. The rooster was very proud of himself.", "pt": "Na quinta, o galo cantou: cócórócócó! E o sol apareceu. Todos os dias. O galo estava muito orgulhoso.", "he": "בחווה, התרנגול קרא: קוקוריקו! והשמש עלתה. כל יום מחדש. התרנגול היה מאוד גאה בעצמו."}},
+  {"scene": "🐓 😴 🌅", "mood": "wow", "say": {"en": "One morning the rooster overslept. He didn't crow at all. And the sun? It came up anyway!", "pt": "Uma manhã, o galo adormeceu. Não cantou nada. E o sol? Nasceu na mesma!", "he": "בוקר אחד התרנגול נרדם. הוא לא קרא בכלל. והשמש? היא זרחה בכל זאת!"}},
+  {"scene": "☂️ 🌧️", "mood": "think", "say": {"en": "Lumi thought: when there are umbrellas, it rains. Do umbrellas make rain? No! The rain comes first, and people open umbrellas because of it.", "pt": "O Lumi pensou: quando há guarda-chuvas, chove. Os guarda-chuvas fazem chover? Não! Primeiro vem a chuva, e as pessoas abrem os guarda-chuvas por causa dela.", "he": "לומי חשב: כשיש מטריות, יורד גשם. המטריות גורמות לגשם? לא! קודם בא הגשם, ובגללו אנשים פותחים מטריות."}}],
+ "reveal": {"en": "When two things happen together, it's easy to think one causes the other. But it might be chance, or the other way around. Good thinkers check: what happens if I take one away?", "pt": "Quando duas coisas acontecem juntas, é fácil pensar que uma causa a outra. Mas pode ser acaso, ou pode ser ao contrário. Quem pensa bem verifica: o que acontece se eu tirar uma delas?", "he": "כששני דברים קורים יחד, קל לחשוב שאחד גורם לשני. אבל אולי זה מקרה, ואולי זה הפוך. מי שחושב טוב בודק: מה יקרה אם אוריד אחד מהם?"},
+ "mission": {"en": "Find two things that often happen together at home. Ask: does one really cause the other?", "pt": "Encontra duas coisas que muitas vezes acontecem juntas em casa. Pergunta: será que uma causa mesmo a outra?", "he": "מצאו שני דברים שקורים הרבה פעמים יחד בבית. תשאלו: האם אחד באמת גורם לשני?"},
+ "dinner": {"en": "In summer, people eat more ice cream and swim more. Does ice cream make people swim?", "pt": "No verão, as pessoas comem mais gelados e nadam mais. Os gelados fazem as pessoas nadar?", "he": "בקיץ אנשים אוכלים יותר גלידה ושוחים יותר. האם גלידה גורמת לאנשים לשחות?"}
+},
+{
+ "id": "estimation", "schema": 1, "n": 6, "cat": "math", "emoji": "🫙",
+ "title": {"en": "A clever guess", "pt": "Um palpite esperto", "he": "ניחוש חכם"},
+ "idea": {"en": "Estimating means making a smart guess with what you already know, without counting everything.", "pt": "Estimar é dar um palpite esperto com o que já sabes, sem contar tudo.", "he": "להעריך זה לנחש בחוכמה בעזרת מה שכבר יודעים, בלי לספור הכול."},
+ "hook": {"en": "Lumi has a jar full of beans. Counting them one by one would take forever. What can he do?", "pt": "O Lumi tem um frasco cheio de feijões. Contá-los um a um ia demorar uma eternidade. O que pode ele fazer?", "he": "ללומי יש צנצנת מלאה שעועית. לספור אחת אחת ייקח נצח. מה הוא יכול לעשות?"},
+ "options": [
+  {"en": "Count a small cup, then multiply", "pt": "Contar uma chávena e multiplicar", "he": "לספור כוס קטנה ואז להכפיל"},
+  {"en": "Say any number", "pt": "Dizer um número qualquer", "he": "להגיד מספר כלשהו"},
+  {"en": "Give up", "pt": "Desistir", "he": "לוותר"}],
+ "answer": 0,
+ "story": [
+  {"scene": "🫙 🫘", "mood": "think", "say": {"en": "The jar was full to the top. 'How many beans?' asked Grandma. 'Too many to count!' said Lumi.", "pt": "O frasco estava cheio até cima. 'Quantos feijões há?', perguntou a avó. 'São demasiados para contar!', disse o Lumi.", "he": "הצנצנת הייתה מלאה עד למעלה. 'כמה שעועיות יש?' שאלה סבתא. 'יותר מדי בשביל לספור!' אמר לומי."}},
+  {"scene": "☕ 🫘", "mood": "curious", "say": {"en": "So he filled one small cup with beans and counted: 50. Then he checked how many cups fit in the jar: about 10.", "pt": "Então encheu uma chávena pequena de feijões e contou: 50. Depois viu quantas chávenas cabiam no frasco: mais ou menos 10.", "he": "אז הוא מילא כוס קטנה בשעועית וספר: 50. אחר כך בדק כמה כוסות נכנסות בצנצנת: בערך 10."}},
+  {"scene": "🎯", "mood": "wow", "say": {"en": "Ten cups of 50 beans... about 500! That evening Grandma counted them all. There were 487. So close!", "pt": "Dez chávenas de 50 feijões... cerca de 500! À noite, a avó contou-os todos. Eram 487. Quase!", "he": "עשר כוסות של 50 שעועיות... בערך 500! בערב סבתא ספרה את כולן. היו 487. כמעט!"}}],
+ "reveal": {"en": "Estimating is not a random guess. You measure a small part, then use it to understand the whole. People estimate how many people are at a concert, or how long a trip will take.", "pt": "Estimar não é um palpite ao calhas. Medes uma parte pequena e usas isso para perceber o todo. As pessoas estimam quanta gente está num concerto, ou quanto tempo demora uma viagem.", "he": "הערכה זה לא ניחוש סתם. מודדים חלק קטן, ובעזרתו מבינים את השלם. אנשים מעריכים כמה אנשים יש בהופעה, או כמה זמן תיקח נסיעה."},
+ "mission": {"en": "Guess how many steps it is from your bed to the kitchen. Say your number. Then walk and count. How close were you?", "pt": "Adivinha quantos passos há da tua cama até à cozinha. Diz o teu número. Depois anda e conta. Ficaste perto?", "he": "תנחשו כמה צעדים יש מהמיטה שלכם עד המטבח. תגידו את המספר. ואז תלכו ותספרו. כמה קרוב הייתם?"},
+ "dinner": {"en": "Without counting, how many peas or grains of rice do you think are on your plate?", "pt": "Sem contar, quantas ervilhas ou grãos de arroz achas que tens no prato?", "he": "בלי לספור, כמה אפונים או גרגרי אורז יש לדעתכם בצלחת?"}
+},
+{
+ "id": "nose-tastes", "schema": 1, "n": 7, "cat": "body", "emoji": "👃",
+ "title": {"en": "Your nose tastes too", "pt": "O nariz também prova", "he": "גם האף טועם"},
+ "idea": {"en": "Much of what we call taste really comes from smell. Your tongue and your nose work as a team.", "pt": "Grande parte do que chamamos sabor vem, afinal, do cheiro. A língua e o nariz trabalham em equipa.", "he": "הרבה ממה שאנחנו קוראים לו טעם מגיע בעצם מהריח. הלשון והאף עובדים כצוות."},
+ "hook": {"en": "If you hold your nose and eat a piece of apple, what will happen?", "pt": "Se tapares o nariz e comeres um bocado de maçã, o que acontece?", "he": "אם תסתמו את האף ותאכלו חתיכת תפוח, מה יקרה?"},
+ "options": [
+  {"en": "It tastes the same", "pt": "Sabe ao mesmo", "he": "הטעם אותו דבר"},
+  {"en": "The taste gets much weaker", "pt": "O sabor fica muito mais fraco", "he": "הטעם נהיה הרבה יותר חלש"},
+  {"en": "It tastes like chocolate", "pt": "Sabe a chocolate", "he": "יש לו טעם של שוקולד"}],
+ "answer": 1,
+ "story": [
+  {"scene": "🤧 🍲", "mood": "think", "say": {"en": "Lumi had a cold and his nose was blocked. Dinner was his favourite soup, but it tasted of... nothing!", "pt": "O Lumi estava constipado e tinha o nariz entupido. O jantar era a sua sopa preferida, mas não sabia a... nada!", "he": "לומי היה מצונן והאף שלו היה סתום. לארוחת ערב היה המרק האהוב עליו, אבל לא היה לו טעם של... כלום!"}},
+  {"scene": "👅", "mood": "curious", "say": {"en": "His tongue could still feel sweet, salty, sour and bitter. But the real flavour of the soup? Gone.", "pt": "A língua ainda sentia o doce, o salgado, o azedo e o amargo. Mas o sabor verdadeiro da sopa? Desapareceu.", "he": "הלשון עדיין הרגישה מתוק, מלוח, חמוץ ומר. אבל הטעם האמיתי של המרק? נעלם."}},
+  {"scene": "👃 ✨ 🍲", "mood": "happy", "say": {"en": "A week later his nose was better. The soup tasted wonderful again! The smell had been doing half of the work.", "pt": "Uma semana depois, o nariz já estava bom. A sopa voltou a ser deliciosa! O cheiro fazia metade do trabalho.", "he": "שבוע אחרי זה האף שלו הבריא. למרק היה שוב טעם נפלא! הריח עשה חצי מהעבודה."}}],
+ "reveal": {"en": "Your tongue feels only a few basic tastes. Flavours like strawberry or cinnamon come from smells that travel from your mouth up into your nose. That's why food tastes boring when you have a cold.", "pt": "A língua só sente alguns sabores básicos. Sabores como morango ou canela vêm de cheiros que sobem da boca até ao nariz. É por isso que a comida parece sem graça quando estamos constipados.", "he": "הלשון מרגישה רק כמה טעמים בסיסיים. טעמים כמו תות או קינמון מגיעים מריחות שעולים מהפה אל האף. בגלל זה האוכל משעמם כשאנחנו מצוננים."},
+ "mission": {"en": "Close your eyes and hold your nose. Ask someone to give you a piece of apple, then a piece of pear. Can you tell which is which?", "pt": "Fecha os olhos e tapa o nariz. Pede a alguém para te dar um bocado de maçã e depois um de pera. Consegues saber qual é qual?", "he": "תעצמו עיניים ותסתמו את האף. תבקשו ממישהו לתת לכם חתיכת תפוח, ואז חתיכת אגס. אתם מצליחים לדעת מה זה מה?"},
+ "dinner": {"en": "Which food on the table tonight has the strongest smell?", "pt": "Qual é a comida na mesa hoje com o cheiro mais forte?", "he": "לאיזה אוכל על השולחן היום יש את הריח הכי חזק?"}
+},
+{
+ "id": "mix-two-ideas", "schema": 1, "n": 8, "cat": "creativity", "emoji": "🧳",
+ "title": {"en": "Mix two ideas", "pt": "Juntar duas ideias", "he": "לחבר שני רעיונות"},
+ "idea": {"en": "Many new inventions are two old things put together in a new way.", "pt": "Muitas invenções novas são duas coisas antigas juntas de uma maneira nova.", "he": "הרבה המצאות חדשות הן שני דברים ישנים שחיברו בדרך חדשה."},
+ "hook": {"en": "Someone put wheels on a suitcase. Was that a real invention?", "pt": "Alguém pôs rodas numa mala de viagem. Foi uma invenção a sério?", "he": "מישהו שם גלגלים על מזוודה. זאת הייתה המצאה אמיתית?"},
+ "options": [
+  {"en": "Yes, a smart one", "pt": "Sim, e muito esperta", "he": "כן, וממש חכמה"},
+  {"en": "No, wheels and suitcases already existed", "pt": "Não, as rodas e as malas já existiam", "he": "לא, גלגלים ומזוודות כבר היו קיימים"}],
+ "answer": null,
+ "story": [
+  {"scene": "🧳 😓", "mood": "think", "say": {"en": "Lumi carried a heavy suitcase through the airport. His arms hurt. Then a skateboard rolled past him.", "pt": "O Lumi levava uma mala pesada pelo aeroporto. Doíam-lhe os braços. De repente, passou por ele um skate a rolar.", "he": "לומי סחב מזוודה כבדה בשדה התעופה. הידיים שלו כאבו. פתאום עבר לידו סקייטבורד מתגלגל."}},
+  {"scene": "🧳 ➕ 🛹", "mood": "wow", "say": {"en": "'What if my suitcase had wheels?' Wheels were old. Suitcases were old. But together, they were something new!", "pt": "'E se a minha mala tivesse rodas?' As rodas eram antigas. As malas eram antigas. Mas juntas eram uma coisa nova!", "he": "'ומה אם למזוודה שלי היו גלגלים?' גלגלים הם דבר ישן. מזוודות הן דבר ישן. אבל ביחד, הם משהו חדש!"}},
+  {"scene": "✏️ 🛋️ 📱", "mood": "happy", "say": {"en": "Lumi looked around: a pencil with an eraser, a sofa that becomes a bed, a phone with a camera. Mixes everywhere!", "pt": "O Lumi olhou à volta: um lápis com borracha, um sofá que vira cama, um telemóvel com câmara. Misturas por todo o lado!", "he": "לומי הסתכל מסביב: עיפרון עם מחק, ספה שנהיית מיטה, טלפון עם מצלמה. חיבורים בכל מקום!"}}],
+ "reveal": {"en": "Both answers are true! Creative people often don't invent from nothing. They join two ideas. Wheels are thousands of years old, but suitcases with wheels became popular only about 50 years ago.", "pt": "As duas respostas estão certas! Muitas vezes, as pessoas criativas não inventam do nada. Juntam duas ideias. As rodas têm milhares de anos, mas as malas com rodas só ficaram populares há uns 50 anos.", "he": "שתי התשובות נכונות! אנשים יצירתיים הרבה פעמים לא ממציאים יש מאין. הם מחברים שני רעיונות. גלגלים קיימים אלפי שנים, אבל מזוודות עם גלגלים נהיו נפוצות רק לפני בערך 50 שנה."},
+ "mission": {"en": "Pick two random things in the house. Draw a new invention that mixes them together.", "pt": "Escolhe duas coisas ao calhas em casa. Desenha uma invenção nova que as junte.", "he": "תבחרו שני דברים אקראיים בבית. תציירו המצאה חדשה שמחברת אותם."},
+ "dinner": {"en": "Which two things would you mix to make life easier for someone at this table?", "pt": "Que duas coisas juntavas para facilitar a vida a alguém desta mesa?", "he": "אילו שני דברים הייתם מחברים כדי להקל על מישהו שיושב ליד השולחן?"}
+},
+{
+ "id": "fair-not-same", "schema": 1, "n": 9, "cat": "ethics", "emoji": "📦",
+ "title": {"en": "Fair is not always the same", "pt": "Justo nem sempre é igual", "he": "הוגן זה לא תמיד שווה"},
+ "idea": {"en": "Being fair sometimes means giving each person what they need, not giving everyone the same thing.", "pt": "Ser justo às vezes é dar a cada um aquilo de que precisa, e não dar o mesmo a todos.", "he": "להיות הוגן זה לפעמים לתת לכל אחד את מה שהוא צריך, ולא לתת לכולם אותו דבר."},
+ "hook": {"en": "Three friends want to watch a game over a fence: one tall, one medium, one small. There are three boxes. What is fair?", "pt": "Três amigos querem ver um jogo por cima de uma vedação: um alto, um médio e um pequeno. Há três caixas. O que é justo?", "he": "שלושה חברים רוצים לראות משחק מעל גדר: אחד גבוה, אחד בינוני ואחד קטן. יש שלושה ארגזים. מה הוגן?"},
+ "options": [
+  {"en": "One box each", "pt": "Uma caixa para cada um", "he": "ארגז אחד לכל אחד"},
+  {"en": "Boxes for whoever needs them", "pt": "As caixas para quem precisa", "he": "ארגזים למי שצריך"}],
+ "answer": null,
+ "story": [
+  {"scene": "📦 📦 📦", "mood": "think", "say": {"en": "Lumi gave one box to each friend. The tall one could see. The medium one could see. But the small one still saw only the fence.", "pt": "O Lumi deu uma caixa a cada amigo. O alto conseguia ver. O médio também. Mas o pequeno continuava só a ver a vedação.", "he": "לומי נתן ארגז לכל חבר. הגבוה ראה. גם הבינוני ראה. אבל הקטן עדיין ראה רק את הגדר."}},
+  {"scene": "🙁 🧱", "mood": "think", "say": {"en": "That's not right, thought Lumi. Everyone got the same, but not everyone could see the game.", "pt": "Isto não está bem, pensou o Lumi. Todos receberam o mesmo, mas nem todos conseguiam ver o jogo.", "he": "זה לא בסדר, חשב לומי. כולם קיבלו אותו דבר, אבל לא כולם יכולים לראות את המשחק."}},
+  {"scene": "📦📦 ⚽ 😄", "mood": "happy", "say": {"en": "So the tall friend gave his box to the small friend. Now the small friend stood on two boxes, and all three could see!", "pt": "Então o amigo alto deu a sua caixa ao pequeno. Agora o pequeno estava em cima de duas caixas, e os três conseguiam ver!", "he": "אז החבר הגבוה נתן את הארגז שלו לקטן. עכשיו הקטן עמד על שני ארגזים, ושלושתם ראו!"}}],
+ "reveal": {"en": "Same is easy to measure. Fair is harder. A child who can't see well gets glasses, and that's fair, even if others don't get them. Fair means everyone gets a real chance.", "pt": "Igual é fácil de medir. Justo é mais difícil. Uma criança que vê mal recebe óculos, e isso é justo, mesmo que os outros não recebam. Justo é todos terem uma oportunidade a sério.", "he": "שווה קל למדוד. הוגן זה יותר קשה. ילד שלא רואה טוב מקבל משקפיים, וזה הוגן, גם אם אחרים לא מקבלים. הוגן זה שלכולם יש הזדמנות אמיתית."},
+ "mission": {"en": "Next time something is shared at home, ask: does everyone need the same amount, or not?", "pt": "Da próxima vez que se dividir alguma coisa em casa, pergunta: todos precisam da mesma quantidade, ou não?", "he": "בפעם הבאה שמחלקים משהו בבית, תשאלו: האם כולם צריכים אותה כמות, או לא?"},
+ "dinner": {"en": "Is it fair that a baby gets more help than you do? Why?", "pt": "É justo um bebé ter mais ajuda do que tu? Porquê?", "he": "האם זה הוגן שתינוק מקבל יותר עזרה מכם? למה?"}
+},
+{
+ "id": "brain-grows", "schema": 1, "n": 10, "cat": "growth", "emoji": "🧠",
+ "title": {"en": "Your brain grows", "pt": "O teu cérebro cresce", "he": "המוח שלכם גדל"},
+ "idea": {"en": "When you practise something hard, your brain builds stronger connections, a bit like a muscle getting stronger.", "pt": "Quando praticas uma coisa difícil, o cérebro cria ligações mais fortes, um pouco como um músculo que fica mais forte.", "he": "כשמתאמנים על משהו קשה, המוח בונה חיבורים חזקים יותר, קצת כמו שריר שמתחזק."},
+ "hook": {"en": "Lumi can't ride a bike. What does that mean?", "pt": "O Lumi não sabe andar de bicicleta. O que é que isso quer dizer?", "he": "לומי לא יודע לרכוב על אופניים. מה זה אומר?"},
+ "options": [
+  {"en": "He will never ride a bike", "pt": "Nunca vai conseguir", "he": "הוא אף פעם לא יצליח"},
+  {"en": "He can't ride it yet", "pt": "Ainda não consegue", "he": "הוא עוד לא יודע"},
+  {"en": "Bikes are not for him", "pt": "As bicicletas não são para ele", "he": "אופניים זה לא בשבילו"}],
+ "answer": 1,
+ "story": [
+  {"scene": "🚲 💥", "mood": "think", "say": {"en": "Lumi fell off his bike. Once. Twice. Ten times! 'My brain is just not a bike brain,' he said, sitting on the grass.", "pt": "O Lumi caiu da bicicleta. Uma vez. Duas. Dez vezes! 'O meu cérebro não é um cérebro de bicicleta', disse ele, sentado na relva.", "he": "לומי נפל מהאופניים. פעם אחת. פעמיים. עשר פעמים! 'המוח שלי פשוט לא מוח של אופניים,' הוא אמר, יושב על הדשא."}},
+  {"scene": "🧠 ✨", "mood": "curious", "say": {"en": "But each time he tried, tiny paths inside his brain got a little stronger. Like a path in the grass that gets clearer every time you walk on it.", "pt": "Mas cada vez que tentava, uns caminhos minúsculos dentro do cérebro ficavam um pouco mais fortes. Como um carreiro na relva, que fica mais marcado sempre que passas por ele.", "he": "אבל כל פעם שהוא ניסה, שבילים זעירים בתוך המוח שלו התחזקו קצת. כמו שביל בדשא, שנהיה ברור יותר כל פעם שהולכים עליו."}},
+  {"scene": "🚲 💨 😄", "mood": "happy", "say": {"en": "On day twelve he wobbled... and kept going! His brain had learned it, one fall at a time.", "pt": "No décimo segundo dia, abanou... e continuou! O cérebro tinha aprendido, uma queda de cada vez.", "he": "ביום השנים עשר הוא התנדנד... והמשיך לנסוע! המוח שלו למד את זה, נפילה אחרי נפילה."}}],
+ "reveal": {"en": "Your brain is full of tiny cells that talk to each other. When you practise, the connections between them get stronger. Hard means your brain is working, not that you can't. Just add the word: yet.", "pt": "O cérebro está cheio de células minúsculas que falam umas com as outras. Quando praticas, as ligações entre elas ficam mais fortes. Difícil quer dizer que o cérebro está a trabalhar, não que não consegues. Acrescenta só a palavra: ainda.", "he": "המוח מלא בתאים זעירים שמדברים זה עם זה. כשמתאמנים, החיבורים ביניהם מתחזקים. קשה אומר שהמוח עובד, לא שאי אפשר. רק תוסיפו את המילה: עדיין."},
+ "mission": {"en": "Pick one thing you can't do yet. Practise it for five minutes today.", "pt": "Escolhe uma coisa que ainda não sabes fazer. Pratica-a durante cinco minutos hoje.", "he": "תבחרו דבר אחד שאתם עוד לא יודעים לעשות. תתאמנו עליו חמש דקות היום."},
+ "dinner": {"en": "What can you do now that you couldn't do last year?", "pt": "O que sabes fazer agora que não sabias no ano passado?", "he": "מה אתם יודעים לעשות עכשיו שלא ידעתם בשנה שעברה?"}
+}
+]

@@ -1,0 +1,322 @@
+{
+ "appName": {
+  "en": "One Concept a Day",
+  "pt": "Um Conceito por Dia",
+  "he": "מושג ליום"
+ },
+ "todayWaiting": {
+  "en": "Today's concept is waiting for you!",
+  "pt": "O conceito de hoje está à tua espera!",
+  "he": "המושג של היום מחכה לכם!",
+  "speak": true
+ },
+ "open": {
+  "en": "Let's go!",
+  "pt": "Vamos!",
+  "he": "יאללה!"
+ },
+ "continue": {
+  "en": "Keep going",
+  "pt": "Continuar",
+  "he": "להמשיך"
+ },
+ "guessFirst": {
+  "en": "Guess first! Tap your answer.",
+  "pt": "Primeiro adivinha! Toca na tua resposta.",
+  "he": "קודם תנחשו! תלחצו על התשובה שלכם.",
+  "speak": true
+ },
+ "right": {
+  "en": "You guessed right!",
+  "pt": "Acertaste!",
+  "he": "ניחשתם נכון!",
+  "speak": true
+ },
+ "surprise": {
+  "en": "Surprise! Lots of people guess that too.",
+  "pt": "Surpresa! Muita gente também pensa isso.",
+  "he": "הפתעה! הרבה אנשים חושבים ככה.",
+  "speak": true
+ },
+ "noWrong": {
+  "en": "There's no wrong answer here.",
+  "pt": "Aqui não há respostas erradas.",
+  "he": "אין פה תשובה לא נכונה.",
+  "speak": true
+ },
+ "yourGuess": {
+  "en": "Your guess",
+  "pt": "O teu palpite",
+  "he": "הניחוש שלכם"
+ },
+ "todayConcept": {
+  "en": "Today's concept",
+  "pt": "O conceito de hoje",
+  "he": "המושג של היום",
+  "speak": true
+ },
+ "theIdea": {
+  "en": "The big idea",
+  "pt": "A grande ideia",
+  "he": "הרעיון הגדול"
+ },
+ "mission": {
+  "en": "Your mission",
+  "pt": "A tua missão",
+  "he": "המשימה שלכם",
+  "speak": true
+ },
+ "missionTip": {
+  "en": "Do it today, then tell everyone at dinner.",
+  "pt": "Faz hoje e conta a todos ao jantar.",
+  "he": "תעשו את זה היום, ותספרו לכולם בארוחת הערב.",
+  "speak": true
+ },
+ "dinner": {
+  "en": "Ask at dinner",
+  "pt": "Pergunta ao jantar",
+  "he": "שאלה לארוחת הערב",
+  "speak": true
+ },
+ "collect": {
+  "en": "Collect the card",
+  "pt": "Ganhar o cartão",
+  "he": "לאסוף את הקלף"
+ },
+ "collected": {
+  "en": "Card {n} is in your album!",
+  "pt": "O cartão {n} está no teu álbum!",
+  "he": "קלף {n} נכנס לאלבום!"
+ },
+ "collectedSay": {
+  "en": "A new card for your album!",
+  "pt": "Um cartão novo para o teu álbum!",
+  "he": "קלף חדש לאלבום!",
+  "speak": true
+ },
+ "seeYouTomorrow": {
+  "en": "See you tomorrow for a new concept!",
+  "pt": "Até amanhã, com um conceito novo!",
+  "he": "נתראה מחר עם מושג חדש!",
+  "speak": true
+ },
+ "doneToday": {
+  "en": "That's today's concept. A new one tomorrow!",
+  "pt": "Já está o conceito de hoje. Amanhã há outro!",
+  "he": "זהו, זה המושג של היום. מחר יהיה חדש!",
+  "speak": true
+ },
+ "todaysMission": {
+  "en": "Today's mission",
+  "pt": "A missão de hoje",
+  "he": "המשימה של היום"
+ },
+ "allDone": {
+  "en": "You collected every card! New ones are coming soon.",
+  "pt": "Já tens todos os cartões! Em breve há mais.",
+  "he": "אספתם את כל הקלפים! בקרוב יהיו עוד.",
+  "speak": true
+ },
+ "album": {
+  "en": "Our album",
+  "pt": "O nosso álbum",
+  "he": "האלבום שלנו"
+ },
+ "albumCount": {
+  "en": "{a} of {b} cards",
+  "pt": "{a} de {b} cartões",
+  "he": "{a} מתוך {b} קלפים"
+ },
+ "albumEmpty": {
+  "en": "Your first card is one concept away.",
+  "pt": "O primeiro cartão está à distância de um conceito.",
+  "he": "הקלף הראשון מחכה אחרי המושג של היום."
+ },
+ "missionAsk": {
+  "en": "Did you do the mission?",
+  "pt": "Fizeste a missão?",
+  "he": "עשיתם את המשימה?",
+  "speak": true
+ },
+ "yesDid": {
+  "en": "Yes, we did!",
+  "pt": "Sim, fizemos!",
+  "he": "כן, עשינו!"
+ },
+ "notYet": {
+  "en": "Not yet",
+  "pt": "Ainda não",
+  "he": "עוד לא"
+ },
+ "missionStar": {
+  "en": "Mission done",
+  "pt": "Missão cumprida",
+  "he": "המשימה בוצעה"
+ },
+ "missionDone": {
+  "en": "Mission done! You earned a star.",
+  "pt": "Missão cumprida! Ganhaste uma estrela.",
+  "he": "המשימה בוצעה! הרווחתם כוכב.",
+  "speak": true
+ },
+ "stars": {
+  "en": "{n} missions done",
+  "pt": "{n} missões cumpridas",
+  "he": "{n} משימות בוצעו"
+ },
+ "playAgain": {
+  "en": "Play it again",
+  "pt": "Jogar outra vez",
+  "he": "לשחק שוב"
+ },
+ "tomorrow": {
+  "en": "Tomorrow",
+  "pt": "Amanhã",
+  "he": "מחר"
+ },
+ "home": {
+  "en": "Home",
+  "pt": "Início",
+  "he": "בית"
+ },
+ "close": {
+  "en": "Close",
+  "pt": "Fechar",
+  "he": "סגירה"
+ },
+ "settings": {
+  "en": "Settings",
+  "pt": "Definições",
+  "he": "הגדרות"
+ },
+ "read": {
+  "en": "Read in",
+  "pt": "Ler em",
+  "he": "שפת קריאה"
+ },
+ "listen": {
+  "en": "Listen in",
+  "pt": "Ouvir em",
+  "he": "שפת האזנה"
+ },
+ "autoRead": {
+  "en": "Read each screen aloud",
+  "pt": "Ler cada ecrã em voz alta",
+  "he": "להקריא כל מסך"
+ },
+ "on": {
+  "en": "On",
+  "pt": "Sim",
+  "he": "כן"
+ },
+ "off": {
+  "en": "Off",
+  "pt": "Não",
+  "he": "לא"
+ },
+ "forParents": {
+  "en": "For parents",
+  "pt": "Para os pais",
+  "he": "להורים"
+ },
+ "parentsNote": {
+  "en": "One new concept a day, Lisbon time. A missed day loses nothing: the next concept waits. Cards already collected can be replayed any time.",
+  "pt": "Um conceito novo por dia, hora de Lisboa. Se falharem um dia, não perdem nada: o próximo conceito fica à espera. Os cartões já ganhos podem ser revistos a qualquer hora.",
+  "he": "מושג חדש אחד ביום, לפי שעון ליסבון. יום שפספסו לא הולך לאיבוד: המושג הבא מחכה. אפשר לחזור לקלפים שכבר נאספו בכל זמן."
+ },
+ "waitingCount": {
+  "en": "{n} concepts still waiting",
+  "pt": "{n} conceitos ainda à espera",
+  "he": "{n} מושגים עוד מחכים"
+ },
+ "resetProgress": {
+  "en": "Start the album again",
+  "pt": "Recomeçar o álbum",
+  "he": "להתחיל את האלבום מחדש"
+ },
+ "resetConfirm": {
+  "en": "Tap again to erase all cards",
+  "pt": "Toca outra vez para apagar todos os cartões",
+  "he": "לחצו שוב כדי למחוק את כל הקלפים"
+ },
+ "resetDone": {
+  "en": "Done",
+  "pt": "Feito",
+  "he": "בוצע"
+ },
+ "version": {
+  "en": "Version",
+  "pt": "Versão",
+  "he": "גרסה"
+ },
+ "updateReady": {
+  "en": "Updating…",
+  "pt": "A atualizar…",
+  "he": "מתעדכן…"
+ },
+ "listenBtn": {
+  "en": "Listen",
+  "pt": "Ouvir",
+  "he": "האזנה"
+ },
+ "next": {
+  "en": "Next",
+  "pt": "Seguinte",
+  "he": "הבא"
+ },
+ "back": {
+  "en": "Back",
+  "pt": "Voltar",
+  "he": "חזרה"
+ },
+ "cat.thinking": {
+  "en": "Thinking",
+  "pt": "Pensar",
+  "he": "חשיבה"
+ },
+ "cat.money": {
+  "en": "Money",
+  "pt": "Dinheiro",
+  "he": "כסף"
+ },
+ "cat.people": {
+  "en": "People",
+  "pt": "Pessoas",
+  "he": "אנשים"
+ },
+ "cat.science": {
+  "en": "Science",
+  "pt": "Ciência",
+  "he": "מדע"
+ },
+ "cat.nature": {
+  "en": "Nature",
+  "pt": "Natureza",
+  "he": "טבע"
+ },
+ "cat.body": {
+  "en": "Body",
+  "pt": "Corpo",
+  "he": "גוף"
+ },
+ "cat.math": {
+  "en": "Math",
+  "pt": "Matemática",
+  "he": "מתמטיקה"
+ },
+ "cat.creativity": {
+  "en": "Creativity",
+  "pt": "Criatividade",
+  "he": "יצירתיות"
+ },
+ "cat.ethics": {
+  "en": "Right and wrong",
+  "pt": "Certo e errado",
+  "he": "טוב ורע"
+ },
+ "cat.growth": {
+  "en": "Growing up",
+  "pt": "Crescer",
+  "he": "לגדול"
+ }
+}
