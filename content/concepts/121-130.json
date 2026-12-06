@@ -1,0 +1,176 @@
+[
+{
+ "id": "flip-it", "schema": 1, "n": 121, "cat": "thinking", "emoji": "🙃",
+ "title": {"en": "Flip the problem", "pt": "Virar o problema ao contrário", "he": "להפוך את הבעיה"},
+ "idea": {"en": "When you're stuck, ask the opposite: how could I make this worse? Then do the reverse.", "pt": "Quando estás encravado, pergunta o contrário: como podia piorar isto? Depois faz o oposto.", "he": "כשתקועים, שואלים את ההפך: איך אפשר לעשות את זה גרוע יותר? ואז עושים את ההפך."},
+ "hook": {"en": "Lumi wants a calm morning before school. What's a clever first question?", "pt": "O Lumi quer uma manhã calma antes da escola. Qual é uma primeira pergunta esperta?", "he": "לומי רוצה בוקר רגוע לפני בית הספר. מה שאלה ראשונה חכמה?"},
+ "options": [
+  {"en": "How do I make it perfect?", "pt": "Como a faço perfeita?", "he": "איך עושים אותו מושלם?"},
+  {"en": "What would make it a disaster?", "pt": "O que a tornaria um desastre?", "he": "מה יהפוך אותו לאסון?"}],
+ "answer": 1,
+ "story": [
+  {"scene": "⏰ 😫 🏃", "mood": "think", "say": {"en": "Every morning was a rush. Lost shoes, no breakfast, shouting. Lumi didn't know how to fix it.", "pt": "Todas as manhãs eram uma correria. Sapatos perdidos, sem pequeno-almoço, gritaria. O Lumi não sabia como resolver.", "he": "כל בוקר היה בלגן. נעליים אבודות, בלי ארוחת בוקר, צעקות. לומי לא ידע איך לתקן."}},
+  {"scene": "🙃 📝", "mood": "curious", "say": {"en": "So he flipped it: 'How could I make the morning as bad as possible?' Easy! Go to bed late. Hide my shoes. Pack my bag at the last second.", "pt": "Então virou ao contrário: 'Como podia tornar a manhã o pior possível?' Fácil! Deitar tarde. Esconder os sapatos. Fazer a mochila no último segundo.", "he": "אז הוא הפך את זה: 'איך אפשר לעשות את הבוקר הכי גרוע שיש?' קל! ללכת לישון מאוחר. להחביא את הנעליים. לארוז את התיק ברגע האחרון."}},
+  {"scene": "🛏️ 👟 🎒 😊", "mood": "happy", "say": {"en": "Then he did the opposite: early bed, shoes by the door, bag packed at night. The next morning was calm!", "pt": "Depois fez o contrário: cama cedo, sapatos à porta, mochila feita à noite. A manhã seguinte foi calma!", "he": "ואז הוא עשה את ההפך: מיטה מוקדם, נעליים ליד הדלת, תיק ארוז בערב. הבוקר הבא היה רגוע!"}}],
+ "reveal": {"en": "It's often easier to see what goes wrong than what goes right. Thinkers call this inversion: turn the problem upside down, list the mistakes, and then avoid them. It works for games, homework and friendships too.", "pt": "Muitas vezes é mais fácil ver o que corre mal do que o que corre bem. Os pensadores chamam a isto inversão: virar o problema ao contrário, fazer a lista dos erros e depois evitá-los. Também resulta em jogos, trabalhos de casa e amizades.", "he": "הרבה פעמים קל יותר לראות מה משתבש מאשר מה מצליח. חושבים קוראים לזה היפוך: הופכים את הבעיה, רושמים את הטעויות, ואז נמנעים מהן. זה עובד גם במשחקים, בשיעורי בית ובחברויות."},
+ "mission": {"en": "Pick something you want to go well. List three ways to make it go badly. Now do the opposite.", "pt": "Escolhe uma coisa que queres que corra bem. Faz uma lista de três maneiras de correr mal. Agora faz o contrário.", "he": "תבחרו משהו שאתם רוצים שיצליח. תרשמו שלוש דרכים לגרום לו להיכשל. עכשיו תעשו את ההפך."},
+ "dinner": {"en": "How could we make dinner as un-fun as possible? Now, what's the opposite?", "pt": "Como podíamos tornar o jantar o mais aborrecido possível? E agora, qual é o contrário?", "he": "איך אפשר להפוך את ארוחת הערב להכי לא כיפית? ועכשיו, מה ההפך?"}
+},
+{
+ "id": "prices-rise", "schema": 1, "n": 122, "cat": "money", "emoji": "🥖",
+ "title": {"en": "Why prices go up", "pt": "Porque sobem os preços", "he": "למה מחירים עולים"},
+ "idea": {"en": "Over the years, most prices slowly go up, so the same coin buys a little less than before.", "pt": "Ao longo dos anos, a maioria dos preços sobe devagar, por isso a mesma moeda compra um bocadinho menos do que antes.", "he": "לאורך השנים רוב המחירים עולים לאט, כך שאותו מטבע קונה קצת פחות מקודם."},
+ "hook": {"en": "When Grandma was a kid, was a loaf of bread cheaper or more expensive than today?", "pt": "Quando a avó era pequena, o pão era mais barato ou mais caro do que hoje?", "he": "כשסבתא הייתה ילדה, לחם היה זול יותר או יקר יותר מהיום?"},
+ "options": [
+  {"en": "Cheaper", "pt": "Mais barato", "he": "זול יותר"},
+  {"en": "The same", "pt": "Igual", "he": "אותו דבר"},
+  {"en": "More expensive", "pt": "Mais caro", "he": "יקר יותר"}],
+ "answer": 0,
+ "story": [
+  {"scene": "👵 🥖 🪙", "mood": "curious", "say": {"en": "'When I was little,' said Grandma, 'a bag of sweets cost just a few coins. With one note I could buy lots of things!'", "pt": "'Quando eu era pequena', disse a avó, 'um saco de rebuçados custava umas moedinhas. Com uma nota comprava montes de coisas!'", "he": "'כשהייתי קטנה,' אמרה סבתא, 'שקית ממתקים עלתה רק כמה מטבעות. עם שטר אחד אפשר היה לקנות המון דברים!'"}},
+  {"scene": "🛒 📈", "mood": "wow", "say": {"en": "Today the same sweets cost much more. 'Did sweets get better?' asked Lumi. 'No,' Grandma laughed. 'Money buys a bit less each year.'", "pt": "Hoje, os mesmos rebuçados custam muito mais. 'Os rebuçados ficaram melhores?', perguntou o Lumi. 'Não', riu-se a avó. 'O dinheiro compra um bocadinho menos todos os anos.'", "he": "היום אותם ממתקים עולים הרבה יותר. 'הממתקים השתפרו?' שאל לומי. 'לא,' צחקה סבתא. 'כסף קונה קצת פחות כל שנה.'"}},
+  {"scene": "🫙 🌱", "mood": "think", "say": {"en": "'So if I hide money under my bed for ten years, will it buy less?' 'Yes! That's why grown ups try to make savings grow.'", "pt": "'Então se eu esconder dinheiro debaixo da cama dez anos, compra menos?' 'Sim! É por isso que os adultos tentam fazer as poupanças crescer.'", "he": "'אז אם אחביא כסף מתחת למיטה עשר שנים, הוא יקנה פחות?' 'כן! בגלל זה מבוגרים מנסים לגרום לחסכונות לגדול.'"}}],
+ "reveal": {"en": "When prices rise over time, it's called inflation. Usually it's slow, a little each year. That's why wages go up over time too, and why money that sits still slowly loses some of its power.", "pt": "Quando os preços sobem ao longo do tempo, chama-se inflação. Normalmente é devagar, um bocadinho por ano. É por isso que os salários também vão subindo, e porque o dinheiro parado vai perdendo um pouco da sua força.", "he": "כשמחירים עולים לאורך זמן, קוראים לזה אינפלציה. בדרך כלל זה לאט, קצת כל שנה. בגלל זה גם משכורות עולות עם הזמן, ובגלל זה כסף שסתם שוכב מאבד לאט קצת מהכוח שלו."},
+ "mission": {"en": "Ask a grandparent or older person: what did bread, sweets or a bus ticket cost when they were young?", "pt": "Pergunta a um avô ou a uma pessoa mais velha: quanto custava o pão, os rebuçados ou um bilhete de autocarro quando era nova?", "he": "תשאלו סבא, סבתא או אדם מבוגר: כמה עלו לחם, ממתקים או כרטיס לאוטובוס כשהוא היה צעיר?"},
+ "dinner": {"en": "What do you think an ice cream will cost when you're a grown up?", "pt": "Quanto achas que vai custar um gelado quando fores adulto?", "he": "כמה לדעתכם תעלה גלידה כשתהיו מבוגרים?"}
+},
+{
+ "id": "why-manners", "schema": 1, "n": 123, "cat": "people", "emoji": "🙂",
+ "title": {"en": "Why manners matter", "pt": "Para que servem as boas maneiras", "he": "למה נימוסים חשובים"},
+ "idea": {"en": "Please, thank you and hello are small words that show people you notice and respect them.", "pt": "Por favor, obrigado e olá são palavras pequenas que mostram às pessoas que reparas nelas e as respeitas.", "he": "בבקשה, תודה ושלום הן מילים קטנות שמראות לאנשים ששמים לב אליהם ומכבדים אותם."},
+ "hook": {"en": "Two kids ask for water. One says 'Water!' The other says 'Could I have some water, please?' Who would you rather help?", "pt": "Duas crianças pedem água. Uma diz 'Água!' A outra diz 'Podes dar-me água, por favor?' A quem preferias ajudar?", "he": "שני ילדים מבקשים מים. אחד אומר 'מים!' השני אומר 'אפשר בבקשה מים?' למי הייתם מעדיפים לעזור?"},
+ "options": [
+  {"en": "The first one", "pt": "À primeira", "he": "לראשון"},
+  {"en": "The second one", "pt": "À segunda", "he": "לשני"}],
+ "answer": 1,
+ "story": [
+  {"scene": "🚌 😐", "mood": "think", "say": {"en": "Every day, Lumi got on the school bus without looking at the driver. The driver never looked at him either.", "pt": "Todos os dias, o Lumi entrava no autocarro da escola sem olhar para o motorista. O motorista também nunca olhava para ele.", "he": "כל יום לומי עלה לאוטובוס של בית הספר בלי להסתכל על הנהג. גם הנהג אף פעם לא הסתכל עליו."}},
+  {"scene": "👋 🙂", "mood": "curious", "say": {"en": "One morning he tried: 'Good morning! Thank you for driving us.' The driver blinked, then gave a huge smile.", "pt": "Uma manhã experimentou: 'Bom dia! Obrigado por nos levar.' O motorista pestanejou e depois fez um sorriso enorme.", "he": "בוקר אחד הוא ניסה: 'בוקר טוב! תודה שאתה מסיע אותנו.' הנהג מצמץ, ואז חייך חיוך ענק."}},
+  {"scene": "🚌 😄😄", "mood": "happy", "say": {"en": "Now they say hello every day. The driver even saved Lumi his favourite seat. Two little words changed every morning.", "pt": "Agora dizem olá todos os dias. O motorista até guarda ao Lumi o lugar preferido. Duas palavrinhas mudaram todas as manhãs.", "he": "עכשיו הם אומרים שלום כל יום. הנהג אפילו שומר ללומי את המקום האהוב עליו. שתי מילים קטנות שינו כל בוקר."}}],
+ "reveal": {"en": "Manners aren't just rules. They are tiny signals that say: I see you, you matter. People feel respected, and they usually treat you kindly back. Different countries have different manners, but every culture has them.", "pt": "As boas maneiras não são só regras. São sinais pequeninos que dizem: eu vejo-te, és importante. As pessoas sentem-se respeitadas e normalmente tratam-te bem de volta. Cada país tem maneiras diferentes, mas todas as culturas as têm.", "he": "נימוסים הם לא רק חוקים. הם אותות קטנים שאומרים: אני רואה אותך, אתה חשוב. אנשים מרגישים מכובדים, ובדרך כלל מתייחסים אלינו יפה בחזרה. בכל מדינה יש נימוסים אחרים, אבל לכל תרבות יש נימוסים."},
+ "mission": {"en": "Today, thank three people who help you but usually don't get thanked: a driver, a cook, a cleaner.", "pt": "Hoje, agradece a três pessoas que te ajudam mas a quem normalmente ninguém agradece: um motorista, um cozinheiro, alguém da limpeza.", "he": "היום, תגידו תודה לשלושה אנשים שעוזרים לכם אבל בדרך כלל לא מודים להם: נהג, טבח, מנקה."},
+ "dinner": {"en": "Which manner do you think is the most important? Which is the silliest?", "pt": "Que regra de boas maneiras achas mais importante? E qual é a mais tola?", "he": "איזה נימוס לדעתכם הכי חשוב? ואיזה הכי מטופש?"}
+},
+{
+ "id": "air-is-something", "schema": 1, "n": 124, "cat": "science", "emoji": "🎈",
+ "title": {"en": "Air is not nothing", "pt": "O ar não é nada? É sim!", "he": "אוויר זה לא כלום"},
+ "idea": {"en": "You can't see air, but it's real: it takes up space and it pushes on everything.", "pt": "Não vês o ar, mas ele existe: ocupa espaço e empurra tudo.", "he": "אי אפשר לראות אוויר, אבל הוא אמיתי: הוא תופס מקום ודוחף כל דבר."},
+ "hook": {"en": "Stuff a tissue into the bottom of a glass and push the glass straight down into water, upside down. Will the tissue get wet?", "pt": "Mete um lenço de papel no fundo de um copo e empurra o copo de boca para baixo, a direito, para dentro de água. O lenço molha-se?", "he": "דוחפים טישו לתחתית של כוס, ומכניסים את הכוס ישר למים, הפוכה. הטישו יירטב?"},
+ "options": [
+  {"en": "Yes, soaked", "pt": "Sim, fica encharcado", "he": "כן, ספוג"},
+  {"en": "No, it stays dry", "pt": "Não, fica seco", "he": "לא, הוא נשאר יבש"}],
+ "answer": 1,
+ "story": [
+  {"scene": "🥛 🧻 🌊", "mood": "curious", "say": {"en": "Lumi pushed a cup with a tissue inside, upside down, into a bowl of water. He held it there, then pulled it straight out.", "pt": "O Lumi empurrou um copo com um lenço lá dentro, de boca para baixo, para uma taça de água. Segurou-o lá e depois tirou-o a direito.", "he": "לומי דחף כוס עם טישו בפנים, הפוכה, לתוך קערת מים. הוא החזיק אותה שם, ואז הוציא אותה ישר."}},
+  {"scene": "🧻 ✨", "mood": "wow", "say": {"en": "The tissue was dry! 'How? It was underwater!' But it wasn't: a bubble of air was trapped inside the cup, keeping the water out.", "pt": "O lenço estava seco! 'Como? Estava debaixo de água!' Mas não estava: havia uma bolha de ar presa no copo, a não deixar entrar a água.", "he": "הטישו היה יבש! 'איך? הוא היה מתחת למים!' אבל הוא לא היה: בועת אוויר נלכדה בכוס ולא נתנה למים להיכנס."}},
+  {"scene": "🎈 💨", "mood": "happy", "say": {"en": "Then he blew up a balloon. 'What's inside?' 'Nothing!' 'No,' said Dad, 'it's full of air. That's what makes it big.'", "pt": "Depois encheu um balão. 'O que está lá dentro?' 'Nada!' 'Não', disse o pai, 'está cheio de ar. É isso que o faz grande.'", "he": "אחר כך הוא ניפח בלון. 'מה יש בפנים?' 'כלום!' 'לא,' אמר אבא, 'הוא מלא אוויר. זה מה שעושה אותו גדול.'"}}],
+ "reveal": {"en": "Air is made of tiny bits you can't see, but they fill space and push in every direction. Wind is moving air. Car tyres and bouncy castles are held up by air. And all that air above us presses down on us all the time!", "pt": "O ar é feito de bocadinhos minúsculos que não se veem, mas que ocupam espaço e empurram em todas as direções. O vento é ar a mexer-se. Os pneus dos carros e os insufláveis aguentam-se com ar. E todo o ar por cima de nós está sempre a empurrar-nos!", "he": "אוויר עשוי מחלקיקים זעירים שלא רואים, אבל הם ממלאים מקום ודוחפים לכל כיוון. רוח זה אוויר שזז. צמיגים של מכוניות ומתנפחים מוחזקים על ידי אוויר. וכל האוויר שמעלינו לוחץ עלינו כל הזמן!"},
+ "mission": {"en": "Try the dry tissue trick in a bowl or the bath. Then tilt the glass a little underwater. What comes out?", "pt": "Experimenta o truque do lenço seco numa taça ou na banheira. Depois inclina um bocadinho o copo debaixo de água. O que sai?", "he": "תנסו את טריק הטישו היבש בקערה או באמבטיה. ואז תטו קצת את הכוס מתחת למים. מה יוצא?"},
+ "dinner": {"en": "Where is there air we never think about?", "pt": "Onde há ar em que nunca pensamos?", "he": "איפה יש אוויר שאנחנו אף פעם לא חושבים עליו?"}
+},
+{
+ "id": "clever-crows", "schema": 1, "n": 125, "cat": "nature", "emoji": "🐦‍⬛",
+ "title": {"en": "Clever crows", "pt": "Corvos espertos", "he": "עורבים חכמים"},
+ "idea": {"en": "Some birds are very smart. Crows can use tools, solve puzzles and remember faces.", "pt": "Algumas aves são muito espertas. Os corvos conseguem usar ferramentas, resolver enigmas e lembrar-se de caras.", "he": "יש ציפורים מאוד חכמות. עורבים יכולים להשתמש בכלים, לפתור חידות ולזכור פרצופים."},
+ "hook": {"en": "A crow can't reach food at the bottom of a narrow tube. What might it do?", "pt": "Um corvo não chega à comida no fundo de um tubo estreito. O que pode fazer?", "he": "עורב לא מגיע לאוכל בתחתית של צינור צר. מה הוא עשוי לעשות?"},
+ "options": [
+  {"en": "Give up and fly away", "pt": "Desistir e ir embora", "he": "לוותר ולעוף"},
+  {"en": "Use a stick as a tool", "pt": "Usar um pau como ferramenta", "he": "להשתמש במקל ככלי"},
+  {"en": "Peck the tube to pieces", "pt": "Bicar o tubo até o partir", "he": "לנקר את הצינור לחתיכות"}],
+ "answer": 1,
+ "story": [
+  {"scene": "🐦‍⬛ 🧪 🐛", "mood": "think", "say": {"en": "In a test, scientists put a tasty worm deep inside a narrow tube. A crow looked inside. Its beak was too short.", "pt": "Numa experiência, uns cientistas puseram uma minhoca saborosa no fundo de um tubo estreito. Um corvo espreitou. O bico era curto demais.", "he": "בניסוי, מדענים שמו תולעת טעימה עמוק בתוך צינור צר. עורב הציץ פנימה. המקור שלו היה קצר מדי."}},
+  {"scene": "🐦‍⬛ 🪵 💡", "mood": "wow", "say": {"en": "The crow looked around, picked up a twig, bent the end into a little hook, and fished the worm right out!", "pt": "O corvo olhou à volta, apanhou um raminho, dobrou a ponta num ganchinho e pescou a minhoca!", "he": "העורב הסתכל מסביב, הרים זרד, כופף את הקצה לוו קטן, ודג את התולעת החוצה!"}},
+  {"scene": "🐦‍⬛ 👀 🧑", "mood": "curious", "say": {"en": "Other studies found crows remember people's faces for years, the kind ones and the unkind ones!", "pt": "Outros estudos descobriram que os corvos se lembram das caras das pessoas durante anos, das simpáticas e das antipáticas!", "he": "מחקרים אחרים גילו שעורבים זוכרים פרצופים של אנשים במשך שנים, את הנחמדים ואת הלא נחמדים!"}}],
+ "reveal": {"en": "Crows, ravens and parrots are some of the smartest animals. Some crows make and use tools, which people once thought only humans and apes could do. Being 'bird-brained' is actually a compliment!", "pt": "Os corvos, as gralhas e os papagaios estão entre os animais mais espertos. Alguns corvos fazem e usam ferramentas, uma coisa que antes se achava que só os humanos e os macacos conseguiam. Ter 'cérebro de pássaro' é afinal um elogio!", "he": "עורבים ותוכים הם מבעלי החיים החכמים ביותר. יש עורבים שמכינים כלים ומשתמשים בהם, דבר שפעם חשבו שרק בני אדם וקופים יכולים לעשות. 'מוח של ציפור' זו בעצם מחמאה!"},
+ "mission": {"en": "Watch birds outside for ten minutes. Do you see any of them doing something clever?", "pt": "Observa as aves lá fora durante dez minutos. Vês alguma a fazer uma coisa esperta?", "he": "תסתכלו על ציפורים בחוץ עשר דקות. אתם רואים מישהי עושה משהו חכם?"},
+ "dinner": {"en": "Which animal do you think is the smartest, and why?", "pt": "Que animal achas que é o mais esperto, e porquê?", "he": "איזה בעל חיים לדעתכם הכי חכם, ולמה?"}
+},
+{
+ "id": "hair-nails", "schema": 1, "n": 126, "cat": "body", "emoji": "💇",
+ "title": {"en": "Why haircuts don't hurt", "pt": "Porque é que cortar o cabelo não dói", "he": "למה תספורת לא כואבת"},
+ "idea": {"en": "The hair and nails you can see aren't alive, so cutting them doesn't hurt. They grow from living roots.", "pt": "O cabelo e as unhas que vês não estão vivos, por isso cortá-los não dói. Crescem a partir de raízes vivas.", "he": "השיער והציפורניים שרואים אינם חיים, ולכן לחתוך אותם לא כואב. הם צומחים משורשים חיים."},
+ "hook": {"en": "Why doesn't it hurt to cut your hair, but it hurts if someone pulls it?", "pt": "Porque é que cortar o cabelo não dói, mas dói se alguém o puxar?", "he": "למה לחתוך שיער לא כואב, אבל כואב אם מישהו מושך אותו?"},
+ "options": [
+  {"en": "Scissors are magic", "pt": "As tesouras são mágicas", "he": "מספריים זה קסם"},
+  {"en": "The root is alive, the rest isn't", "pt": "A raiz está viva, o resto não", "he": "השורש חי, השאר לא"}],
+ "answer": 1,
+ "story": [
+  {"scene": "✂️ 💇 😌", "mood": "curious", "say": {"en": "At the hairdresser, snip, snip, snip. Lumi's hair fell to the floor. It didn't hurt one bit. Strange!", "pt": "No cabeleireiro, tesourada, tesourada, tesourada. O cabelo do Lumi caiu no chão. Não doeu nada. Estranho!", "he": "אצל הספרית, גזיר, גזיר, גזיר. השיער של לומי נפל לרצפה. זה לא כאב בכלל. מוזר!"}},
+  {"scene": "😣 💇", "mood": "wow", "say": {"en": "But that morning, when his sister pulled his hair: ouch! So which part can feel?", "pt": "Mas nessa manhã, quando a irmã lhe puxou o cabelo: ai! Então que parte é que sente?", "he": "אבל באותו בוקר, כשאחותו משכה לו בשיער: איי! אז איזה חלק מרגיש?"}},
+  {"scene": "🌱 ⬆️ 💅", "mood": "think", "say": {"en": "The hairdresser explained: 'Each hair grows from a tiny root under your skin. The root is alive, with nerves. The long part isn't.'", "pt": "A cabeleireira explicou: 'Cada cabelo cresce de uma raizinha debaixo da pele. A raiz está viva, tem nervos. A parte comprida não.'", "he": "הספרית הסבירה: 'כל שערה צומחת משורש קטנטן מתחת לעור. השורש חי, עם עצבים. החלק הארוך לא.'"}}],
+ "reveal": {"en": "Hair and nails are made of keratin, the same stuff as animal claws, horns and feathers. They keep growing your whole life. Your fingernails grow faster than your toenails!", "pt": "O cabelo e as unhas são feitos de queratina, a mesma coisa das garras, dos cornos e das penas dos animais. Continuam a crescer a vida toda. As unhas das mãos crescem mais depressa do que as dos pés!", "he": "שיער וציפורניים עשויים מקרטין, אותו חומר כמו טפרים, קרניים ונוצות של בעלי חיים. הם ממשיכים לגדול כל החיים. ציפורני הידיים גדלות מהר יותר מציפורני הרגליים!"},
+ "mission": {"en": "Make a tiny mark on one fingernail near the bottom, with a pen. Check every few days: how far does it move up?", "pt": "Faz uma marquinha com caneta numa unha, perto da base. Vê de poucos em poucos dias: quanto subiu?", "he": "תעשו סימן קטן בעט על ציפורן אחת, קרוב לבסיס. תבדקו כל כמה ימים: כמה הוא עלה?"},
+ "dinner": {"en": "What animal parts are made of the same stuff as your nails?", "pt": "Que partes dos animais são feitas da mesma coisa que as unhas?", "he": "אילו חלקים של בעלי חיים עשויים מאותו חומר כמו הציפורניים?"}
+},
+{
+ "id": "map-scale", "schema": 1, "n": 127, "cat": "math", "emoji": "🗺️",
+ "title": {"en": "Maps shrink the world", "pt": "Os mapas encolhem o mundo", "he": "מפות מכווצות את העולם"},
+ "idea": {"en": "A map is a small drawing of a big place. The scale tells you how much smaller it is.", "pt": "Um mapa é um desenho pequeno de um sítio grande. A escala diz-te quanto mais pequeno é.", "he": "מפה היא ציור קטן של מקום גדול. קנה המידה אומר כמה הוא קטן יותר."},
+ "hook": {"en": "On a map, one finger-width means one kilometre. Two towns are five fingers apart. How far is that?", "pt": "Num mapa, a largura de um dedo é um quilómetro. Duas vilas estão a cinco dedos uma da outra. Que distância é?", "he": "במפה, רוחב של אצבע אחת זה קילומטר אחד. שתי עיירות רחוקות זו מזו חמש אצבעות. כמה זה?"},
+ "options": [
+  {"en": "5 centimetres", "pt": "5 centímetros", "he": "5 סנטימטרים"},
+  {"en": "5 kilometres", "pt": "5 quilómetros", "he": "5 קילומטרים"},
+  {"en": "1 kilometre", "pt": "1 quilómetro", "he": "קילומטר אחד"}],
+ "answer": 1,
+ "story": [
+  {"scene": "🏠 ✏️ 📄", "mood": "curious", "say": {"en": "Lumi tried to draw a map of his house. He made his bedroom huge and the kitchen tiny. It looked funny!", "pt": "O Lumi tentou desenhar um mapa da casa. Fez o quarto enorme e a cozinha minúscula. Ficou engraçado!", "he": "לומי ניסה לצייר מפה של הבית. הוא עשה את החדר שלו ענק ואת המטבח זעיר. זה נראה מצחיק!"}},
+  {"scene": "👣 📏", "mood": "think", "say": {"en": "So he counted steps: bedroom 4 steps, kitchen 6. On paper, one square for each step. Now everything fit right!", "pt": "Então contou passos: quarto 4 passos, cozinha 6. No papel, um quadrado por cada passo. Agora tudo encaixava!", "he": "אז הוא ספר צעדים: חדר 4 צעדים, מטבח 6. על הנייר, משבצת אחת לכל צעד. עכשיו הכול התאים!"}},
+  {"scene": "🗺️ 🌍", "mood": "wow", "say": {"en": "'That's what map makers do,' said Dad, 'but for whole countries. The whole of Portugal can fit on one page!'", "pt": "'É isso que fazem os cartógrafos', disse o pai, 'mas com países inteiros. Portugal inteiro cabe numa página!'", "he": "'זה מה שיוצרי מפות עושים,' אמר אבא, 'אבל עם מדינות שלמות. כל פורטוגל נכנסת בדף אחד!'"}}],
+ "reveal": {"en": "Every good map shrinks everything by the same amount, so distances stay fair. The scale, often a little line in the corner, tells you what one centimetre on the map means in real life.", "pt": "Um bom mapa encolhe tudo na mesma proporção, para as distâncias ficarem certas. A escala, muitas vezes uma linhazinha no canto, diz-te quanto vale na realidade um centímetro do mapa.", "he": "מפה טובה מכווצת הכול באותה מידה, כך שהמרחקים נשארים נכונים. קנה המידה, הרבה פעמים קו קטן בפינה, אומר כמה שווה סנטימטר במפה בחיים האמיתיים."},
+ "mission": {"en": "Draw a map of your room using steps as your scale. Mark where a treasure is hidden and let someone find it!", "pt": "Desenha um mapa do teu quarto usando passos como escala. Marca onde está escondido um tesouro e deixa alguém encontrá-lo!", "he": "תציירו מפה של החדר שלכם, עם צעדים בתור קנה מידה. תסמנו איפה מוחבא אוצר ותנו למישהו למצוא אותו!"},
+ "dinner": {"en": "On a map, how far do you think it is from here to school? Check it on a real map!", "pt": "Num mapa, a que distância achas que fica a escola daqui? Confirmem num mapa a sério!", "he": "כמה רחוק לדעתכם מכאן לבית הספר? תבדקו במפה אמיתית!"}
+},
+{
+ "id": "colour-mixing", "schema": 1, "n": 128, "cat": "creativity", "emoji": "🎨",
+ "title": {"en": "Three colours make many", "pt": "Três cores fazem muitas", "he": "שלושה צבעים עושים הרבה"},
+ "idea": {"en": "With red, yellow and blue paint, you can mix almost every other colour.", "pt": "Com tinta vermelha, amarela e azul, consegues misturar quase todas as outras cores.", "he": "עם צבע אדום, צהוב וכחול אפשר לערבב כמעט כל צבע אחר."},
+ "hook": {"en": "You mix yellow paint and blue paint. What colour do you get?", "pt": "Misturas tinta amarela com tinta azul. Que cor dá?", "he": "מערבבים צבע צהוב וצבע כחול. איזה צבע יוצא?"},
+ "options": [
+  {"en": "Green", "pt": "Verde", "he": "ירוק"},
+  {"en": "Purple", "pt": "Roxo", "he": "סגול"},
+  {"en": "Orange", "pt": "Laranja", "he": "כתום"}],
+ "answer": 0,
+ "story": [
+  {"scene": "🔴 🟡 🔵", "mood": "curious", "say": {"en": "Lumi had only three paint pots: red, yellow and blue. 'I want to paint a forest, but I have no green!'", "pt": "O Lumi só tinha três boiões de tinta: vermelho, amarelo e azul. 'Quero pintar uma floresta, mas não tenho verde!'", "he": "ללומי היו רק שלוש צנצנות צבע: אדום, צהוב וכחול. 'אני רוצה לצייר יער, אבל אין לי ירוק!'"}},
+  {"scene": "🟡 ➕ 🔵 = 🟢", "mood": "wow", "say": {"en": "He mixed yellow and blue. Green! Then red and yellow: orange! Red and blue: purple! Like magic.", "pt": "Misturou amarelo e azul. Verde! Depois vermelho e amarelo: laranja! Vermelho e azul: roxo! Parecia magia.", "he": "הוא ערבב צהוב וכחול. ירוק! אחר כך אדום וצהוב: כתום! אדום וכחול: סגול! כמו קסם."}},
+  {"scene": "🌳🌲🌿 🖌️", "mood": "happy", "say": {"en": "A little more yellow made light green, more blue made dark green. His forest had ten greens, from just three pots!", "pt": "Um bocadinho mais de amarelo dava verde-claro, mais azul dava verde-escuro. A floresta dele tinha dez verdes, só com três boiões!", "he": "קצת יותר צהוב עשה ירוק בהיר, יותר כחול עשה ירוק כהה. ביער שלו היו עשרה גוונים של ירוק, משלוש צנצנות בלבד!"}}],
+ "reveal": {"en": "Red, yellow and blue are called primary colours in painting, because you can't mix them from others. Mixing two gives a secondary colour. Adding white makes colours lighter, and a tiny bit of black makes them darker.", "pt": "O vermelho, o amarelo e o azul chamam-se cores primárias na pintura, porque não se conseguem fazer misturando outras. Misturar duas dá uma cor secundária. Juntar branco torna as cores mais claras, e um bocadinho de preto torna-as mais escuras.", "he": "אדום, צהוב וכחול נקראים צבעי יסוד בציור, כי אי אפשר לערבב אותם מצבעים אחרים. ערבוב של שניים נותן צבע משני. הוספת לבן מבהירה צבעים, וקצת שחור מכהה אותם."},
+ "mission": {"en": "With paint or coloured water, mix the three primary colours in pairs. How many new colours can you make?", "pt": "Com tinta ou água colorida, mistura as três cores primárias aos pares. Quantas cores novas consegues fazer?", "he": "עם צבע או מים צבועים, תערבבו את שלושת צבעי היסוד בזוגות. כמה צבעים חדשים אתם מצליחים לעשות?"},
+ "dinner": {"en": "If you could invent a new colour, what would you call it?", "pt": "Se pudesses inventar uma cor nova, que nome lhe davas?", "he": "אם הייתם יכולים להמציא צבע חדש, איך הייתם קוראים לו?"}
+},
+{
+ "id": "ask-first", "schema": 1, "n": 129, "cat": "ethics", "emoji": "🙋",
+ "title": {"en": "Ask first", "pt": "Pede primeiro", "he": "לשאול קודם"},
+ "idea": {"en": "Before hugging someone, taking their photo or sharing their secret, ask. Everyone decides about their own body and their own things.", "pt": "Antes de abraçares alguém, de lhe tirares uma fotografia ou de contares um segredo dele, pergunta. Cada um decide sobre o seu corpo e as suas coisas.", "he": "לפני שמחבקים מישהו, מצלמים אותו או מספרים סוד שלו, שואלים. כל אחד מחליט על הגוף שלו ועל הדברים שלו."},
+ "hook": {"en": "Lumi took a funny photo of his friend sleeping. Can he show it to everyone?", "pt": "O Lumi tirou uma fotografia engraçada do amigo a dormir. Pode mostrá-la a toda a gente?", "he": "לומי צילם תמונה מצחיקה של החבר שלו ישן. מותר לו להראות אותה לכולם?"},
+ "options": [
+  {"en": "Yes, it's funny", "pt": "Sim, tem graça", "he": "כן, זה מצחיק"},
+  {"en": "Only if his friend says yes", "pt": "Só se o amigo disser que sim", "he": "רק אם החבר יסכים"}],
+ "answer": 1,
+ "story": [
+  {"scene": "📸 😴 😂", "mood": "happy", "say": {"en": "At a sleepover, Lumi's friend fell asleep with his mouth open. Lumi took a photo. It was hilarious!", "pt": "Numa noite em casa de um amigo, o amigo do Lumi adormeceu de boca aberta. O Lumi tirou uma fotografia. Tinha imensa graça!", "he": "בפיג'מה פארטי החבר של לומי נרדם עם פה פתוח. לומי צילם. זה היה מצחיק נורא!"}},
+  {"scene": "📱 🤔", "mood": "think", "say": {"en": "He was about to show it to the whole class. Then he stopped: 'Would I want everyone to see me like that?'", "pt": "Estava quase a mostrá-la à turma toda. Depois parou: 'Eu ia gostar que toda a gente me visse assim?'", "he": "הוא כמעט הראה אותה לכל הכיתה. ואז עצר: 'הייתי רוצה שכולם יראו אותי ככה?'"}},
+  {"scene": "🤝 😄", "mood": "happy", "say": {"en": "He showed his friend first. 'Haha, delete it please!' Lumi deleted it. His friend trusted him even more after that.", "pt": "Mostrou primeiro ao amigo. 'Ahah, apaga, por favor!' O Lumi apagou. A partir daí, o amigo confiou ainda mais nele.", "he": "הוא הראה קודם לחבר. 'חחח, תמחק בבקשה!' לומי מחק. מאז החבר סמך עליו עוד יותר."}}],
+ "reveal": {"en": "Asking first shows respect. Some people love hugs, some don't. Some like being in photos, some don't. When someone says no, you listen. And you can say no too, about your own body and things.", "pt": "Pedir primeiro mostra respeito. Há pessoas que adoram abraços, outras não. Há quem goste de aparecer em fotografias, e quem não goste. Quando alguém diz que não, respeitas. E tu também podes dizer que não, sobre o teu corpo e as tuas coisas.", "he": "לשאול קודם מראה כבוד. יש אנשים שאוהבים חיבוקים, ויש שלא. יש שאוהבים להצטלם, ויש שלא. כשמישהו אומר לא, מקשיבים. וגם לכם מותר להגיד לא, על הגוף שלכם ועל הדברים שלכם."},
+ "mission": {"en": "Today, ask before hugging, borrowing or taking a photo. Notice how people react when you ask.", "pt": "Hoje, pergunta antes de abraçar, de pedir emprestado ou de tirar uma fotografia. Repara como as pessoas reagem quando perguntas.", "he": "היום, תשאלו לפני שמחבקים, שואלים משהו או מצלמים. שימו לב איך אנשים מגיבים כששואלים."},
+ "dinner": {"en": "What's something you like people to ask you about first?", "pt": "Sobre que coisa gostas que as pessoas te perguntem primeiro?", "he": "על מה אתם אוהבים שישאלו אתכם קודם?"}
+},
+{
+ "id": "one-thing-at-a-time", "schema": 1, "n": 130, "cat": "growth", "emoji": "🔦",
+ "title": {"en": "One thing at a time", "pt": "Uma coisa de cada vez", "he": "דבר אחד בכל פעם"},
+ "idea": {"en": "Your brain can't really focus on two things at once. Doing one thing at a time is faster and better.", "pt": "O cérebro não se consegue concentrar mesmo em duas coisas ao mesmo tempo. Fazer uma de cada vez é mais rápido e melhor.", "he": "המוח לא באמת יכול להתרכז בשני דברים בבת אחת. לעשות דבר אחד בכל פעם זה מהר יותר וטוב יותר."},
+ "hook": {"en": "Lumi does homework while watching TV. Is that faster than doing one, then the other?", "pt": "O Lumi faz os trabalhos de casa a ver televisão. É mais rápido do que fazer uma coisa e depois a outra?", "he": "לומי עושה שיעורי בית בזמן שהוא רואה טלוויזיה. זה מהר יותר מלעשות דבר אחד ואז את השני?"},
+ "options": [
+  {"en": "Yes, two at once is faster", "pt": "Sim, duas ao mesmo tempo é mais rápido", "he": "כן, שניים ביחד זה מהר יותר"},
+  {"en": "No, usually slower with more mistakes", "pt": "Não, costuma ser mais lento e com mais erros", "he": "לא, בדרך כלל לאט יותר ועם יותר טעויות"}],
+ "answer": 1,
+ "story": [
+  {"scene": "📺 📚 😵", "mood": "think", "say": {"en": "Lumi did his maths with cartoons on. Every time something funny happened, he looked up, then forgot where he was.", "pt": "O Lumi fez os trabalhos de matemática com os desenhos animados ligados. Sempre que acontecia uma coisa engraçada, olhava para cima e depois esquecia-se de onde ia.", "he": "לומי עשה חשבון עם סרטים מצוירים ברקע. כל פעם שקרה משהו מצחיק הוא הרים את הראש, ואז שכח איפה הוא היה."}},
+  {"scene": "⏱️ 🐢", "mood": "sleepy", "say": {"en": "An hour later, he wasn't finished, and he'd missed half the cartoon too. Neither thing was done well.", "pt": "Uma hora depois, ainda não tinha acabado, e tinha perdido metade dos desenhos animados. Nenhuma das coisas ficou bem feita.", "he": "שעה אחר כך הוא עוד לא סיים, וגם פספס חצי מהסרט. אף אחד מהדברים לא נעשה טוב."}},
+  {"scene": "📚 ✅ ➡️ 📺 😄", "mood": "happy", "say": {"en": "The next day: TV off, homework done in 20 minutes. Then cartoons, with nothing else to think about. Much better!", "pt": "No dia seguinte: televisão desligada, trabalhos feitos em 20 minutos. Depois os desenhos animados, sem mais nada em que pensar. Muito melhor!", "he": "למחרת: טלוויזיה כבויה, שיעורים נגמרו תוך 20 דקות. ואז סרטים מצוירים, בלי שום דבר אחר לחשוב עליו. הרבה יותר טוב!"}}],
+ "reveal": {"en": "When we try to do two things, the brain actually switches back and forth very fast, and each switch costs time and attention. Focusing on one thing is like a torch on one spot: bright and clear.", "pt": "Quando tentamos fazer duas coisas, o cérebro na verdade salta de uma para a outra muito depressa, e cada salto gasta tempo e atenção. Concentrares-te numa coisa é como uma lanterna apontada a um sítio: luz forte e clara.", "he": "כשמנסים לעשות שני דברים, המוח בעצם קופץ ביניהם הלוך ושוב מהר מאוד, וכל קפיצה עולה זמן וקשב. להתמקד בדבר אחד זה כמו פנס שמכוון לנקודה אחת: אור חזק וברור."},
+ "mission": {"en": "Choose one task today and do it with no screen and no distraction, for 15 minutes. How did it feel?", "pt": "Escolhe hoje uma tarefa e fá-la sem ecrãs e sem distrações durante 15 minutos. Como foi?", "he": "תבחרו היום משימה אחת ותעשו אותה בלי מסך ובלי הסחות דעת, 15 דקות. איך זה הרגיש?"},
+ "dinner": {"en": "Tonight, no phones at the table. What did you notice that you usually miss?", "pt": "Hoje, nada de telemóveis na mesa. Em que reparaste que normalmente te escapa?", "he": "הערב בלי טלפונים ליד השולחן. במה שמתם לב שבדרך כלל אתם מפספסים?"}
+}
+]

@@ -1,0 +1,176 @@
+[
+{
+ "id": "static", "schema": 1, "n": 131, "cat": "science", "emoji": "🎈",
+ "title": {"en": "The balloon trick", "pt": "O truque do balão", "he": "הטריק של הבלון"},
+ "idea": {"en": "Rubbing things together can move tiny electric charges. That's static electricity, and it can make things stick.", "pt": "Esfregar coisas umas nas outras pode mudar de sítio cargas elétricas minúsculas. É a eletricidade estática, e faz as coisas colar.", "he": "שפשוף של דברים יכול להעביר מטענים חשמליים זעירים. זה חשמל סטטי, והוא יכול לגרום לדברים להידבק."},
+ "hook": {"en": "Lumi rubs a balloon on his hair, then holds it near the wall. What happens?", "pt": "O Lumi esfrega um balão no cabelo e depois encosta-o à parede. O que acontece?", "he": "לומי משפשף בלון בשיער, ואז מקרב אותו לקיר. מה קורה?"},
+ "options": [
+  {"en": "It falls down", "pt": "Cai", "he": "הוא נופל"},
+  {"en": "It sticks to the wall", "pt": "Fica colado à parede", "he": "הוא נדבק לקיר"},
+  {"en": "It pops", "pt": "Rebenta", "he": "הוא מתפוצץ"}],
+ "answer": 1,
+ "story": [
+  {"scene": "🎈 💇 ⚡", "mood": "curious", "say": {"en": "Lumi rubbed a balloon on his head, fast. When he lifted it, his hair stood straight up, reaching for the balloon!", "pt": "O Lumi esfregou um balão na cabeça, depressa. Quando o levantou, o cabelo pôs-se em pé, a tentar alcançar o balão!", "he": "לומי שפשף בלון על הראש, מהר. כשהרים אותו, השיער שלו נעמד, כאילו מנסה להגיע לבלון!"}},
+  {"scene": "🎈 🧱", "mood": "wow", "say": {"en": "Then he held the balloon against the wall and let go. It stayed there, stuck, with no tape!", "pt": "Depois encostou o balão à parede e largou. Ficou lá, colado, sem fita-cola!", "he": "אחר כך הוא הצמיד את הבלון לקיר ועזב. הוא נשאר שם, דבוק, בלי סלוטייפ!"}},
+  {"scene": "🧶 ⚡ 😮", "mood": "think", "say": {"en": "That night, taking off his wool jumper in the dark, he heard crackles and saw tiny sparks. Static again!", "pt": "Nessa noite, ao tirar a camisola de lã no escuro, ouviu estalidos e viu faísquinhas. Outra vez a estática!", "he": "באותו לילה, כשהוריד סוודר צמר בחושך, הוא שמע פצפוצים וראה ניצוצות קטנים. שוב חשמל סטטי!"}}],
+ "reveal": {"en": "Rubbing moves tiny charged bits from your hair to the balloon. Things with opposite charges pull towards each other, so the balloon and your hair want to be together. Lightning is a giant version of the same thing!", "pt": "Esfregar faz passar bocadinhos minúsculos com carga do cabelo para o balão. As coisas com cargas opostas atraem-se, por isso o balão e o cabelo querem estar juntos. O relâmpago é uma versão gigante da mesma coisa!", "he": "השפשוף מעביר חלקיקים זעירים טעונים מהשיער לבלון. דברים עם מטענים הפוכים נמשכים זה לזה, אז הבלון והשיער רוצים להיות ביחד. ברק הוא גרסה ענקית של אותו דבר!"},
+ "mission": {"en": "Rub a balloon on your hair, then hold it over tiny bits of paper. What happens? Try it near a thin stream of tap water too!", "pt": "Esfrega um balão no cabelo e depois segura-o por cima de bocadinhos de papel. O que acontece? Experimenta também perto de um fio fino de água da torneira!", "he": "תשפשפו בלון בשיער, ואז תחזיקו אותו מעל פיסות נייר קטנות. מה קורה? תנסו גם ליד זרם דק של מים מהברז!"},
+ "dinner": {"en": "Have you ever had a little electric shock from a door handle or a car door?", "pt": "Já levaste um pequeno choque de um puxador ou da porta de um carro?", "he": "קיבלתם פעם שוק קטן מידית של דלת או מדלת של מכונית?"}
+},
+{
+ "id": "giving", "schema": 1, "n": 132, "cat": "money", "emoji": "💝",
+ "title": {"en": "The joy of giving", "pt": "A alegria de dar", "he": "השמחה שבנתינה"},
+ "idea": {"en": "Using some of your money or time to help others can feel even better than spending it on yourself.", "pt": "Usar algum do teu dinheiro ou tempo para ajudar os outros pode saber ainda melhor do que gastá-lo contigo.", "he": "להשתמש בחלק מהכסף או מהזמן שלנו כדי לעזור לאחרים יכול להרגיש אפילו טוב יותר מלהוציא אותו על עצמנו."},
+ "hook": {"en": "Scientists gave people money. Some spent it on themselves, some on others. Who felt happier afterwards?", "pt": "Uns cientistas deram dinheiro a pessoas. Umas gastaram-no com elas, outras com os outros. Quem ficou mais feliz?", "he": "מדענים נתנו לאנשים כסף. חלק הוציאו אותו על עצמם, חלק על אחרים. מי הרגיש יותר שמח אחר כך?"},
+ "options": [
+  {"en": "Those who spent on themselves", "pt": "As que gastaram com elas", "he": "אלה שהוציאו על עצמם"},
+  {"en": "Those who spent on others", "pt": "As que gastaram com os outros", "he": "אלה שהוציאו על אחרים"}],
+ "answer": 1,
+ "story": [
+  {"scene": "🫙 💝 🪙", "mood": "curious", "say": {"en": "Lumi's give jar had 5 euros in it. He didn't know what to do with it. Then he heard the animal shelter needed food.", "pt": "O frasco do dar do Lumi tinha 5 euros. Não sabia o que fazer com eles. Depois soube que o abrigo de animais precisava de comida.", "he": "בצנצנת הנתינה של לומי היו 5 יורו. הוא לא ידע מה לעשות איתם. ואז הוא שמע שהמקלט לבעלי חיים צריך אוכל."}},
+  {"scene": "🛒 🐶 🐱", "mood": "happy", "say": {"en": "He bought a bag of dog food and brought it there himself. A puppy licked his hand. The volunteer said: 'Thank you so much!'", "pt": "Comprou um saco de ração e levou-o lá ele próprio. Um cachorrinho lambeu-lhe a mão. A voluntária disse: 'Muito obrigada!'", "he": "הוא קנה שק אוכל לכלבים והביא אותו בעצמו. גור ליקק לו את היד. המתנדבת אמרה: 'תודה רבה!'"}},
+  {"scene": "😊 💛", "mood": "wow", "say": {"en": "Walking home, Lumi felt warm all over. Five euros of sweets would have lasted five minutes. This feeling lasted all day.", "pt": "A caminho de casa, o Lumi sentia um calorzinho por todo o lado. Cinco euros de gomas tinham durado cinco minutos. Este sentimento durou o dia inteiro.", "he": "בדרך הביתה ללומי היה חם בכל הגוף. ממתקים בחמישה יורו היו נגמרים בחמש דקות. ההרגשה הזאת נמשכה כל היום."}}],
+ "reveal": {"en": "Researchers found that people often feel happier after spending money on others than on themselves. Giving doesn't have to be money: time, help and attention are gifts too. Even small gifts count.", "pt": "Os investigadores descobriram que as pessoas muitas vezes ficam mais felizes depois de gastar dinheiro com os outros do que com elas próprias. Dar não tem de ser dinheiro: tempo, ajuda e atenção também são presentes. Até os presentes pequenos contam.", "he": "חוקרים גילו שאנשים הרבה פעמים מרגישים שמחים יותר אחרי שהוציאו כסף על אחרים מאשר על עצמם. נתינה לא חייבת להיות כסף: זמן, עזרה ותשומת לב הם גם מתנות. גם מתנות קטנות נחשבות."},
+ "mission": {"en": "Choose together one small way to give this week: a toy you don't use, some time, or a few coins for a good cause.", "pt": "Escolham juntos uma pequena maneira de dar esta semana: um brinquedo que já não usas, algum tempo, ou umas moedas para uma boa causa.", "he": "תבחרו יחד דרך קטנה לתת השבוע: צעצוע שאתם לא משתמשים בו, קצת זמן, או כמה מטבעות למטרה טובה."},
+ "dinner": {"en": "If you had 100 euros to give away, who would you give it to?", "pt": "Se tivesses 100 euros para dar, a quem os davas?", "he": "אם היו לכם 100 יורו לתת, למי הייתם נותנים?"}
+},
+{
+ "id": "different-is-interesting", "schema": 1, "n": 133, "cat": "people", "emoji": "🌍",
+ "title": {"en": "Different is interesting", "pt": "O diferente é interessante", "he": "שונה זה מעניין"},
+ "idea": {"en": "People eat, speak, play and celebrate in many different ways. Being curious about differences makes life richer.", "pt": "As pessoas comem, falam, brincam e festejam de muitas maneiras diferentes. Ter curiosidade pelas diferenças torna a vida mais rica.", "he": "אנשים אוכלים, מדברים, משחקים וחוגגים בהרבה דרכים שונות. סקרנות לגבי ההבדלים עושה את החיים עשירים יותר."},
+ "hook": {"en": "A new kid eats something Lumi has never seen. What's the best thing to say?", "pt": "Um miúdo novo come uma coisa que o Lumi nunca viu. Qual é a melhor coisa a dizer?", "he": "ילד חדש אוכל משהו שלומי אף פעם לא ראה. מה הכי טוב להגיד?"},
+ "options": [
+  {"en": "'Ew, that's weird!'", "pt": "'Que nojo, que esquisito!'", "he": "'איכס, זה מוזר!'"},
+  {"en": "'What's that? Is it good?'", "pt": "'O que é isso? É bom?'", "he": "'מה זה? זה טעים?'"}],
+ "answer": 1,
+ "story": [
+  {"scene": "🍱 🤨", "mood": "think", "say": {"en": "The new boy opened his lunch box: rice rolled in seaweed. Some kids made faces. Lumi wasn't sure what to think.", "pt": "O menino novo abriu a lancheira: arroz enrolado em algas. Alguns miúdos fizeram caretas. O Lumi não sabia bem o que pensar.", "he": "הילד החדש פתח את קופסת האוכל: אורז מגולגל באצות. כמה ילדים עשו פרצופים. לומי לא היה בטוח מה לחשוב."}},
+  {"scene": "❓ 🍙 😋", "mood": "curious", "say": {"en": "'What is it?' asked Lumi. 'Onigiri! From Japan, where my mum grew up. Want to try?' It was delicious!", "pt": "'O que é isso?', perguntou o Lumi. 'Onigiri! É do Japão, onde a minha mãe cresceu. Queres provar?' Era delicioso!", "he": "'מה זה?' שאל לומי. 'אוניגירי! מיפן, איפה שאמא שלי גדלה. רוצה לטעום?' זה היה טעים!"}},
+  {"scene": "🗾 🇵🇹 🇮🇱 🤝", "mood": "happy", "say": {"en": "Lumi told him about his family's food too. They swapped a little every day, and became good friends.", "pt": "O Lumi também lhe falou da comida da família dele. Passaram a trocar um bocadinho todos os dias, e ficaram bons amigos.", "he": "לומי סיפר לו גם על האוכל של המשפחה שלו. הם התחילו להחליף קצת כל יום, ונהיו חברים טובים."}}],
+ "reveal": {"en": "Different families have different foods, languages, holidays and habits. 'Weird' often just means 'new to me'. Asking questions instead of judging turns differences into adventures and new friends.", "pt": "As famílias têm comidas, línguas, festas e hábitos diferentes. 'Esquisito' muitas vezes quer só dizer 'novo para mim'. Fazer perguntas em vez de julgar transforma as diferenças em aventuras e em amigos novos.", "he": "למשפחות שונות יש אוכל, שפות, חגים והרגלים שונים. 'מוזר' הרבה פעמים פשוט אומר 'חדש בשבילי'. לשאול שאלות במקום לשפוט הופך הבדלים להרפתקאות ולחברים חדשים."},
+ "mission": {"en": "Learn how to say hello and thank you in a language nobody in your family speaks.", "pt": "Aprende a dizer olá e obrigado numa língua que ninguém da tua família fale.", "he": "תלמדו איך אומרים שלום ותודה בשפה שאף אחד במשפחה שלכם לא מדבר."},
+ "dinner": {"en": "Our family speaks several languages. What's something special about each of them?", "pt": "A nossa família fala várias línguas. O que há de especial em cada uma?", "he": "המשפחה שלנו מדברת כמה שפות. מה מיוחד בכל אחת מהן?"}
+},
+{
+ "id": "ocean-breath", "schema": 1, "n": 134, "cat": "nature", "emoji": "🌊",
+ "title": {"en": "The ocean helps us breathe", "pt": "O oceano ajuda-nos a respirar", "he": "האוקיינוס עוזר לנו לנשום"},
+ "idea": {"en": "Tiny plants floating in the sea make about half of the oxygen we breathe.", "pt": "Plantas minúsculas que flutuam no mar fazem cerca de metade do oxigénio que respiramos.", "he": "צמחים זעירים שצפים בים מייצרים בערך חצי מהחמצן שאנחנו נושמים."},
+ "hook": {"en": "Where does a lot of the oxygen we breathe come from?", "pt": "De onde vem muito do oxigénio que respiramos?", "he": "מאיפה מגיע הרבה מהחמצן שאנחנו נושמים?"},
+ "options": [
+  {"en": "Only from forests", "pt": "Só das florestas", "he": "רק מיערות"},
+  {"en": "About half from the ocean", "pt": "Cerca de metade vem do oceano", "he": "בערך חצי מהאוקיינוס"},
+  {"en": "From clouds", "pt": "Das nuvens", "he": "מעננים"}],
+ "answer": 1,
+ "story": [
+  {"scene": "🏖️ 🌊", "mood": "curious", "say": {"en": "At the beach, Lumi scooped up a cup of seawater. It looked empty, just water.", "pt": "Na praia, o Lumi encheu um copo com água do mar. Parecia vazio, só água.", "he": "בים לומי מילא כוס במי ים. היא נראתה ריקה, רק מים."}},
+  {"scene": "🔬 🦠🌿", "mood": "wow", "say": {"en": "But under a microscope, the water was full of tiny green floating plants, too small to see, millions of them!", "pt": "Mas ao microscópio, a água estava cheia de plantinhas verdes a flutuar, pequenas demais para se verem, aos milhões!", "he": "אבל מתחת למיקרוסקופ המים היו מלאים בצמחים ירוקים זעירים שצפים, קטנים מדי לראות, מיליונים מהם!"}},
+  {"scene": "☀️ 🌊 😮‍💨", "mood": "happy", "say": {"en": "Like trees, they use sunlight and give out oxygen. 'So every second breath I take is a gift from the sea!' said Lumi.", "pt": "Como as árvores, usam a luz do sol e libertam oxigénio. 'Então metade das vezes que respiro é um presente do mar!', disse o Lumi.", "he": "כמו עצים, הם משתמשים באור השמש ומשחררים חמצן. 'אז כל נשימה שנייה שלי היא מתנה מהים!' אמר לומי."}}],
+ "reveal": {"en": "These tiny ocean plants are called phytoplankton. Scientists think they make roughly half of the world's oxygen, and they're also food for many sea animals, even giant whales. Keeping the ocean clean helps us all breathe.", "pt": "Estas plantinhas do oceano chamam-se fitoplâncton. Os cientistas pensam que fazem cerca de metade do oxigénio do mundo, e também são comida para muitos animais do mar, até para baleias gigantes. Manter o oceano limpo ajuda-nos a todos a respirar.", "he": "הצמחים הזעירים האלה נקראים פיטופלנקטון. מדענים חושבים שהם מייצרים בערך חצי מהחמצן בעולם, והם גם אוכל להרבה בעלי חיים בים, אפילו ללווייתנים ענקיים. לשמור על אוקיינוס נקי עוזר לכולנו לנשום."},
+ "mission": {"en": "Take ten slow breaths. For every second one, say 'thank you, ocean'.", "pt": "Respira dez vezes devagar. De duas em duas, diz 'obrigado, oceano'.", "he": "תנשמו עשר נשימות איטיות. בכל נשימה שנייה, תגידו 'תודה, אוקיינוס'."},
+ "dinner": {"en": "What could our family do to help keep the sea clean?", "pt": "O que podia a nossa família fazer para ajudar a manter o mar limpo?", "he": "מה המשפחה שלנו יכולה לעשות כדי לעזור לשמור על הים נקי?"}
+},
+{
+ "id": "both-sides", "schema": 1, "n": 135, "cat": "thinking", "emoji": "🔁",
+ "title": {"en": "Every story has two sides", "pt": "Todas as histórias têm dois lados", "he": "לכל סיפור יש שני צדדים"},
+ "idea": {"en": "Before deciding who's right, hear both sides. The same event can look very different to different people.", "pt": "Antes de decidir quem tem razão, ouve os dois lados. A mesma coisa pode parecer muito diferente a pessoas diferentes.", "he": "לפני שמחליטים מי צודק, שומעים את שני הצדדים. אותו אירוע יכול להיראות שונה מאוד לאנשים שונים."},
+ "hook": {"en": "Lumi's sister runs in crying: 'He pushed me!' What should a parent do first?", "pt": "A irmã do Lumi chega a chorar: 'Ele empurrou-me!' O que deve um dos pais fazer primeiro?", "he": "אחותו של לומי נכנסת בוכה: 'הוא דחף אותי!' מה הורה צריך לעשות קודם?"},
+ "options": [
+  {"en": "Punish Lumi right away", "pt": "Castigar logo o Lumi", "he": "להעניש את לומי מיד"},
+  {"en": "Ask Lumi what happened too", "pt": "Perguntar também ao Lumi o que aconteceu", "he": "לשאול גם את לומי מה קרה"}],
+ "answer": 1,
+ "story": [
+  {"scene": "😭 👉", "mood": "think", "say": {"en": "'He pushed me off the swing!' cried Lumi's sister. Mum looked at Lumi. It sounded bad.", "pt": "'Ele empurrou-me do baloiço!', chorou a irmã do Lumi. A mãe olhou para o Lumi. Parecia mau.", "he": "'הוא דחף אותי מהנדנדה!' בכתה אחותו של לומי. אמא הסתכלה על לומי. זה נשמע רע."}},
+  {"scene": "🐝 😱", "mood": "wow", "say": {"en": "'There was a bee on her back!' said Lumi. 'I pushed it away, and she fell.' Mum checked: there was the bee, buzzing nearby.", "pt": "'Tinha uma abelha nas costas!', disse o Lumi. 'Afastei-a e ela caiu.' A mãe foi ver: lá estava a abelha, a zumbir ali perto.", "he": "'הייתה לה דבורה על הגב!' אמר לומי. 'הזזתי אותה, והיא נפלה.' אמא בדקה: הנה הדבורה, מזמזמת בקרבת מקום."}},
+  {"scene": "🤝 💡", "mood": "happy", "say": {"en": "Both were telling the truth, from where they stood. Lumi said sorry she fell. His sister said thank you for the bee.", "pt": "Os dois diziam a verdade, do sítio onde estavam. O Lumi pediu desculpa por ela ter caído. A irmã agradeceu-lhe a abelha.", "he": "שניהם אמרו את האמת, מהמקום שבו הם עמדו. לומי אמר סליחה שהיא נפלה. אחותו אמרה תודה על הדבורה."}}],
+ "reveal": {"en": "People see the same event from different places, with different feelings. Hearing only one side can lead to unfair decisions. Judges, teachers and good friends listen to everyone before deciding.", "pt": "As pessoas veem a mesma coisa de sítios diferentes, com sentimentos diferentes. Ouvir só um lado pode levar a decisões injustas. Os juízes, os professores e os bons amigos ouvem todos antes de decidir.", "he": "אנשים רואים את אותו אירוע ממקומות שונים, עם רגשות שונים. לשמוע רק צד אחד יכול להוביל להחלטות לא הוגנות. שופטים, מורים וחברים טובים מקשיבים לכולם לפני שהם מחליטים."},
+ "mission": {"en": "Retell a fairy tale from the 'bad' character's side, like the wolf in Little Red Riding Hood. What might his story be?", "pt": "Conta um conto de fadas do lado da personagem 'má', como o lobo do Capuchinho Vermelho. Qual seria a história dele?", "he": "תספרו אגדה מהצד של הדמות 'הרעה', כמו הזאב בכיפה אדומה. מה יכול להיות הסיפור שלו?"},
+ "dinner": {"en": "Tell about a time someone misunderstood what you did.", "pt": "Conta uma vez em que alguém percebeu mal o que fizeste.", "he": "תספרו על פעם שמישהו לא הבין נכון מה עשיתם."}
+},
+{
+ "id": "goosebumps", "schema": 1, "n": 136, "cat": "body", "emoji": "🥶",
+ "title": {"en": "Goosebumps", "pt": "Pele de galinha", "he": "עור ברווז"},
+ "idea": {"en": "Goosebumps are tiny muscles pulling your hairs up, a leftover from when our ancestors were much hairier.", "pt": "A pele de galinha são músculos minúsculos a pôr os pelos em pé, uma herança de quando os nossos antepassados eram muito mais peludos.", "he": "עור ברווז זה שרירים זעירים שמרימים את השערות, שארית מהתקופה שבה האבות הקדמונים שלנו היו שעירים הרבה יותר."},
+ "hook": {"en": "Why do we get goosebumps when we're cold?", "pt": "Porque ficamos com pele de galinha quando temos frio?", "he": "למה יש לנו עור ברווז כשקר לנו?"},
+ "options": [
+  {"en": "Our skin is freezing", "pt": "A pele está a congelar", "he": "העור קופא"},
+  {"en": "Tiny muscles lift our hairs", "pt": "Uns músculos minúsculos levantam os pelos", "he": "שרירים זעירים מרימים את השערות"},
+  {"en": "We're turning into geese", "pt": "Estamos a virar gansos", "he": "אנחנו הופכים לאווזים"}],
+ "answer": 1,
+ "story": [
+  {"scene": "🌬️ 🧒 🥶", "mood": "wow", "say": {"en": "Lumi came out of the pool into the wind. Brrr! His arms were covered in little bumps, and every hair stood up.", "pt": "O Lumi saiu da piscina para o vento. Brrr! Os braços ficaram cheios de altinhos, e todos os pelos se puseram em pé.", "he": "לומי יצא מהבריכה לרוח. ברררר! הידיים שלו התכסו בבליטות קטנות, וכל שערה נעמדה."}},
+  {"scene": "🐱 😾 🦔", "mood": "curious", "say": {"en": "Dad pointed at the cat, puffed up after seeing a dog. 'Same trick! Fluffed fur keeps animals warm, and makes them look bigger.'", "pt": "O pai apontou para o gato, todo eriçado depois de ver um cão. 'O mesmo truque! O pelo eriçado mantém os animais quentes e fá-los parecer maiores.'", "he": "אבא הצביע על החתול, שהתנפח אחרי שראה כלב. 'אותו טריק! פרווה סמורה שומרת על בעלי חיים חמים, וגורמת להם להיראות גדולים יותר.'"}},
+  {"scene": "🎵 😮", "mood": "think", "say": {"en": "Later, a beautiful song made Lumi get goosebumps again. Not cold this time. Just a big feeling!", "pt": "Mais tarde, uma canção bonita deu outra vez pele de galinha ao Lumi. Desta vez não era frio. Era só um sentimento grande!", "he": "אחר כך שיר יפה גרם ללומי שוב לעור ברווז. הפעם לא מקור. פשוט רגש גדול!"}}],
+ "reveal": {"en": "Each hair has a tiny muscle at its root. When you're cold or scared, it pulls the hair up and makes a bump. For furry animals that's useful. For us, with so little hair, it's mostly a leftover. Big emotions can trigger it too.", "pt": "Cada pelo tem um músculo minúsculo na raiz. Quando tens frio ou medo, puxa o pelo para cima e faz um altinho. Para os animais peludos é útil. Para nós, que temos tão pouco pelo, é sobretudo uma herança. As emoções fortes também a provocam.", "he": "לכל שערה יש שריר זעיר בשורש. כשקר או מפחיד, הוא מרים את השערה ויוצר בליטה. לבעלי חיים פרוותיים זה שימושי. לנו, עם כל כך מעט שיער, זו בעיקר שארית. גם רגשות גדולים יכולים לגרום לזה."},
+ "mission": {"en": "Find something that gives you goosebumps that isn't cold: music, a story, a surprise?", "pt": "Descobre uma coisa que te dê pele de galinha e que não seja frio: música, uma história, uma surpresa?", "he": "תמצאו משהו שעושה לכם עור ברווז ושהוא לא קור: מוזיקה, סיפור, הפתעה?"},
+ "dinner": {"en": "What song or story gives you goosebumps?", "pt": "Que canção ou história te dá pele de galinha?", "he": "איזה שיר או סיפור עושה לכם עור ברווז?"}
+},
+{
+ "id": "group-in-tens", "schema": 1, "n": 137, "cat": "math", "emoji": "🔟",
+ "title": {"en": "Counting in groups", "pt": "Contar em grupos", "he": "לספור בקבוצות"},
+ "idea": {"en": "Grouping things in tens makes big amounts easy to count, and that's why our numbers work the way they do.", "pt": "Juntar coisas em grupos de dez torna as quantidades grandes fáceis de contar, e é por isso que os nossos números funcionam assim.", "he": "לקבץ דברים בעשרות עושה כמויות גדולות קלות לספירה, ובגלל זה המספרים שלנו עובדים ככה."},
+ "hook": {"en": "Lumi has a huge pile of marbles to count. What's the smartest way?", "pt": "O Lumi tem um monte enorme de berlindes para contar. Qual é a maneira mais esperta?", "he": "ללומי יש ערימה ענקית של גולות לספור. מה הדרך הכי חכמה?"},
+ "options": [
+  {"en": "One by one in a long line", "pt": "Um a um numa fila comprida", "he": "אחת אחת בשורה ארוכה"},
+  {"en": "Make piles of ten", "pt": "Fazer montinhos de dez", "he": "לעשות ערימות של עשר"}],
+ "answer": 1,
+ "story": [
+  {"scene": "🔮🔮🔮🔮🔮", "mood": "think", "say": {"en": "Lumi counted his marbles one by one: 1, 2, 3... 47, 48... His sister bumped him. 'Oh no, where was I?'", "pt": "O Lumi contou os berlindes um a um: 1, 2, 3... 47, 48... A irmã deu-lhe um encontrão. 'Oh não, onde é que eu ia?'", "he": "לומי ספר את הגולות אחת אחת: 1, 2, 3... 47, 48... אחותו דחפה אותו. 'אוי לא, איפה הייתי?'"}},
+  {"scene": "🔟 🔟 🔟", "mood": "curious", "say": {"en": "This time he made little piles of ten. One pile, two piles, three... If he got bumped, the piles were still there!", "pt": "Desta vez fez montinhos de dez. Um montinho, dois, três... Se levasse um encontrão, os montinhos continuavam lá!", "he": "הפעם הוא עשה ערימות קטנות של עשר. ערימה אחת, שתיים, שלוש... אם דוחפים אותו, הערימות עדיין שם!"}},
+  {"scene": "🔟×7 ➕ 3", "mood": "happy", "say": {"en": "Seven piles of ten and three extra: seventy-three! Fast and easy. 'So that's why 73 is written with a 7 and a 3!'", "pt": "Sete montinhos de dez e mais três: setenta e três! Rápido e fácil. 'Então é por isso que o 73 se escreve com um 7 e um 3!'", "he": "שבע ערימות של עשר ועוד שלוש: שבעים ושלוש! מהר וקל. 'אז בגלל זה כותבים 73 עם 7 ועם 3!'"}}],
+ "reveal": {"en": "In 73, the 7 means seven tens and the 3 means three ones. Many people think we count in tens because we have ten fingers. Grouping makes huge numbers easy: ten tens is a hundred, ten hundreds is a thousand.", "pt": "No 73, o 7 quer dizer sete dezenas e o 3 quer dizer três unidades. Muita gente acha que contamos às dezenas porque temos dez dedos. Agrupar torna os números enormes fáceis: dez dezenas são cem, dez centenas são mil.", "he": "ב-73, ה-7 אומר שבע עשרות וה-3 אומר שלוש יחידות. הרבה חושבים שאנחנו סופרים בעשרות כי יש לנו עשר אצבעות. קיבוץ עושה מספרים ענקיים קלים: עשר עשרות זה מאה, עשר מאות זה אלף."},
+ "mission": {"en": "Count a big pile of something, like pasta, buttons or Lego, by making groups of ten.", "pt": "Conta um monte grande de alguma coisa, como massa, botões ou Lego, fazendo grupos de dez.", "he": "תספרו ערימה גדולה של משהו, כמו פסטה, כפתורים או לגו, בקבוצות של עשר."},
+ "dinner": {"en": "If we had only eight fingers, how might we count?", "pt": "Se tivéssemos só oito dedos, como é que contávamos?", "he": "אם היו לנו רק שמונה אצבעות, איך היינו סופרים?"}
+},
+{
+ "id": "done-not-perfect", "schema": 1, "n": 138, "cat": "creativity", "emoji": "🏁",
+ "title": {"en": "Finished beats perfect", "pt": "Acabado é melhor do que perfeito", "he": "גמור עדיף על מושלם"},
+ "idea": {"en": "Waiting to make something perfect can mean it never gets finished. Finish it first, then improve it.", "pt": "Esperar que uma coisa fique perfeita pode fazer com que nunca fique acabada. Acaba primeiro, melhora depois.", "he": "לחכות שמשהו יהיה מושלם יכול לגרום לזה שהוא אף פעם לא ייגמר. קודם גומרים, אחר כך משפרים."},
+ "hook": {"en": "Lumi erased his drawing ten times because it wasn't perfect. What happened to the drawing?", "pt": "O Lumi apagou o desenho dez vezes porque não estava perfeito. O que aconteceu ao desenho?", "he": "לומי מחק את הציור עשר פעמים כי הוא לא היה מושלם. מה קרה לציור?"},
+ "options": [
+  {"en": "It became perfect", "pt": "Ficou perfeito", "he": "הוא נהיה מושלם"},
+  {"en": "It never got finished", "pt": "Nunca ficou acabado", "he": "הוא אף פעם לא נגמר"}],
+ "answer": 1,
+ "story": [
+  {"scene": "✏️ 🧽 📄", "mood": "think", "say": {"en": "Lumi drew a horse. The leg looked wrong. Erase. Again. Erase. After an hour, there was a hole in the paper and no horse.", "pt": "O Lumi desenhou um cavalo. A perna estava esquisita. Apaga. Outra vez. Apaga. Ao fim de uma hora, havia um buraco no papel e nenhum cavalo.", "he": "לומי צייר סוס. הרגל נראתה לא נכון. מחק. שוב. מחק. אחרי שעה היה חור בנייר ואין סוס."}},
+  {"scene": "🐎 ✅", "mood": "curious", "say": {"en": "His art teacher said: 'Draw the whole horse, fast, without erasing. Then draw it again tomorrow.'", "pt": "A professora de desenho disse: 'Desenha o cavalo inteiro, depressa, sem apagar. Amanhã desenha-o outra vez.'", "he": "המורה לאמנות אמרה: 'תצייר את כל הסוס, מהר, בלי למחוק. ומחר תצייר אותו שוב.'"}},
+  {"scene": "🐎🐎🐎🐎🐎", "mood": "happy", "say": {"en": "After a week, Lumi had seven horses, each one better than the last. Finishing had taught him more than erasing ever did.", "pt": "Ao fim de uma semana, o Lumi tinha sete cavalos, cada um melhor do que o anterior. Acabar tinha-lhe ensinado mais do que apagar alguma vez ensinou.", "he": "אחרי שבוע היו ללומי שבעה סוסים, כל אחד טוב מהקודם. לגמור לימד אותו יותר ממה שמחיקה אי פעם לימדה."}}],
+ "reveal": {"en": "Perfect is a moving target: there's always something to fix. Writers write messy first drafts, and potters make many imperfect pots before great ones. Each finished piece teaches you something.", "pt": "O perfeito é um alvo que está sempre a fugir: há sempre alguma coisa para corrigir. Os escritores fazem primeiros rascunhos confusos, e os oleiros fazem muitos potes imperfeitos antes dos bons. Cada coisa acabada ensina-te alguma coisa.", "he": "מושלם זו מטרה שכל הזמן זזה: תמיד יש מה לתקן. סופרים כותבים טיוטות ראשונות מבולגנות, וקדרים מכינים הרבה כדים לא מושלמים לפני הטובים. כל דבר שנגמר מלמד משהו."},
+ "mission": {"en": "Make five quick drawings of the same thing in five minutes, no erasing. Which one do you like best?", "pt": "Faz cinco desenhos rápidos da mesma coisa em cinco minutos, sem apagar. De qual gostas mais?", "he": "תציירו חמישה ציורים מהירים של אותו דבר בחמש דקות, בלי למחוק. איזה הכי מוצא חן בעיניכם?"},
+ "dinner": {"en": "What's something you'd like to finish this week, even if it's not perfect?", "pt": "Que coisa gostavas de acabar esta semana, mesmo que não fique perfeita?", "he": "מה הייתם רוצים לגמור השבוע, גם אם זה לא יהיה מושלם?"}
+},
+{
+ "id": "responsibility", "schema": 1, "n": 139, "cat": "ethics", "emoji": "🌱",
+ "title": {"en": "Someone depends on you", "pt": "Alguém depende de ti", "he": "מישהו סומך עליך"},
+ "idea": {"en": "Being responsible means doing your part, even when nobody reminds you, because someone or something depends on it.", "pt": "Ser responsável é fazer a tua parte, mesmo quando ninguém te lembra, porque alguém ou alguma coisa depende disso.", "he": "להיות אחראי זה לעשות את החלק שלנו, גם כשאף אחד לא מזכיר, כי מישהו או משהו תלוי בזה."},
+ "hook": {"en": "Lumi promised to water his plant every day. It's Saturday and he wants to play. What happens if he forgets all week?", "pt": "O Lumi prometeu regar a planta todos os dias. É sábado e quer ir brincar. O que acontece se se esquecer a semana toda?", "he": "לומי הבטיח להשקות את הצמח שלו כל יום. שבת, והוא רוצה לשחק. מה יקרה אם ישכח כל השבוע?"},
+ "options": [
+  {"en": "Nothing", "pt": "Nada", "he": "כלום"},
+  {"en": "The plant may die", "pt": "A planta pode morrer", "he": "הצמח עלול למות"}],
+ "answer": 1,
+ "story": [
+  {"scene": "🌱 💧 😊", "mood": "happy", "say": {"en": "Lumi got a little tomato plant. 'It's yours to look after,' said Grandpa. For three days, Lumi watered it every morning.", "pt": "O Lumi recebeu um pé de tomate pequenino. 'És tu que tomas conta dele', disse o avô. Durante três dias, o Lumi regou-o todas as manhãs.", "he": "לומי קיבל שתיל עגבנייה קטן. 'הוא באחריותך,' אמר סבא. שלושה ימים לומי השקה אותו כל בוקר."}},
+  {"scene": "🥀 😟", "mood": "think", "say": {"en": "Then he got busy and forgot. On the fifth day, the plant was drooping, its leaves soft and sad.", "pt": "Depois andou ocupado e esqueceu-se. No quinto dia, a planta estava murcha, com as folhas moles e tristes.", "he": "ואז הוא היה עסוק ושכח. ביום החמישי הצמח היה נבול, העלים רכים ועצובים."}},
+  {"scene": "📝 💧 🍅", "mood": "wow", "say": {"en": "Lumi watered it and made a little sign by his bed: 'Water me!' It recovered, and in summer he picked his own tomatoes!", "pt": "O Lumi regou-a e fez um papelinho ao pé da cama: 'Rega-me!' A planta recuperou, e no verão colheu os seus próprios tomates!", "he": "לומי השקה אותו והכין שלט קטן ליד המיטה: 'תשקה אותי!' הצמח התאושש, ובקיץ הוא קטף עגבניות משלו!"}}],
+ "reveal": {"en": "Responsibility means others can count on you: a plant, a pet, a teammate, your family. Everyone forgets sometimes. Responsible people find tricks, like reminders, and fix things when they slip.", "pt": "Responsabilidade quer dizer que os outros podem contar contigo: uma planta, um animal, um colega de equipa, a família. Toda a gente se esquece às vezes. As pessoas responsáveis arranjam truques, como lembretes, e corrigem as coisas quando falham.", "he": "אחריות אומרת שאחרים יכולים לסמוך עלינו: צמח, חיית מחמד, חבר לקבוצה, המשפחה. כולם שוכחים לפעמים. אנשים אחראים מוצאים טריקים, כמו תזכורות, ומתקנים כשמשהו מתפספס."},
+ "mission": {"en": "Choose one small job at home that will be yours this week. Make a reminder so you don't forget.", "pt": "Escolhe uma pequena tarefa em casa que vai ser tua esta semana. Faz um lembrete para não te esqueceres.", "he": "תבחרו מטלה קטנה בבית שתהיה שלכם השבוע. תכינו תזכורת כדי לא לשכוח."},
+ "dinner": {"en": "What job in our home would you like to be responsible for?", "pt": "Por que tarefa da nossa casa gostavas de ser responsável?", "he": "על איזו מטלה בבית שלנו הייתם רוצים להיות אחראים?"}
+},
+{
+ "id": "stretch-zone", "schema": 1, "n": 140, "cat": "growth", "emoji": "🧗",
+ "title": {"en": "The stretch zone", "pt": "A zona de esticar", "he": "אזור המתיחה"},
+ "idea": {"en": "You grow most when something is a little hard: not too easy, not too scary. That's the stretch zone.", "pt": "Cresces mais quando uma coisa é um bocadinho difícil: nem fácil demais, nem assustadora demais. É a zona de esticar.", "he": "גדלים הכי הרבה כשמשהו קצת קשה: לא קל מדי, לא מפחיד מדי. זה אזור המתיחה."},
+ "hook": {"en": "On the climbing wall, which route will help Lumi improve most?", "pt": "Na parede de escalada, que percurso ajuda mais o Lumi a melhorar?", "he": "בקיר הטיפוס, איזה מסלול הכי יעזור ללומי להשתפר?"},
+ "options": [
+  {"en": "The easy one he's done 20 times", "pt": "O fácil que já fez 20 vezes", "he": "הקל שהוא כבר עשה 20 פעם"},
+  {"en": "One a little harder", "pt": "Um um bocadinho mais difícil", "he": "אחד קצת יותר קשה"},
+  {"en": "The hardest one in the gym", "pt": "O mais difícil do ginásio", "he": "הכי קשה במכון"}],
+ "answer": 1,
+ "story": [
+  {"scene": "🧗 🟢 😴", "mood": "sleepy", "say": {"en": "Lumi climbed the green route again. Easy. Boring. He'd done it so many times he could climb it half asleep.", "pt": "O Lumi subiu outra vez o percurso verde. Fácil. Aborrecido. Já o tinha feito tantas vezes que conseguia subi-lo meio a dormir.", "he": "לומי טיפס שוב על המסלול הירוק. קל. משעמם. הוא עשה אותו כל כך הרבה פעמים שיכול היה לטפס חצי ישן."}},
+  {"scene": "🧗 🔴 😱", "mood": "wow", "say": {"en": "So he tried the red one, the hardest. He couldn't even reach the second hold. He felt frustrated and wanted to quit.", "pt": "Então experimentou o vermelho, o mais difícil. Nem chegou à segunda pega. Ficou frustrado e quis desistir.", "he": "אז הוא ניסה את האדום, הכי קשה. הוא לא הגיע אפילו לאחיזה השנייה. הוא היה מתוסכל ורצה לוותר."}},
+  {"scene": "🧗 🟡 💪", "mood": "happy", "say": {"en": "Then he tried yellow, just a bit harder than green. He slipped, tried again, and made it! Next week, maybe orange.", "pt": "Depois experimentou o amarelo, só um bocadinho mais difícil do que o verde. Escorregou, tentou outra vez e conseguiu! Na próxima semana, talvez o laranja.", "he": "ואז הוא ניסה את הצהוב, רק קצת יותר קשה מהירוק. הוא החליק, ניסה שוב, והצליח! בשבוע הבא, אולי הכתום."}}],
+ "reveal": {"en": "Think of three zones: comfort, where everything is easy; stretch, where it's a bit hard; panic, where it's way too much. Learning happens in the stretch zone. Step by step, what was hard becomes your new easy.", "pt": "Pensa em três zonas: o conforto, onde tudo é fácil; a de esticar, onde é um bocadinho difícil; o pânico, onde é demasiado. Aprende-se na zona de esticar. Passo a passo, o que era difícil passa a ser o teu novo fácil.", "he": "תחשבו על שלושה אזורים: נוחות, איפה שהכול קל; מתיחה, איפה שקצת קשה; פאניקה, איפה שזה הרבה יותר מדי. הלמידה קורית באזור המתיחה. צעד אחרי צעד, מה שהיה קשה נהיה הקל החדש."},
+ "mission": {"en": "Pick one thing you're good at and make it a little harder: a longer book, a trickier puzzle, one more lap.", "pt": "Escolhe uma coisa em que és bom e torna-a um bocadinho mais difícil: um livro mais comprido, um puzzle mais complicado, mais uma volta.", "he": "תבחרו משהו שאתם טובים בו ותעשו אותו קצת יותר קשה: ספר ארוך יותר, פאזל מסובך יותר, עוד סיבוב אחד."},
+ "dinner": {"en": "What's in your stretch zone right now? And what's too scary for now?", "pt": "O que está agora na tua zona de esticar? E o que é assustador demais, por agora?", "he": "מה נמצא עכשיו באזור המתיחה שלכם? ומה עדיין מפחיד מדי?"}
+}
+]

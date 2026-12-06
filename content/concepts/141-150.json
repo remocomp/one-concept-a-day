@@ -1,0 +1,178 @@
+[
+{
+ "id": "how-sure", "schema": 1, "n": 141, "cat": "thinking", "emoji": "🤔",
+ "title": {"en": "How sure are you?", "pt": "Tens quanta certeza?", "he": "כמה אתם בטוחים?"},
+ "idea": {"en": "Not everything is 'yes' or 'no'. Smart thinkers say how sure they are: certain, probably, maybe, or no idea.", "pt": "Nem tudo é 'sim' ou 'não'. Quem pensa bem diz quanta certeza tem: de certeza, provavelmente, talvez, ou não faço ideia.", "he": "לא הכול זה 'כן' או 'לא'. חושבים חכמים אומרים כמה הם בטוחים: בטוח, כנראה, אולי, או אין לי מושג."},
+ "hook": {"en": "Will it rain tomorrow? What's the most honest answer?", "pt": "Amanhã vai chover? Qual é a resposta mais honesta?", "he": "מחר ירד גשם? מה התשובה הכי כנה?"},
+ "options": [
+  {"en": "'Yes, definitely!'", "pt": "'Sim, de certeza!'", "he": "'כן, בטוח!'"},
+  {"en": "'Probably, there are dark clouds'", "pt": "'Provavelmente, há nuvens escuras'", "he": "'כנראה, יש עננים כהים'"},
+  {"en": "'No, never'", "pt": "'Não, nunca'", "he": "'לא, אף פעם'"}],
+ "answer": 1,
+ "story": [
+  {"scene": "☁️ 🌧️ ❓", "mood": "think", "say": {"en": "'It will rain tomorrow, 100 percent!' said Lumi. The next day: sunshine. His friends laughed. 'You said 100 percent!'", "pt": "'Amanhã vai chover, cem por cento!', disse o Lumi. No dia seguinte: sol. Os amigos riram-se. 'Disseste cem por cento!'", "he": "'מחר ירד גשם, מאה אחוז!' אמר לומי. למחרת: שמש. החברים צחקו. 'אמרת מאה אחוז!'"}},
+  {"scene": "📺 🌦️ 70%", "mood": "curious", "say": {"en": "He watched the weather forecast. 'Seventy percent chance of rain,' it said. Not yes. Not no. Seven out of ten.", "pt": "Viu a previsão do tempo. 'Setenta por cento de probabilidade de chuva', dizia. Nem sim, nem não. Sete em dez.", "he": "הוא צפה בתחזית. 'שבעים אחוז סיכוי לגשם,' היא אמרה. לא כן. לא לא. שבע מתוך עשר."}},
+  {"scene": "💡 🙂", "mood": "happy", "say": {"en": "Now Lumi says: 'I'm pretty sure', 'maybe', or 'I don't know'. People trust him more, because he's honest about how sure he is.", "pt": "Agora o Lumi diz: 'Tenho quase a certeza', 'talvez', ou 'não sei'. As pessoas confiam mais nele, porque é honesto sobre a certeza que tem.", "he": "עכשיו לומי אומר: 'אני די בטוח', 'אולי', או 'אני לא יודע'. אנשים סומכים עליו יותר, כי הוא כן לגבי כמה הוא בטוח."}}],
+ "reveal": {"en": "The world is full of maybes. Weather experts, doctors and scientists talk in chances. Saying how sure you are, and changing it when you learn more, is a sign of a careful thinker, not a weak one.", "pt": "O mundo está cheio de talvezes. Os meteorologistas, os médicos e os cientistas falam em probabilidades. Dizer quanta certeza tens, e mudar quando aprendes mais, é sinal de quem pensa com cuidado, e não de fraqueza.", "he": "העולם מלא ב'אולי'. חזאים, רופאים ומדענים מדברים בסיכויים. להגיד כמה אנחנו בטוחים, ולשנות כשלומדים עוד, זה סימן של מי שחושב בזהירות, לא של חולשה."},
+ "mission": {"en": "Today, before answering a question, add how sure you are: 'I'm certain', 'I think so', or 'I'm not sure'.", "pt": "Hoje, antes de responderes a uma pergunta, diz quanta certeza tens: 'Tenho a certeza', 'Acho que sim', ou 'Não tenho a certeza'.", "he": "היום, לפני שעונים על שאלה, תוסיפו כמה אתם בטוחים: 'אני בטוח', 'אני חושב שכן', או 'אני לא בטוח'."},
+ "dinner": {"en": "Everyone predicts something for tomorrow and says how sure they are, from 1 to 10.", "pt": "Cada um prevê uma coisa para amanhã e diz quanta certeza tem, de 1 a 10.", "he": "כל אחד חוזה משהו למחר ואומר כמה הוא בטוח, מ-1 עד 10."}
+},
+{
+ "id": "wait-a-week", "schema": 1, "n": 142, "cat": "money", "emoji": "⏳",
+ "title": {"en": "Wait before you buy", "pt": "Espera antes de comprar", "he": "לחכות לפני שקונים"},
+ "idea": {"en": "Many wants fade after a few days. Waiting before buying helps you spend on what you'll really enjoy.", "pt": "Muitos desejos passam ao fim de uns dias. Esperar antes de comprar ajuda a gastar naquilo de que vais gostar mesmo.", "he": "הרבה רצונות נעלמים אחרי כמה ימים. לחכות לפני שקונים עוזר להוציא כסף על מה שבאמת ייהנו ממנו."},
+ "hook": {"en": "Lumi really, really wants a toy he saw today. If he waits a week, what might happen?", "pt": "O Lumi quer muito, muito um brinquedo que viu hoje. Se esperar uma semana, o que pode acontecer?", "he": "לומי ממש ממש רוצה צעצוע שהוא ראה היום. אם הוא יחכה שבוע, מה יכול לקרות?"},
+ "options": [
+  {"en": "He'll want it even more", "pt": "Vai querê-lo ainda mais", "he": "הוא ירצה אותו עוד יותר"},
+  {"en": "He might not want it anymore", "pt": "Pode já não o querer", "he": "אולי הוא כבר לא ירצה אותו"},
+  {"en": "Either can happen", "pt": "Pode acontecer qualquer uma", "he": "כל אחד מהם יכול לקרות"}],
+ "answer": 2,
+ "story": [
+  {"scene": "🛍️ 🦖 😍", "mood": "wow", "say": {"en": "In the shop, Lumi saw a dinosaur that roared. 'I need it!' He had just enough money. His hand was already reaching for it.", "pt": "Na loja, o Lumi viu um dinossauro que rugia. 'Preciso dele!' Tinha o dinheiro certinho. A mão já estava a ir buscá-lo.", "he": "בחנות לומי ראה דינוזאור ששואג. 'אני צריך אותו!' היה לו בדיוק מספיק כסף. היד שלו כבר הושטה אליו."}},
+  {"scene": "📝 📅", "mood": "think", "say": {"en": "Mum said: 'Write it on your wish list. If you still want it in a week, it's yours.' Lumi grumbled, but wrote it down.", "pt": "A mãe disse: 'Escreve-o na tua lista de desejos. Se daqui a uma semana ainda o quiseres, é teu.' O Lumi resmungou, mas escreveu.", "he": "אמא אמרה: 'תכתוב אותו ברשימת המשאלות. אם בעוד שבוע עדיין תרצה אותו, הוא שלך.' לומי רטן, אבל כתב."}},
+  {"scene": "🦖 ❌ ⚽ ✅", "mood": "happy", "say": {"en": "A week later, he'd almost forgotten the dinosaur. He used the money for a football instead, and played with it every day.", "pt": "Uma semana depois, já quase se tinha esquecido do dinossauro. Usou o dinheiro numa bola de futebol, e jogou com ela todos os dias.", "he": "שבוע אחר כך הוא כמעט שכח את הדינוזאור. הוא השתמש בכסף לכדורגל במקום, ושיחק בו כל יום."}}],
+ "reveal": {"en": "Both can happen, which is exactly why waiting helps! Shops are designed to make you buy right now. A short wait lets the excitement settle, so you can see if it's a real want or a quick flash.", "pt": "As duas coisas podem acontecer, e é exatamente por isso que esperar ajuda! As lojas são feitas para comprares já. Uma pequena espera deixa o entusiasmo acalmar, para veres se é um desejo a sério ou só uma vontade passageira.", "he": "שני הדברים יכולים לקרות, ובדיוק בגלל זה לחכות עוזר! חנויות בנויות כדי שנקנה עכשיו. המתנה קצרה נותנת להתרגשות להירגע, כדי לראות אם זה רצון אמיתי או רק הבזק."},
+ "mission": {"en": "Start a wish list. Write each thing you want and the date. Check it again in a week.", "pt": "Começa uma lista de desejos. Escreve cada coisa que queres e a data. Volta a vê-la daqui a uma semana.", "he": "תתחילו רשימת משאלות. תכתבו כל דבר שאתם רוצים ואת התאריך. תבדקו אותה שוב בעוד שבוע."},
+ "dinner": {"en": "What's something you wanted a lot, but stopped wanting later?", "pt": "Que coisa quiseste muito mas deixaste de querer mais tarde?", "he": "מה משהו שרציתם מאוד, אבל אחר כך הפסקתם לרצות?"}
+},
+{
+ "id": "pause-button", "schema": 1, "n": 143, "cat": "people", "emoji": "⏸️",
+ "title": {"en": "The pause button", "pt": "O botão de pausa", "he": "כפתור ההשהיה"},
+ "idea": {"en": "When you're very angry, a short pause before you act or speak helps you choose what to do.", "pt": "Quando estás muito zangado, uma pequena pausa antes de agires ou falares ajuda-te a escolher o que fazer.", "he": "כשכועסים מאוד, הפסקה קצרה לפני שעושים או אומרים משהו עוזרת לבחור מה לעשות."},
+ "hook": {"en": "Someone knocks over Lumi's tower on purpose. He wants to shout and kick. What could help?", "pt": "Alguém deita abaixo a torre do Lumi de propósito. Ele quer gritar e dar pontapés. O que pode ajudar?", "he": "מישהו מפיל בכוונה את המגדל של לומי. הוא רוצה לצעוק ולבעוט. מה יכול לעזור?"},
+ "options": [
+  {"en": "Kick first, think later", "pt": "Dar o pontapé e pensar depois", "he": "לבעוט קודם, לחשוב אחר כך"},
+  {"en": "Breathe and count to five", "pt": "Respirar e contar até cinco", "he": "לנשום ולספור עד חמש"}],
+ "answer": 1,
+ "story": [
+  {"scene": "🏗️ 💥 😡", "mood": "wow", "say": {"en": "Crash! His cousin knocked over the tower on purpose and laughed. Lumi's face went hot. His foot was ready to kick.", "pt": "Catrapum! O primo deitou abaixo a torre de propósito e riu-se. O Lumi ficou com a cara a ferver. O pé estava pronto para o pontapé.", "he": "טראח! בן הדוד הפיל בכוונה את המגדל וצחק. הפנים של לומי התחממו. הרגל שלו הייתה מוכנה לבעוט."}},
+  {"scene": "⏸️ 🌬️ 1️⃣2️⃣3️⃣4️⃣5️⃣", "mood": "think", "say": {"en": "Then he remembered his pause button. He pressed his hand on his belly, breathed in slowly, and counted to five.", "pt": "Depois lembrou-se do botão de pausa. Pôs a mão na barriga, respirou fundo devagar e contou até cinco.", "he": "ואז הוא נזכר בכפתור ההשהיה שלו. הוא שם יד על הבטן, נשם לאט, וספר עד חמש."}},
+  {"scene": "🗣️ 🧱", "mood": "happy", "say": {"en": "The fire got smaller. He said loudly: 'That's not OK. You'll help me build it again.' And his cousin did.", "pt": "O fogo ficou mais pequeno. Disse alto: 'Isso não se faz. Vais ajudar-me a construí-la outra vez.' E o primo ajudou.", "he": "האש נהייתה קטנה יותר. הוא אמר בקול: 'זה לא בסדר. אתה תעזור לי לבנות אותו שוב.' ובן הדוד עזר."}}],
+ "reveal": {"en": "When we're furious, the part of the brain that reacts fast takes over. A few slow breaths give the thinking part time to catch up. You still feel angry, and that's OK, but now you get to choose what to do.", "pt": "Quando estamos furiosos, a parte do cérebro que reage depressa toma conta. Umas respirações lentas dão tempo à parte que pensa para chegar. Continuas zangado, e não faz mal, mas agora és tu que escolhes o que fazer.", "he": "כשאנחנו זועמים, החלק במוח שמגיב מהר משתלט. כמה נשימות איטיות נותנות לחלק שחושב זמן להשיג אותו. עדיין כועסים, וזה בסדר, אבל עכשיו אנחנו בוחרים מה לעשות."},
+ "mission": {"en": "Practise your pause button now: hand on belly, breathe in for 4, out for 4, five times.", "pt": "Pratica agora o teu botão de pausa: mão na barriga, inspira em 4, expira em 4, cinco vezes.", "he": "תתאמנו עכשיו על כפתור ההשהיה: יד על הבטן, שאיפה בארבע, נשיפה בארבע, חמש פעמים."},
+ "dinner": {"en": "What helps you calm down when you're really angry?", "pt": "O que te ajuda a acalmar quando estás mesmo zangado?", "he": "מה עוזר לכם להירגע כשאתם ממש כועסים?"}
+},
+{
+ "id": "moon-phases", "schema": 1, "n": 144, "cat": "science", "emoji": "🌙",
+ "title": {"en": "Why the Moon changes shape", "pt": "Porque muda a Lua de forma", "he": "למה הירח משנה צורה"},
+ "idea": {"en": "The Moon is always round. We see different amounts of its sunny side as it travels around the Earth.", "pt": "A Lua é sempre redonda. Vemos mais ou menos do lado iluminado pelo sol enquanto ela anda à volta da Terra.", "he": "הירח תמיד עגול. אנחנו רואים חלקים שונים מהצד המואר שלו בזמן שהוא מקיף את כדור הארץ."},
+ "hook": {"en": "Sometimes the Moon is a thin smile, sometimes a full circle. Why?", "pt": "Às vezes a Lua é um sorriso fininho, outras vezes um círculo inteiro. Porquê?", "he": "לפעמים הירח הוא חיוך דק, ולפעמים עיגול שלם. למה?"},
+ "options": [
+  {"en": "A cloud covers part of it", "pt": "Uma nuvem tapa uma parte", "he": "ענן מכסה חלק ממנו"},
+  {"en": "We see different parts of its lit side", "pt": "Vemos partes diferentes do lado iluminado", "he": "אנחנו רואים חלקים שונים של הצד המואר"},
+  {"en": "The Moon gets eaten and grows back", "pt": "A Lua é comida e volta a crescer", "he": "הירח נאכל וגדל בחזרה"}],
+ "answer": 1,
+ "story": [
+  {"scene": "🌒 🌓 🌔 🌕", "mood": "curious", "say": {"en": "Every night for two weeks, Lumi drew the Moon. A thin slice, a half, almost full, then a big round circle!", "pt": "Todas as noites durante duas semanas, o Lumi desenhou a Lua. Uma fatia fininha, metade, quase cheia, e depois um círculo grande e redondo!", "he": "כל לילה במשך שבועיים לומי צייר את הירח. פרוסה דקה, חצי, כמעט מלא, ואז עיגול גדול ועגול!"}},
+  {"scene": "💡 ⚽ 🧒", "mood": "think", "say": {"en": "Dad put a lamp in the corner as the Sun and gave Lumi a ball as the Moon. 'Hold it up and turn slowly around.'", "pt": "O pai pôs um candeeiro no canto a fazer de Sol e deu ao Lumi uma bola a fazer de Lua. 'Levanta-a e roda devagarinho.'", "he": "אבא שם מנורה בפינה בתור השמש ונתן ללומי כדור בתור הירח. 'תרים אותו ותסתובב לאט.'"}},
+  {"scene": "🌑 ➡️ 🌕", "mood": "wow", "say": {"en": "As he turned, the lit part of the ball changed: a sliver, a half, full, then dark. 'The ball didn't change. My view did!'", "pt": "Enquanto rodava, a parte iluminada da bola mudava: uma lasca, metade, cheia, e depois escura. 'A bola não mudou. Mudou o que eu via!'", "he": "כשהוא הסתובב, החלק המואר של הכדור השתנה: פס דק, חצי, מלא, ואז חשוך. 'הכדור לא השתנה. מה שאני רואה השתנה!'"}}],
+ "reveal": {"en": "The Sun always lights half of the Moon. As the Moon travels around Earth, about once a month, we see more or less of that bright half. It doesn't make its own light: moonlight is sunlight bouncing off it!", "pt": "O Sol ilumina sempre metade da Lua. Enquanto a Lua anda à volta da Terra, mais ou menos uma vez por mês, vemos mais ou menos dessa metade iluminada. A Lua não tem luz própria: o luar é luz do sol refletida!", "he": "השמש תמיד מאירה חצי מהירח. בזמן שהירח מקיף את כדור הארץ, בערך פעם בחודש, אנחנו רואים יותר או פחות מהחצי המואר. לירח אין אור משלו: אור הירח הוא אור שמש שמשתקף ממנו!"},
+ "mission": {"en": "Look at the Moon tonight and draw its shape. Look again in three days. How did it change?", "pt": "Olha para a Lua hoje à noite e desenha a forma dela. Volta a olhar daqui a três dias. Como mudou?", "he": "תסתכלו על הירח הלילה ותציירו את הצורה שלו. תסתכלו שוב בעוד שלושה ימים. איך הוא השתנה?"},
+ "dinner": {"en": "What shape was the Moon last time you saw it?", "pt": "Que forma tinha a Lua da última vez que a viste?", "he": "איזו צורה הייתה לירח בפעם האחרונה שראיתם אותו?"}
+},
+{
+ "id": "birds-are-dinosaurs", "schema": 1, "n": 145, "cat": "nature", "emoji": "🦖",
+ "title": {"en": "Dinosaurs are still here", "pt": "Os dinossauros ainda cá estão", "he": "הדינוזאורים עדיין כאן"},
+ "idea": {"en": "Birds are the living relatives of dinosaurs. The pigeon in the park has dinosaur ancestors!", "pt": "As aves são parentes vivos dos dinossauros. O pombo do parque tem antepassados dinossauros!", "he": "ציפורים הן הקרובות החיות של הדינוזאורים. ליונה בפארק יש אבות קדמונים דינוזאורים!"},
+ "hook": {"en": "Which animal alive today is the closest relative of T. rex?", "pt": "Que animal vivo hoje é o parente mais próximo do T. rex?", "he": "איזה בעל חיים שחי היום הוא הקרוב הכי קרוב של הטי-רקס?"},
+ "options": [
+  {"en": "A crocodile", "pt": "Um crocodilo", "he": "תנין"},
+  {"en": "A chicken", "pt": "Uma galinha", "he": "תרנגולת"},
+  {"en": "A lizard", "pt": "Um lagarto", "he": "לטאה"}],
+ "answer": 1,
+ "story": [
+  {"scene": "🐔 👀", "mood": "curious", "say": {"en": "At the farm, Lumi watched a chicken walk. Scaly feet, sharp claws, a stiff little head that jerks around. Hmm...", "pt": "Na quinta, o Lumi ficou a ver uma galinha a andar. Patas com escamas, garras afiadas, uma cabecinha que se mexe aos solavancos. Hum...", "he": "בחווה לומי הסתכל על תרנגולת הולכת. רגליים עם קשקשים, טפרים חדים, ראש קטן שזז בתנועות חדות. הממ..."}},
+  {"scene": "🦖 🦴 🪶", "mood": "wow", "say": {"en": "At the museum, he saw a dinosaur fossil with marks of feathers! And its feet looked just like the chicken's.", "pt": "No museu, viu um fóssil de dinossauro com marcas de penas! E as patas eram iguaizinhas às da galinha.", "he": "במוזיאון הוא ראה מאובן של דינוזאור עם סימנים של נוצות! והרגליים שלו נראו בדיוק כמו של התרנגולת."}},
+  {"scene": "🐦 🦖 💡", "mood": "happy", "say": {"en": "'Birds didn't come after dinosaurs,' said the guide. 'Birds ARE dinosaurs, the ones that survived!'", "pt": "'As aves não vieram depois dos dinossauros', disse a guia. 'As aves SÃO dinossauros, os que sobreviveram!'", "he": "'ציפורים לא באו אחרי הדינוזאורים,' אמרה המדריכה. 'ציפורים הן דינוזאורים, אלה ששרדו!'"}}],
+ "reveal": {"en": "About 66 million years ago, most dinosaurs died out. But one group, small feathered dinosaurs, survived and became today's birds. Scientists found that chickens are among T. rex's closest living relatives.", "pt": "Há cerca de 66 milhões de anos, a maioria dos dinossauros desapareceu. Mas um grupo, pequenos dinossauros com penas, sobreviveu e deu origem às aves de hoje. Os cientistas descobriram que as galinhas estão entre os parentes vivos mais próximos do T. rex.", "he": "לפני בערך 66 מיליון שנה רוב הדינוזאורים נכחדו. אבל קבוצה אחת, דינוזאורים קטנים עם נוצות, שרדה והפכה לציפורים של היום. מדענים גילו שתרנגולות הן מהקרובות החיות הכי קרובות של הטי-רקס."},
+ "mission": {"en": "Watch a bird walk, hop or eat. What about it reminds you of a dinosaur?", "pt": "Observa uma ave a andar, a saltitar ou a comer. O que é que nela te lembra um dinossauro?", "he": "תסתכלו על ציפור הולכת, מקפצת או אוכלת. מה בה מזכיר לכם דינוזאור?"},
+ "dinner": {"en": "If you had a pet dinosaur, which one would it be?", "pt": "Se tivesses um dinossauro de estimação, qual era?", "he": "אם היה לכם דינוזאור מחמד, איזה הוא היה?"}
+},
+{
+ "id": "hungry-brain", "schema": 1, "n": 146, "cat": "body", "emoji": "🧠",
+ "title": {"en": "Your hungry brain", "pt": "O teu cérebro esfomeado", "he": "המוח הרעב שלכם"},
+ "idea": {"en": "Your brain is small, but it uses about a fifth of all your body's energy. Food and sleep keep it running.", "pt": "O cérebro é pequeno, mas gasta cerca de um quinto de toda a energia do corpo. A comida e o sono mantêm-no a funcionar.", "he": "המוח קטן, אבל הוא משתמש בערך בחמישית מכל האנרגיה של הגוף. אוכל ושינה שומרים עליו פועל."},
+ "hook": {"en": "Your brain weighs about as much as a bag of sugar. How much of your energy does it use?", "pt": "O cérebro pesa mais ou menos o mesmo que um pacote de açúcar. Quanta da tua energia gasta?", "he": "המוח שוקל בערך כמו שקית סוכר. כמה מהאנרגיה שלכם הוא משתמש?"},
+ "options": [
+  {"en": "Almost none", "pt": "Quase nenhuma", "he": "כמעט כלום"},
+  {"en": "About a fifth", "pt": "Cerca de um quinto", "he": "בערך חמישית"},
+  {"en": "All of it", "pt": "Toda", "he": "את כולה"}],
+ "answer": 1,
+ "story": [
+  {"scene": "🥣 ❌ 📚 😵", "mood": "sleepy", "say": {"en": "Lumi skipped breakfast. By the middle of the morning, he couldn't concentrate. The letters wobbled and his head felt foggy.", "pt": "O Lumi não tomou o pequeno-almoço. A meio da manhã, já não se conseguia concentrar. As letras tremiam e a cabeça parecia nevoeiro.", "he": "לומי דילג על ארוחת הבוקר. באמצע הבוקר הוא כבר לא הצליח להתרכז. האותיות התנדנדו והראש הרגיש מעורפל."}},
+  {"scene": "🍎 🥪 🧠", "mood": "curious", "say": {"en": "At break he ate an apple and a sandwich. Ten minutes later, the fog lifted. 'My brain was hungry!'", "pt": "No intervalo comeu uma maçã e uma sandes. Dez minutos depois, o nevoeiro levantou. 'O meu cérebro tinha fome!'", "he": "בהפסקה הוא אכל תפוח וכריך. עשר דקות אחר כך הערפל התפזר. 'המוח שלי היה רעב!'"}},
+  {"scene": "🧠 ⚡ 💡", "mood": "wow", "say": {"en": "Even when you're sitting still, your brain is busy: thinking, seeing, remembering, keeping your heart beating. That takes lots of energy.", "pt": "Mesmo quando estás quieto, o cérebro está ocupado: a pensar, a ver, a lembrar, a manter o coração a bater. Isso gasta muita energia.", "he": "גם כשיושבים בשקט, המוח עסוק: חושב, רואה, זוכר, שומר על הלב פועם. זה לוקח הרבה אנרגיה."}}],
+ "reveal": {"en": "Your brain is only about 2 percent of your body's weight, but it uses around 20 percent of your energy. Regular meals, water and good sleep help it work at its best.", "pt": "O cérebro é só cerca de 2 por cento do peso do corpo, mas gasta à volta de 20 por cento da energia. Refeições a horas, água e dormir bem ajudam-no a funcionar no seu melhor.", "he": "המוח הוא רק בערך 2 אחוז ממשקל הגוף, אבל הוא משתמש בבערך 20 אחוז מהאנרגיה. ארוחות קבועות, מים ושינה טובה עוזרים לו לעבוד במיטבו."},
+ "mission": {"en": "Notice how your brain feels before and after a meal today. Is there a difference?", "pt": "Repara hoje como sentes o cérebro antes e depois de uma refeição. Há diferença?", "he": "שימו לב היום איך המוח מרגיש לפני ואחרי ארוחה. יש הבדל?"},
+ "dinner": {"en": "What's your favourite breakfast for a busy brain?", "pt": "Qual é o teu pequeno-almoço preferido para um cérebro ocupado?", "he": "מה ארוחת הבוקר האהובה עליכם בשביל מוח עסוק?"}
+},
+{
+ "id": "average", "schema": 1, "n": 147, "cat": "math", "emoji": "⚖️",
+ "title": {"en": "The fair-share number", "pt": "O número da partilha justa", "he": "מספר החלוקה השווה"},
+ "idea": {"en": "An average is the amount each one would have if everything were shared out equally.", "pt": "A média é a quantidade que cada um teria se tudo fosse dividido por igual.", "he": "ממוצע זה הכמות שכל אחד היה מקבל אם היו מחלקים הכול שווה בשווה."},
+ "hook": {"en": "Lumi has 2 sweets, his sister 4, his cousin 6. If they share them equally, how many does each get?", "pt": "O Lumi tem 2 rebuçados, a irmã 4, o primo 6. Se os dividirem por igual, com quantos fica cada um?", "he": "ללומי יש 2 סוכריות, לאחותו 4, לבן הדוד 6. אם יחלקו שווה בשווה, כמה כל אחד יקבל?"},
+ "options": [
+  {"en": "2", "pt": "2", "he": "2"},
+  {"en": "4", "pt": "4", "he": "4"},
+  {"en": "6", "pt": "6", "he": "6"}],
+ "answer": 1,
+ "story": [
+  {"scene": "🍬🍬 🍬🍬🍬🍬 🍬🍬🍬🍬🍬🍬", "mood": "think", "say": {"en": "Lumi had 2 sweets, his sister 4, his cousin 6. 'Not fair!' said Lumi. Grandma said: 'Put them all in the middle.'", "pt": "O Lumi tinha 2 rebuçados, a irmã 4, o primo 6. 'Não é justo!', disse o Lumi. A avó disse: 'Ponham-nos todos no meio.'", "he": "ללומי היו 2 סוכריות, לאחותו 4, לבן הדוד 6. 'לא הוגן!' אמר לומי. סבתא אמרה: 'שימו את כולן באמצע.'"}},
+  {"scene": "🍬 ×12", "mood": "curious", "say": {"en": "Twelve sweets in a pile. Then one for you, one for you, one for you... until the pile was empty.", "pt": "Doze rebuçados num monte. Depois um para ti, um para ti, um para ti... até o monte acabar.", "he": "שתים עשרה סוכריות בערימה. ואז אחת לך, אחת לך, אחת לך... עד שהערימה נגמרה."}},
+  {"scene": "🍬🍬🍬🍬 ×3 😊", "mood": "happy", "say": {"en": "Everyone got 4! 'Four is the average,' said Grandma. 'It's the fair-share number.'", "pt": "Ficaram todos com 4! 'Quatro é a média', disse a avó. 'É o número da partilha justa.'", "he": "כל אחד קיבל 4! 'ארבע זה הממוצע,' אמרה סבתא. 'זה מספר החלוקה השווה.'"}}],
+ "reveal": {"en": "To find an average, add everything together, then divide by how many there are. Twelve sweets divided by three children is four. Averages help us compare things, like the average temperature in summer.", "pt": "Para calcular a média, soma-se tudo e divide-se pelo número de partes. Doze rebuçados a dividir por três crianças dá quatro. As médias ajudam a comparar coisas, como a temperatura média no verão.", "he": "כדי למצוא ממוצע, מחברים הכול ואז מחלקים במספר החלקים. שתים עשרה סוכריות לחלק לשלושה ילדים זה ארבע. ממוצעים עוזרים להשוות דברים, כמו הטמפרטורה הממוצעת בקיץ."},
+ "mission": {"en": "Count the pencils (or toys) each person in the family has. What's the fair-share number?", "pt": "Conta quantos lápis (ou brinquedos) tem cada pessoa da família. Qual é o número da partilha justa?", "he": "תספרו כמה עפרונות (או צעצועים) יש לכל אחד במשפחה. מה מספר החלוקה השווה?"},
+ "dinner": {"en": "What's the average age of the people at the table? Work it out together!", "pt": "Qual é a idade média das pessoas à mesa? Calculem juntos!", "he": "מה הגיל הממוצע של האנשים ליד השולחן? תחשבו ביחד!"}
+},
+{
+ "id": "look-closer", "schema": 1, "n": 148, "cat": "creativity", "emoji": "🔍",
+ "title": {"en": "Look closer", "pt": "Olhar com atenção", "he": "להסתכל מקרוב"},
+ "idea": {"en": "Artists and scientists both start the same way: by looking very carefully at what's really there.", "pt": "Os artistas e os cientistas começam da mesma maneira: a olhar com muita atenção para o que lá está mesmo.", "he": "אמנים ומדענים מתחילים באותה דרך: מסתכלים טוב טוב על מה שבאמת נמצא שם."},
+ "hook": {"en": "Draw a leaf from memory, or draw a real leaf while looking at it. Which will be more interesting?", "pt": "Desenhar uma folha de memória, ou desenhar uma folha a sério a olhar para ela. O que fica mais interessante?", "he": "לצייר עלה מהזיכרון, או לצייר עלה אמיתי בזמן שמסתכלים עליו. מה ייצא יותר מעניין?"},
+ "options": [
+  {"en": "From memory", "pt": "De memória", "he": "מהזיכרון"},
+  {"en": "Looking at a real one", "pt": "A olhar para uma a sério", "he": "בזמן שמסתכלים על אמיתי"}],
+ "answer": 1,
+ "story": [
+  {"scene": "🍃 ✏️", "mood": "think", "say": {"en": "Lumi drew a leaf without looking: a green oval with a line in the middle. Done in five seconds.", "pt": "O Lumi desenhou uma folha sem olhar: uma oval verde com uma linha no meio. Pronto em cinco segundos.", "he": "לומי צייר עלה בלי להסתכל: אליפסה ירוקה עם קו באמצע. מוכן בחמש שניות."}},
+  {"scene": "🍂 🔍 👀", "mood": "curious", "say": {"en": "Then he picked a real leaf and looked closely. Tiny veins like rivers. A hole where a bug had eaten. Edges like a saw. Five different greens!", "pt": "Depois apanhou uma folha a sério e olhou bem. Veias pequeninas como rios. Um buraco onde um bicho tinha comido. Bordas como uma serra. Cinco verdes diferentes!", "he": "אחר כך הוא הרים עלה אמיתי והסתכל מקרוב. עורקים קטנים כמו נהרות. חור שחרק אכל. שוליים כמו מסור. חמישה גוונים של ירוק!"}},
+  {"scene": "🖼️ 🍃 😮", "mood": "wow", "say": {"en": "His second drawing took twenty minutes, and it was amazing. 'I've seen leaves all my life,' he said, 'but I never really looked.'", "pt": "O segundo desenho demorou vinte minutos, e ficou espantoso. 'Vi folhas a vida toda', disse ele, 'mas nunca tinha olhado mesmo.'", "he": "הציור השני לקח עשרים דקות, והוא היה מדהים. 'ראיתי עלים כל החיים,' הוא אמר, 'אבל אף פעם לא באמת הסתכלתי.'"}}],
+ "reveal": {"en": "Our brains usually see a quick 'idea' of a thing, not the thing itself. Slowing down and really looking shows surprising details. Painters, inventors and nature scientists all train this skill.", "pt": "O cérebro costuma ver uma 'ideia' rápida das coisas, e não a coisa em si. Abrandar e olhar a sério mostra pormenores surpreendentes. Os pintores, os inventores e os cientistas da natureza treinam todos esta habilidade.", "he": "המוח בדרך כלל רואה 'רעיון' מהיר של דבר, ולא את הדבר עצמו. להאט ולהסתכל באמת מגלה פרטים מפתיעים. ציירים, ממציאים וחוקרי טבע כולם מתאמנים במיומנות הזאת."},
+ "mission": {"en": "Pick something small from outside: a leaf, a stone, a shell. Look at it for two minutes, then draw it in detail.", "pt": "Escolhe uma coisa pequena lá de fora: uma folha, uma pedra, uma concha. Olha para ela dois minutos e depois desenha-a com pormenor.", "he": "תבחרו משהו קטן מבחוץ: עלה, אבן, צדף. תסתכלו עליו שתי דקות, ואז תציירו אותו עם כל הפרטים."},
+ "dinner": {"en": "Close your eyes: what colour is the plate in front of you? Now look. Were you right?", "pt": "Fecha os olhos: de que cor é o prato à tua frente? Agora olha. Acertaste?", "he": "תעצמו עיניים: באיזה צבע הצלחת שמולכם? עכשיו תסתכלו. צדקתם?"}
+},
+{
+ "id": "kind-when-away", "schema": 1, "n": 149, "cat": "ethics", "emoji": "🤐",
+ "title": {"en": "Kind when they're not there", "pt": "Simpático mesmo quando não estão", "he": "לדבר יפה גם כשהם לא כאן"},
+ "idea": {"en": "Talk about people as if they could hear you. Being kind behind someone's back is a true test of kindness.", "pt": "Fala das pessoas como se elas te pudessem ouvir. Ser simpático pelas costas é um verdadeiro teste à gentileza.", "he": "לדבר על אנשים כאילו הם יכולים לשמוע. להיות נחמדים מאחורי הגב זה מבחן אמיתי לטוב לב."},
+ "hook": {"en": "Some kids are making fun of a classmate who isn't there. Does it hurt if she never finds out?", "pt": "Uns miúdos estão a gozar com uma colega que não está lá. Faz mal se ela nunca souber?", "he": "כמה ילדים צוחקים על חברה לכיתה שלא נמצאת. זה פוגע אם היא אף פעם לא תדע?"},
+ "options": [
+  {"en": "No, she'll never know", "pt": "Não, ela nunca vai saber", "he": "לא, היא אף פעם לא תדע"},
+  {"en": "Yes, it still matters", "pt": "Sim, continua a importar", "he": "כן, זה עדיין חשוב"}],
+ "answer": 1,
+ "story": [
+  {"scene": "🗣️😂 🚶‍♀️", "mood": "think", "say": {"en": "At break, some kids laughed about a girl's new glasses. She wasn't there. Lumi laughed a little too.", "pt": "No intervalo, uns miúdos riram-se dos óculos novos de uma menina. Ela não estava lá. O Lumi também se riu um bocadinho.", "he": "בהפסקה כמה ילדים צחקו על המשקפיים החדשים של ילדה. היא לא הייתה שם. גם לומי צחק קצת."}},
+  {"scene": "🤔 💭", "mood": "curious", "say": {"en": "Later he wondered: 'What do they say about me when I'm not there?' His tummy felt strange.", "pt": "Mais tarde pensou: 'O que dirão de mim quando eu não estou?' Sentiu a barriga esquisita.", "he": "אחר כך הוא תהה: 'מה הם אומרים עליי כשאני לא שם?' הבטן שלו הרגישה מוזר."}},
+  {"scene": "👓 🙂 💬", "mood": "happy", "say": {"en": "Next time it started, Lumi said: 'I actually think her glasses are cool.' The joke stopped. Nobody laughed at the glasses again.", "pt": "Da vez seguinte que começou, o Lumi disse: 'Eu até acho os óculos dela fixes.' A piada parou. Ninguém voltou a gozar com os óculos.", "he": "בפעם הבאה שזה התחיל, לומי אמר: 'אני דווקא חושב שהמשקפיים שלה מגניבים.' הבדיחה נעצרה. אף אחד לא צחק שוב על המשקפיים."}}],
+ "reveal": {"en": "Unkind talk spreads and often reaches the person in the end. It also makes everyone wonder what's said about them. A good rule: if you wouldn't say it to their face, don't say it behind their back.", "pt": "A conversa maldosa espalha-se e muitas vezes chega à pessoa no fim. E também faz toda a gente pensar no que dirão sobre si. Uma boa regra: se não o dizias à frente da pessoa, não o digas nas costas dela.", "he": "דיבור לא נחמד מתפשט, והרבה פעמים מגיע בסוף לאדם עצמו. הוא גם גורם לכולם לתהות מה אומרים עליהם. כלל טוב: אם לא הייתם אומרים את זה בפנים, אל תגידו את זה מאחורי הגב."},
+ "mission": {"en": "Today, say something kind about someone who isn't in the room.", "pt": "Hoje, diz uma coisa simpática sobre alguém que não esteja na sala.", "he": "היום, תגידו משהו נחמד על מישהו שלא נמצא בחדר."},
+ "dinner": {"en": "Say something nice about a family member who isn't at the table tonight.", "pt": "Digam uma coisa simpática sobre alguém da família que não esteja hoje à mesa.", "he": "תגידו משהו נחמד על בן משפחה שלא יושב איתנו הערב."}
+},
+{
+ "id": "kind-self-talk", "schema": 1, "n": 150, "cat": "growth", "emoji": "💬",
+ "title": {"en": "Talk to yourself like a friend", "pt": "Fala contigo como com um amigo", "he": "לדבר לעצמך כמו לחבר"},
+ "idea": {"en": "The words you say to yourself in your head matter. Speak to yourself the way you'd speak to a good friend.", "pt": "As palavras que dizes a ti próprio na cabeça são importantes. Fala contigo como falarias com um bom amigo.", "he": "המילים שאנחנו אומרים לעצמנו בראש חשובות. לדבר לעצמנו כמו שהיינו מדברים לחבר טוב."},
+ "hook": {"en": "Lumi misses an easy goal. Which thought helps him play better next time?", "pt": "O Lumi falha um golo fácil. Que pensamento o ajuda a jogar melhor da próxima vez?", "he": "לומי מפספס גול קל. איזו מחשבה תעזור לו לשחק טוב יותר בפעם הבאה?"},
+ "options": [
+  {"en": "'I'm useless!'", "pt": "'Não presto para nada!'", "he": "'אני גרוע!'"},
+  {"en": "'Unlucky. Next time, look up first.'", "pt": "'Azar. Para a próxima, olho primeiro.'", "he": "'לא הסתדר. בפעם הבאה, להרים קודם את הראש.'"}],
+ "answer": 1,
+ "story": [
+  {"scene": "⚽ 🥅 ❌", "mood": "think", "say": {"en": "The ball rolled past the goal. 'I'm so bad at this,' Lumi whispered. 'I always mess up.' He felt heavier with every word.", "pt": "A bola passou ao lado da baliza. 'Sou tão mau nisto', sussurrou o Lumi. 'Estrago sempre tudo.' A cada palavra sentia-se mais pesado.", "he": "הכדור התגלגל ליד השער. 'אני כל כך גרוע בזה,' לחש לומי. 'אני תמיד מפשל.' עם כל מילה הוא הרגיש כבד יותר."}},
+  {"scene": "🧒 💬 🧒", "mood": "curious", "say": {"en": "Then he imagined his best friend missing that goal. Would he say 'you're bad'? No way! He'd say 'unlucky, you'll get the next one'.", "pt": "Depois imaginou o melhor amigo a falhar aquele golo. Ia dizer-lhe 'és mau'? Nem pensar! Ia dizer 'azar, marcas o próximo'.", "he": "ואז הוא דמיין את החבר הכי טוב שלו מפספס את הגול הזה. הוא היה אומר לו 'אתה גרוע'? בחיים לא! הוא היה אומר 'לא נורא, את הבא תכניס'."}},
+  {"scene": "⚽ 🥅 🎉", "mood": "happy", "say": {"en": "So he said it to himself: 'Unlucky. Look up first.' Ten minutes later: goal! His own words had helped him.", "pt": "Então disse isso a si próprio: 'Azar. Olha primeiro.' Dez minutos depois: golo! As suas próprias palavras tinham-no ajudado.", "he": "אז הוא אמר את זה לעצמו: 'לא הסתדר. להרים קודם את הראש.' עשר דקות אחר כך: גול! המילים שלו עצמו עזרו לו."}}],
+ "reveal": {"en": "Everyone has a voice in their head. When it's harsh, we feel worse and try less. When it's kind and helpful, we keep going. You can't always choose your first thought, but you can choose the next one.", "pt": "Toda a gente tem uma voz dentro da cabeça. Quando é dura, sentimo-nos pior e esforçamo-nos menos. Quando é simpática e útil, continuamos. Nem sempre escolhes o primeiro pensamento, mas podes escolher o seguinte.", "he": "לכל אחד יש קול בראש. כשהוא קשוח, אנחנו מרגישים רע יותר ומתאמצים פחות. כשהוא נחמד ומועיל, אנחנו ממשיכים. לא תמיד בוחרים את המחשבה הראשונה, אבל אפשר לבחור את הבאה."},
+ "mission": {"en": "Next time you think something mean about yourself, ask: 'What would I say to a friend?' Then say that instead.", "pt": "Da próxima vez que pensares uma coisa má sobre ti, pergunta: 'O que diria eu a um amigo?' E diz isso em vez disso.", "he": "בפעם הבאה שאתם חושבים משהו רע על עצמכם, תשאלו: 'מה הייתי אומר לחבר?' ותגידו את זה במקום."},
+ "dinner": {"en": "What's a kind sentence you could say to yourself when things go wrong?", "pt": "Que frase simpática podes dizer a ti próprio quando as coisas correm mal?", "he": "איזה משפט נחמד אתם יכולים להגיד לעצמכם כשמשהו משתבש?"}
+}
+]
