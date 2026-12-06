@@ -88,6 +88,18 @@ export function setMission(p, id, done) {
   s.mission = done;
 }
 
+// Parent override: today's concept goes into the album (if it isn't already) and the next
+// concept in line opens now. Can be used more than once a day. Returns the new id, or null.
+export function unlockNext(p, concepts, date = lisbonDate()) {
+  ensureToday(p, concepts, date);
+  if (p.today.id && !isCollected(p, p.today.id)) markCollected(p, p.today.id, date);
+  const next = ordered(concepts).find((c) => !st(p, c.id).collected);
+  p.today = { date, id: next ? next.id : null };
+  return p.today.id;
+}
+
+export const validPin = (s) => /^\d{4}$/.test(String(s ?? ''));
+
 // Album: collected concepts in the order they were collected.
 export function album(p, concepts) {
   return ordered(concepts)

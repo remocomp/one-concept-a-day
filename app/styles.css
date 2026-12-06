@@ -158,3 +158,13 @@ svg { display: block; }
 .ask-head .ccard .ct { font-size: 10px; }
 .ask-head .ccard .em { font-size: 30px; }
 .ask-head .ccard .cat { display: none; }
+.parents summary { min-height: 40px; display: flex; align-items: center; }
+.pinform { margin-top: 14px; display: flex; flex-direction: column; gap: 10px; }
+.pinform label { font-weight: 800; }
+.pinrow { display: flex; gap: 10px; flex-wrap: wrap; }
+.pin { width: 110px; min-height: 54px; border-radius: 16px; border: 3px solid var(--line); font: inherit; font-size: 24px; text-align: center; letter-spacing: .3em; background: #fff; color: var(--ink); }
+.pin:focus { outline: none; border-color: var(--cc); }
+.pmsg { color: #A3261A !important; font-weight: 800; margin-top: 0 !important; }
+.linkbtn { margin-top: 10px; text-decoration: underline; color: var(--muted); font-weight: 700; }
+.parents .go.wide { margin-top: 14px; }
+.parents .alt { margin-top: 14px; min-height: 48px; font-size: 16px; margin-inline-end: 10px; }

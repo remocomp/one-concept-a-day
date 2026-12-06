@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {
   newProfile, migrate, ensureToday, canOpen, markOpened, markCollected, setGuess, setMission,
-  album, todayDone, pendingMission, lisbonDate, resetProgress, schemaCompatible
+  album, todayDone, pendingMission, lisbonDate, resetProgress, schemaCompatible, unlockNext, validPin, isCollected
 } from '../app/logic.js';
 
 const C = [
@@ -90,6 +90,26 @@ test('migrate and reset keep settings', () => {
   assert.equal(r.settings.read, 'he');
   assert.deepEqual(r.seen, {});
   assert.equal(migrate(null).v, 1);
+});
+
+test('parent unlock opens the next concept today, and again if asked', () => {
+  const p = newProfile();
+  ensureToday(p, C, '2026-12-06');
+  markOpened(p, 'a', '2026-12-06'); // a concept the child had already seen
+  assert.equal(unlockNext(p, C, '2026-12-06'), 'b');
+  assert.equal(isCollected(p, 'a'), true, 'the skipped concept goes into the album');
+  assert.equal(canOpen(p, 'b', '2026-12-06'), true);
+  assert.equal(ensureToday(p, C, '2026-12-06'), 'b', 'stays for the rest of the day');
+  markCollected(p, 'b', '2026-12-06');
+  assert.equal(unlockNext(p, C, '2026-12-06'), 'c', 'a second extra concept the same day');
+  assert.equal(ensureToday(p, C, '2026-12-07'), 'c', 'tomorrow continues from where we are');
+});
+
+test('parent code is exactly four digits', () => {
+  assert.equal(validPin('1234'), true);
+  assert.equal(validPin('123'), false);
+  assert.equal(validPin('12a4'), false);
+  assert.equal(validPin(null), false);
 });
 
 test('schema check', () => {

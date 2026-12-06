@@ -220,9 +220,9 @@
   "he": "להורים"
  },
  "parentsNote": {
-  "en": "One new concept a day, Lisbon time. A missed day loses nothing: the next concept waits. Cards already collected can be replayed any time.",
-  "pt": "Um conceito novo por dia, hora de Lisboa. Se falharem um dia, não perdem nada: o próximo conceito fica à espera. Os cartões já ganhos podem ser revistos a qualquer hora.",
-  "he": "מושג חדש אחד ביום, לפי שעון ליסבון. יום שפספסו לא הולך לאיבוד: המושג הבא מחכה. אפשר לחזור לקלפים שכבר נאספו בכל זמן."
+  "en": "One new concept a day, Lisbon time. A missed day loses nothing: the next concept waits. Collected cards can be replayed any time. If your child already saw today's concept, you can open the next one here.",
+  "pt": "Um conceito novo por dia, hora de Lisboa. Se falharem um dia, não perdem nada: o próximo conceito fica à espera. Os cartões já ganhos podem ser revistos a qualquer hora. Se a criança já viu o conceito de hoje, podem abrir o seguinte aqui.",
+  "he": "מושג חדש אחד ביום, לפי שעון ליסבון. יום שפספסו לא הולך לאיבוד: המושג הבא מחכה. אפשר לחזור לקלפים שכבר נאספו בכל זמן. אם הילד כבר ראה את המושג של היום, אפשר לפתוח מכאן את הבא."
  },
  "waitingCount": {
   "en": "{n} concepts still waiting",
@@ -318,5 +318,65 @@
   "en": "Growing up",
   "pt": "Crescer",
   "he": "לגדול"
+ },
+ "ok": {
+  "en": "OK",
+  "pt": "OK",
+  "he": "אישור"
+ },
+ "setCode": {
+  "en": "Choose a 4 digit parent code (type it twice)",
+  "pt": "Escolham um código de pais com 4 algarismos (escrevam-no duas vezes)",
+  "he": "בחרו קוד הורים בן 4 ספרות (הקלידו אותו פעמיים)"
+ },
+ "enterCode": {
+  "en": "Enter the parent code",
+  "pt": "Escrevam o código de pais",
+  "he": "הקלידו את קוד ההורים"
+ },
+ "wrongCode": {
+  "en": "Wrong code",
+  "pt": "Código errado",
+  "he": "קוד שגוי"
+ },
+ "codeFormat": {
+  "en": "The code must be exactly 4 digits",
+  "pt": "O código tem de ter exatamente 4 algarismos",
+  "he": "הקוד חייב להיות בדיוק 4 ספרות"
+ },
+ "codeMismatch": {
+  "en": "The two codes are not the same",
+  "pt": "Os dois códigos não são iguais",
+  "he": "שני הקודים לא זהים"
+ },
+ "forgotCode": {
+  "en": "Forgot the code?",
+  "pt": "Esqueceram-se do código?",
+  "he": "שכחתם את הקוד?"
+ },
+ "forgotQ": {
+  "en": "To choose a new code, answer: 12 × 7 = ?",
+  "pt": "Para escolher um código novo, respondam: 12 × 7 = ?",
+  "he": "כדי לבחור קוד חדש, ענו: 12 × 7 = ?"
+ },
+ "wrongAnswer": {
+  "en": "Not right, try again",
+  "pt": "Não está certo, tentem outra vez",
+  "he": "לא נכון, נסו שוב"
+ },
+ "changeCode": {
+  "en": "Change the code",
+  "pt": "Mudar o código",
+  "he": "שינוי הקוד"
+ },
+ "unlockNext": {
+  "en": "Open the next concept now",
+  "pt": "Abrir já o próximo conceito",
+  "he": "לפתוח עכשיו את המושג הבא"
+ },
+ "unlockNote": {
+  "en": "Today's concept goes into the album and the next one opens on the home screen. Tomorrow continues from there.",
+  "pt": "O conceito de hoje vai para o álbum e o seguinte abre no ecrã inicial. Amanhã continua a partir daí.",
+  "he": "המושג של היום נכנס לאלבום, והבא נפתח במסך הבית. מחר ממשיכים משם."
  }
 }

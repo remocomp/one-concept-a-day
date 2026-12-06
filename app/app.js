@@ -1,6 +1,6 @@
 import {
   lisbonDate, newProfile, migrate, resetProgress, ensureToday, canOpen, isCollected, markOpened,
-  setGuess, markCollected, setMission, album, todayDone, pendingMission, schemaCompatible
+  setGuess, markCollected, setMission, album, todayDone, pendingMission, schemaCompatible, unlockNext, validPin
 } from './logic.js';
 import { lumi } from './mascot.js';
 
@@ -326,6 +326,29 @@ function cardView(c) {
     </div></section>`;
 }
 
+// The parents area sits behind a 4 digit code that the parents choose.
+function pinForm(id, label, { confirm = false } = {}) {
+  const field = (name, ph) => `<input class="pin" name="${name}" type="password" inputmode="numeric" pattern="[0-9]*" maxlength="4" autocomplete="off" placeholder="${ph}" aria-label="${esc(label)}">`;
+  return `<form class="pinform" data-form="${id}"><label>${esc(label)}</label>
+    <div class="pinrow">${field('a', '••••')}${confirm ? field('b', '••••') : ''}<button class="go" type="submit">${esc(t('ok'))}</button></div>
+    ${view.pMsg ? `<p class="pmsg">${esc(t(view.pMsg))}</p>` : ''}</form>`;
+}
+
+function parentsPanel(waiting) {
+  const pin = profile.settings.parentPin;
+  if (!pin || view.pState === 'set') return pinForm('set', t('setCode'), { confirm: true });
+  if (view.pState === 'forgot') return pinForm('forgot', t('forgotQ'));
+  if (!view.pOk) {
+    return `${pinForm('enter', t('enterCode'))}<button class="linkbtn" data-act="pForgot">${esc(t('forgotCode'))}</button>`;
+  }
+  return `<p>${esc(t('parentsNote'))}</p>
+    <p><b>${esc(t('waitingCount', { n: waiting }))}</b></p>
+    ${waiting ? `<button class="go wide" data-act="unlockNext">🔓 ${esc(t('unlockNext'))}</button><p class="small">${esc(t('unlockNote'))}</p>` : ''}
+    <button class="alt" data-act="pChange">${esc(t('changeCode'))}</button>
+    <button class="danger" data-act="reset">${esc(resetArmed ? t('resetConfirm') : t('resetProgress'))}</button>
+    <p class="ver">${esc(t('version'))}: ${esc(bundle.release)}</p>`;
+}
+
 function settingsView() {
   const row = (kind) => `<div class="langs">${LANGS.map((l) => `<button class="${profile.settings[kind] === l ? 'sel' : ''}" data-act="lang" data-kind="${kind}" data-l="${l}" lang="${l}">${LANG_LABEL[l]}</button>`).join('')}</div>`;
   const ar = profile.settings.autoRead;
@@ -337,11 +360,8 @@ function settingsView() {
       <h2>🔊 ${esc(t('listen'))}</h2>${row('listen')}
       <h2>🗣️ ${esc(t('autoRead'))}</h2>
       <div class="langs"><button class="${ar ? 'sel' : ''}" data-act="auto" data-v="1">${esc(t('on'))}</button><button class="${!ar ? 'sel' : ''}" data-act="auto" data-v="0">${esc(t('off'))}</button></div>
-      <details class="parents"><summary>${esc(t('forParents'))}</summary>
-        <p>${esc(t('parentsNote'))}</p>
-        <p><b>${esc(t('waitingCount', { n: waiting }))}</b></p>
-        <button class="danger" data-act="reset">${esc(resetArmed ? t('resetConfirm') : t('resetProgress'))}</button>
-        <p class="ver">${esc(t('version'))}: ${esc(bundle.release)}</p>
+      <details class="parents"${view.pOpen ? ' open' : ''}><summary data-act="pToggle">🔒 ${esc(t('forParents'))}</summary>
+        ${parentsPanel(waiting)}
       </details>
     </div></section>`;
 }
@@ -456,10 +476,45 @@ $app.addEventListener('click', (e) => {
         resetArmed = false; profile = resetProgress(profile); ensureToday(profile, concepts, today()); save();
         b.textContent = t('resetDone'); setTimeout(() => go({ name: 'home' }), 900); break;
       case 'reload': location.reload(); break;
+      case 'pToggle': e.preventDefault(); view.pOpen = !view.pOpen; view.pMsg = null; render(); $app.querySelector('.parents')?.scrollIntoView({ block: 'start' }); break;
+      case 'pForgot': view.pState = 'forgot'; view.pMsg = null; render(); $app.querySelector('.parents')?.scrollIntoView({ block: 'start' }); break;
+      case 'pChange': view.pState = 'set'; view.pMsg = null; render(); $app.querySelector('.parents')?.scrollIntoView({ block: 'start' }); break;
+      case 'unlockNext':
+        if (!view.pOk) break;
+        unlockNext(profile, concepts, today()); save(); prefetchAudio();
+        go({ name: 'home' });
+        break;
     }
   } finally {
     gesture = false;
   }
+});
+
+$app.addEventListener('submit', (e) => {
+  const f = e.target.closest('form[data-form]');
+  if (!f) return;
+  e.preventDefault();
+  const a = f.elements.a?.value.trim();
+  const b = f.elements.b?.value.trim();
+  view.pMsg = null;
+  switch (f.dataset.form) {
+    case 'set':
+      if (!validPin(a)) view.pMsg = 'codeFormat';
+      else if (a !== b) view.pMsg = 'codeMismatch';
+      else { profile.settings.parentPin = a; save(); view.pState = null; view.pOk = true; }
+      break;
+    case 'enter':
+      if (a === profile.settings.parentPin) view.pOk = true;
+      else view.pMsg = 'wrongCode';
+      break;
+    case 'forgot':
+      if (a === '84') { delete profile.settings.parentPin; save(); view.pState = 'set'; }
+      else view.pMsg = 'wrongAnswer';
+      break;
+  }
+  render();
+  $app.querySelector('.parents')?.scrollIntoView({ block: 'start' });
+  if (view.pMsg) $app.querySelector('.pin')?.focus();
 });
 
 // ---------- updates (service worker) ----------
