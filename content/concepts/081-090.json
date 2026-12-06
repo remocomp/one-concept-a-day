@@ -1,0 +1,807 @@
+[
+ {
+  "id": "asking-for-help",
+  "schema": 1,
+  "n": 81,
+  "cat": "people",
+  "emoji": "🙋",
+  "title": {
+   "en": "Asking for help is smart",
+   "pt": "Pedir ajuda é esperto",
+   "he": "לבקש עזרה זה חכם"
+  },
+  "idea": {
+   "en": "Asking for help isn't weak. It's how people learn faster and do things they couldn't do alone.",
+   "pt": "Pedir ajuda não é ser fraco. É assim que as pessoas aprendem mais depressa e fazem coisas que sozinhas não conseguiam.",
+   "he": "לבקש עזרה זו לא חולשה. ככה אנשים לומדים מהר יותר ועושים דברים שלא היו מצליחים לבד."
+  },
+  "hook": {
+   "en": "Lumi has been stuck on a puzzle for half an hour. What should he do?",
+   "pt": "O Lumi está há meia hora encravado num quebra-cabeças. O que deve fazer?",
+   "he": "לומי תקוע על פאזל כבר חצי שעה. מה הוא צריך לעשות?"
+  },
+  "options": [
+   {
+    "en": "Keep trying alone forever",
+    "pt": "Continuar sozinho para sempre",
+    "he": "להמשיך לנסות לבד לנצח"
+   },
+   {
+    "en": "Ask someone for a hint",
+    "pt": "Pedir uma pista a alguém",
+    "he": "לבקש ממישהו רמז"
+   },
+   {
+    "en": "Throw the puzzle away",
+    "pt": "Deitar o quebra-cabeças fora",
+    "he": "לזרוק את הפאזל"
+   }
+  ],
+  "answer": 1,
+  "story": [
+   {
+    "scene": "🧩 😤",
+    "mood": "think",
+    "say": {
+     "en": "Lumi was building a model ship. One piece just wouldn't fit. He didn't want to ask. 'Big kids don't need help,' he thought.",
+     "pt": "O Lumi estava a montar um barco. Havia uma peça que não encaixava. Não queria pedir. 'Os crescidos não precisam de ajuda', pensou.",
+     "he": "לומי בנה דגם של ספינה. חלק אחד פשוט לא נכנס. הוא לא רצה לבקש. 'ילדים גדולים לא צריכים עזרה,' הוא חשב."
+    }
+   },
+   {
+    "scene": "👨‍🚀 📡",
+    "mood": "curious",
+    "say": {
+     "en": "Then he remembered: astronauts have hundreds of helpers on the ground. Even the best football players have coaches.",
+     "pt": "Depois lembrou-se: os astronautas têm centenas de ajudantes em terra. Até os melhores jogadores de futebol têm treinadores.",
+     "he": "ואז הוא נזכר: לאסטרונאוטים יש מאות עוזרים על הקרקע. אפילו לשחקני הכדורגל הכי טובים יש מאמנים."
+    }
+   },
+   {
+    "scene": "⛵ 🤝",
+    "mood": "happy",
+    "say": {
+     "en": "'Can you help me with this bit?' Dad showed him one trick. Click! And now Lumi knew the trick forever.",
+     "pt": "'Podes ajudar-me nesta parte?' O pai mostrou-lhe um truque. Clique! E agora o Lumi ficou a saber o truque para sempre.",
+     "he": "'אתה יכול לעזור לי בחלק הזה?' אבא הראה לו טריק אחד. קליק! ועכשיו לומי ידע את הטריק לתמיד."
+    }
+   }
+  ],
+  "reveal": {
+   "en": "Trying hard first is good. But being stuck for a long time wastes energy. Smart people ask: 'Can you give me a hint?' And most people love being asked to help.",
+   "pt": "Esforçar-se primeiro é bom. Mas estar encravado muito tempo é gastar energia. As pessoas espertas perguntam: 'Podes dar-me uma pista?' E a maioria das pessoas adora que lhe peçam ajuda.",
+   "he": "לנסות קודם בעצמנו זה טוב. אבל להיות תקועים הרבה זמן מבזבז כוח. אנשים חכמים שואלים: 'אתה יכול לתת לי רמז?' ורוב האנשים אוהבים שמבקשים מהם עזרה."
+  },
+  "mission": {
+   "en": "Ask someone to teach you one small thing today: a word, a knot, a card trick.",
+   "pt": "Pede hoje a alguém que te ensine uma coisa pequena: uma palavra, um nó, um truque de cartas.",
+   "he": "תבקשו היום ממישהו ללמד אתכם דבר קטן אחד: מילה, קשר, קסם בקלפים."
+  },
+  "dinner": {
+   "en": "Grown ups: who helped you learn something important when you were young?",
+   "pt": "Adultos: quem vos ajudou a aprender uma coisa importante quando eram pequenos?",
+   "he": "מבוגרים: מי עזר לכם ללמוד משהו חשוב כשהייתם קטנים?"
+  }
+ },
+ {
+  "id": "shadows",
+  "schema": 1,
+  "n": 82,
+  "cat": "science",
+  "emoji": "👤",
+  "title": {
+   "en": "Where shadows come from",
+   "pt": "De onde vêm as sombras",
+   "he": "מאיפה באות צללים"
+  },
+  "idea": {
+   "en": "A shadow appears where your body blocks the light. When the sun is low, shadows are long.",
+   "pt": "Uma sombra aparece onde o corpo tapa a luz. Quando o sol está baixo, as sombras são compridas.",
+   "he": "צל מופיע איפה שהגוף חוסם את האור. כשהשמש נמוכה, הצללים ארוכים."
+  },
+  "hook": {
+   "en": "When is your shadow the shortest?",
+   "pt": "Quando é que a tua sombra é mais curta?",
+   "he": "מתי הצל שלכם הכי קצר?"
+  },
+  "options": [
+   {
+    "en": "In the morning",
+    "pt": "De manhã",
+    "he": "בבוקר"
+   },
+   {
+    "en": "Around midday",
+    "pt": "Por volta do meio-dia",
+    "he": "בערך בצהריים"
+   },
+   {
+    "en": "In the evening",
+    "pt": "Ao fim da tarde",
+    "he": "בערב"
+   }
+  ],
+  "answer": 1,
+  "story": [
+   {
+    "scene": "🌅 🧍‍➡️ ⬛⬛⬛",
+    "mood": "wow",
+    "say": {
+     "en": "In the morning, Lumi's shadow was a giant, stretching across the whole garden. 'I'm huge!'",
+     "pt": "De manhã, a sombra do Lumi era um gigante, esticada pelo jardim inteiro. 'Sou enorme!'",
+     "he": "בבוקר הצל של לומי היה ענק, נמתח על כל הגינה. 'אני ענק!'"
+    }
+   },
+   {
+    "scene": "☀️ 🧍 ⬛",
+    "mood": "curious",
+    "say": {
+     "en": "At lunchtime, with the sun high above, his shadow was a little blob around his feet.",
+     "pt": "À hora de almoço, com o sol lá no alto, a sombra era uma manchinha à volta dos pés.",
+     "he": "בצהריים, כשהשמש הייתה גבוה למעלה, הצל שלו היה כתם קטן סביב הרגליים."
+    }
+   },
+   {
+    "scene": "🔦 🐰",
+    "mood": "happy",
+    "say": {
+     "en": "At night, with a torch, he made shadow animals on the wall. Closer to the light, the rabbit got bigger!",
+     "pt": "À noite, com uma lanterna, fez animais de sombra na parede. Mais perto da luz, o coelho ficava maior!",
+     "he": "בלילה, עם פנס, הוא עשה חיות צללים על הקיר. קרוב יותר לאור, הארנב גדל!"
+    }
+   }
+  ],
+  "reveal": {
+   "en": "Light travels in straight lines and can't go through you, so a dark shape appears behind you. A low sun makes long shadows, a high sun short ones. Long ago people told the time by shadows, with sundials.",
+   "pt": "A luz anda em linha reta e não te atravessa, por isso aparece uma forma escura atrás de ti. O sol baixo faz sombras compridas, o sol alto faz sombras curtas. Antigamente, as pessoas viam as horas pelas sombras, com relógios de sol.",
+   "he": "אור נע בקווים ישרים ולא עובר דרכנו, אז מאחורינו מופיעה צורה חשוכה. שמש נמוכה עושה צללים ארוכים, שמש גבוהה עושה קצרים. פעם אנשים ידעו מה השעה לפי צללים, בעזרת שעוני שמש."
+  },
+  "mission": {
+   "en": "Put a stick in the ground and mark the end of its shadow with stones, three times today. What do you notice?",
+   "pt": "Espeta um pau no chão e marca a ponta da sombra com pedras, três vezes hoje. O que reparas?",
+   "he": "תתקעו מקל באדמה ותסמנו את קצה הצל שלו באבנים, שלוש פעמים היום. במה אתם מבחינים?"
+  },
+  "dinner": {
+   "en": "Can you make a shadow animal with your hands at the table?",
+   "pt": "Consegues fazer um animal de sombra com as mãos na mesa?",
+   "he": "אתם מצליחים לעשות חיית צל עם הידיים ליד השולחן?"
+  }
+ },
+ {
+  "id": "earning",
+  "schema": 1,
+  "n": 83,
+  "cat": "money",
+  "emoji": "🧺",
+  "title": {
+   "en": "Where money comes from",
+   "pt": "De onde vem o dinheiro",
+   "he": "מאיפה בא כסף"
+  },
+  "idea": {
+   "en": "People earn money by doing work that helps others. Their time and skills are traded for money.",
+   "pt": "As pessoas ganham dinheiro a fazer trabalho que ajuda os outros. Trocam o seu tempo e o seu jeito por dinheiro.",
+   "he": "אנשים מרוויחים כסף מעבודה שעוזרת לאחרים. הם מחליפים את הזמן והכישורים שלהם בכסף."
+  },
+  "hook": {
+   "en": "Where does the money in the cash machine come from?",
+   "pt": "De onde vem o dinheiro do multibanco?",
+   "he": "מאיפה בא הכסף שבכספומט?"
+  },
+  "options": [
+   {
+    "en": "The machine makes it",
+    "pt": "A máquina fá-lo",
+    "he": "המכונה מייצרת אותו"
+   },
+   {
+    "en": "From work people did",
+    "pt": "Do trabalho que as pessoas fizeram",
+    "he": "מעבודה שאנשים עשו"
+   },
+   {
+    "en": "It grows on trees",
+    "pt": "Cresce nas árvores",
+    "he": "הוא גדל על עצים"
+   }
+  ],
+  "answer": 1,
+  "story": [
+   {
+    "scene": "🏧 💶",
+    "mood": "curious",
+    "say": {
+     "en": "Lumi watched Mum take money from the machine. 'Can we just take more?' he asked. Mum laughed.",
+     "pt": "O Lumi viu a mãe tirar dinheiro da máquina. 'Não podemos tirar mais?', perguntou. A mãe riu-se.",
+     "he": "לומי ראה את אמא מוציאה כסף מהמכונה. 'אפשר פשוט לקחת עוד?' הוא שאל. אמא צחקה."
+    }
+   },
+   {
+    "scene": "👩‍💻 🧑‍🍳 👨‍🔧",
+    "mood": "think",
+    "say": {
+     "en": "'The machine only gives what we put in the bank. And that money comes from our work: hours of helping people with things they need.'",
+     "pt": "'A máquina só dá o que pusemos no banco. E esse dinheiro vem do nosso trabalho: horas a ajudar pessoas com coisas de que precisam.'",
+     "he": "'המכונה נותנת רק את מה ששמנו בבנק. והכסף הזה מגיע מהעבודה שלנו: שעות של עזרה לאנשים בדברים שהם צריכים.'"
+    }
+   },
+   {
+    "scene": "🚗 🧽 🪙",
+    "mood": "happy",
+    "say": {
+     "en": "That weekend, Lumi washed the neighbour's car. He got two euros. It felt different from money he was just given!",
+     "pt": "Nesse fim de semana, o Lumi lavou o carro do vizinho. Ganhou dois euros. Soube diferente do dinheiro que lhe davam só porque sim!",
+     "he": "באותו סוף שבוע לומי שטף את המכונית של השכן. הוא קיבל שני יורו. זה הרגיש אחרת מכסף שסתם נותנים לו!"
+    }
+   }
+  ],
+  "reveal": {
+   "en": "Every euro was earned by someone doing something useful: baking bread, fixing pipes, teaching, building. Behind money there's always time and effort. That's why spending it is worth thinking about.",
+   "pt": "Cada euro foi ganho por alguém a fazer uma coisa útil: cozer pão, arranjar canos, ensinar, construir. Por trás do dinheiro há sempre tempo e esforço. É por isso que vale a pena pensar antes de o gastar.",
+   "he": "כל יורו הרוויח מישהו שעשה משהו מועיל: אפה לחם, תיקן צינורות, לימד, בנה. מאחורי כסף תמיד יש זמן ומאמץ. בגלל זה כדאי לחשוב לפני שמוציאים אותו."
+  },
+  "mission": {
+   "en": "Ask a grown up what their job is, and who it helps. Then think: what job could you do at home to earn a little?",
+   "pt": "Pergunta a um adulto qual é o seu trabalho e a quem ajuda. Depois pensa: que trabalho podias fazer em casa para ganhar um bocadinho?",
+   "he": "תשאלו מבוגר מה העבודה שלו, ולמי היא עוזרת. ואז תחשבו: איזו עבודה אתם יכולים לעשות בבית כדי להרוויח קצת?"
+  },
+  "dinner": {
+   "en": "What job would you love to do one day, and who would it help?",
+   "pt": "Que trabalho adoravas fazer um dia, e a quem ajudava?",
+   "he": "איזו עבודה הייתם רוצים לעשות יום אחד, ולמי היא תעזור?"
+  }
+ },
+ {
+  "id": "metamorphosis",
+  "schema": 1,
+  "n": 84,
+  "cat": "nature",
+  "emoji": "🦋",
+  "title": {
+   "en": "A total makeover",
+   "pt": "Uma transformação total",
+   "he": "מהפך מלא"
+  },
+  "idea": {
+   "en": "Some animals completely change their bodies as they grow, like a caterpillar becoming a butterfly.",
+   "pt": "Alguns animais mudam completamente de corpo enquanto crescem, como a lagarta que vira borboleta.",
+   "he": "יש בעלי חיים שמשנים לגמרי את הגוף כשהם גדלים, כמו זחל שהופך לפרפר."
+  },
+  "hook": {
+   "en": "Inside its cocoon, what happens to a caterpillar?",
+   "pt": "Dentro do casulo, o que acontece à lagarta?",
+   "he": "מה קורה לזחל בתוך הגולם?"
+  },
+  "options": [
+   {
+    "en": "It sleeps and grows wings on its back",
+    "pt": "Dorme e nascem-lhe asas nas costas",
+    "he": "ישן ומצמיח כנפיים על הגב"
+   },
+   {
+    "en": "Its body breaks down and rebuilds",
+    "pt": "O corpo desfaz-se e volta a construir-se",
+    "he": "הגוף שלו מתפרק ונבנה מחדש"
+   }
+  ],
+  "answer": 1,
+  "story": [
+   {
+    "scene": "🐛 🍃",
+    "mood": "happy",
+    "say": {
+     "en": "A little caterpillar ate leaves all day, every day. It got bigger and bigger, and fatter and fatter.",
+     "pt": "Uma lagartinha comia folhas o dia todo, todos os dias. Ficou cada vez maior, e cada vez mais gorda.",
+     "he": "זחל קטן אכל עלים כל היום, כל יום. הוא גדל וגדל, ושמן ושמן."
+    }
+   },
+   {
+    "scene": "🫘 ⏳",
+    "mood": "sleepy",
+    "say": {
+     "en": "Then it hung upside down and wrapped itself in a hard case. Inside, its body turned almost into soup, and started rebuilding.",
+     "pt": "Depois pendurou-se de cabeça para baixo e fechou-se numa capa dura. Lá dentro, o corpo quase se desfez numa sopa e começou a reconstruir-se.",
+     "he": "ואז הוא נתלה הפוך ועטף את עצמו במעטפת קשה. בפנים הגוף שלו הפך כמעט למרק, והתחיל להיבנות מחדש."
+    }
+   },
+   {
+    "scene": "🦋 ✨",
+    "mood": "wow",
+    "say": {
+     "en": "Two weeks later, the case cracked open. Out came a butterfly with wings, long legs and a curly tongue for drinking nectar!",
+     "pt": "Duas semanas depois, a capa abriu-se. Saiu uma borboleta com asas, pernas compridas e uma língua enrolada para beber néctar!",
+     "he": "שבועיים אחר כך המעטפת נסדקה. יצא פרפר עם כנפיים, רגליים ארוכות ולשון מסולסלת לשתות צוף!"
+    }
+   }
+  ],
+  "reveal": {
+   "en": "This change is called metamorphosis. Frogs do it too: tadpoles with tails become frogs with legs. A caterpillar is built for eating, a butterfly for flying and finding mates. Same animal, two lives!",
+   "pt": "Esta mudança chama-se metamorfose. As rãs também a fazem: os girinos com cauda viram rãs com patas. A lagarta é feita para comer, a borboleta para voar e encontrar par. O mesmo animal, duas vidas!",
+   "he": "לשינוי הזה קוראים גלגול. גם צפרדעים עושות את זה: ראשנים עם זנב הופכים לצפרדעים עם רגליים. זחל בנוי לאכול, פרפר בנוי לעוף ולמצוא בן זוג. אותה חיה, שני חיים!"
+  },
+  "mission": {
+   "en": "Look for caterpillars, tadpoles or butterflies outside, or in a book. Draw the four stages: egg, caterpillar, cocoon, butterfly.",
+   "pt": "Procura lagartas, girinos ou borboletas lá fora, ou num livro. Desenha as quatro fases: ovo, lagarta, casulo, borboleta.",
+   "he": "תחפשו זחלים, ראשנים או פרפרים בחוץ, או בספר. תציירו את ארבעת השלבים: ביצה, זחל, גולם, פרפר."
+  },
+  "dinner": {
+   "en": "If you could change into a totally different animal for a week, which would you be?",
+   "pt": "Se te pudesses transformar num animal completamente diferente durante uma semana, qual eras?",
+   "he": "אם הייתם יכולים להפוך לבעל חיים אחר לגמרי לשבוע, מה הייתם?"
+  }
+ },
+ {
+  "id": "change-your-mind",
+  "schema": 1,
+  "n": 85,
+  "cat": "thinking",
+  "emoji": "🔄",
+  "title": {
+   "en": "Changing your mind is smart",
+   "pt": "Mudar de ideias é esperto",
+   "he": "לשנות דעה זה חכם"
+  },
+  "idea": {
+   "en": "When you learn something new, it's wise to change your mind. Saying 'I was wrong' is a strength.",
+   "pt": "Quando aprendes uma coisa nova, é sensato mudar de ideias. Dizer 'Enganei-me' é uma força.",
+   "he": "כשלומדים משהו חדש, חכם לשנות דעה. להגיד 'טעיתי' זה כוח."
+  },
+  "hook": {
+   "en": "Lumi was sure bats are blind. Then he read that they can see. What should he do?",
+   "pt": "O Lumi tinha a certeza de que os morcegos eram cegos. Depois leu que conseguem ver. O que deve fazer?",
+   "he": "לומי היה בטוח שעטלפים עיוורים. ואז הוא קרא שהם רואים. מה הוא צריך לעשות?"
+  },
+  "options": [
+   {
+    "en": "Keep saying they're blind",
+    "pt": "Continuar a dizer que são cegos",
+    "he": "להמשיך להגיד שהם עיוורים"
+   },
+   {
+    "en": "Say 'I was wrong!'",
+    "pt": "Dizer 'Enganei-me!'",
+    "he": "להגיד 'טעיתי!'"
+   }
+  ],
+  "answer": 1,
+  "story": [
+   {
+    "scene": "🦇 🙈",
+    "mood": "think",
+    "say": {
+     "en": "'Bats are blind,' said Lumi, very sure. 'Everyone knows that!' His friend showed him a nature book.",
+     "pt": "'Os morcegos são cegos', disse o Lumi, cheio de certeza. 'Toda a gente sabe!' O amigo mostrou-lhe um livro sobre a natureza.",
+     "he": "'עטלפים עיוורים,' אמר לומי, בטוח מאוד. 'כולם יודעים!' החבר שלו הראה לו ספר על הטבע."
+    }
+   },
+   {
+    "scene": "🦇 👀 🔊",
+    "mood": "wow",
+    "say": {
+     "en": "Bats can see! Many also use sound echoes to hunt in the dark. Lumi's cheeks went red. He had been so sure.",
+     "pt": "Os morcegos veem! Muitos também usam ecos de som para caçar no escuro. O Lumi ficou vermelho. Tinha tanta certeza.",
+     "he": "עטלפים רואים! הרבה מהם גם משתמשים בהדים של קול כדי לצוד בחושך. הלחיים של לומי האדימו. הוא היה כל כך בטוח."
+    }
+   },
+   {
+    "scene": "😊 💡",
+    "mood": "happy",
+    "say": {
+     "en": "Then he grinned. 'I was wrong! That's so cool.' Now he knew something new, and he wasn't stuck with a wrong idea.",
+     "pt": "Depois sorriu. 'Enganei-me! Que fixe.' Agora sabia uma coisa nova, e já não estava preso a uma ideia errada.",
+     "he": "ואז הוא חייך. 'טעיתי! זה ממש מגניב.' עכשיו הוא ידע משהו חדש, ולא נשאר תקוע עם רעיון לא נכון."
+    }
+   }
+  ],
+  "reveal": {
+   "en": "Everyone believes some wrong things. The question is what you do when you find out. Scientists change their minds when the evidence is good. Holding on to a wrong idea just to win helps nobody.",
+   "pt": "Toda a gente acredita em algumas coisas erradas. A questão é o que fazes quando descobres. Os cientistas mudam de ideias quando as provas são boas. Agarrar-se a uma ideia errada só para ganhar não ajuda ninguém.",
+   "he": "כולם מאמינים בכמה דברים לא נכונים. השאלה היא מה עושים כשמגלים. מדענים משנים דעה כשההוכחות טובות. להיאחז ברעיון לא נכון רק כדי לנצח לא עוזר לאף אחד."
+  },
+  "mission": {
+   "en": "Ask a grown up about something they used to believe and changed their mind about.",
+   "pt": "Pergunta a um adulto sobre uma coisa em que acreditava e sobre a qual mudou de ideias.",
+   "he": "תשאלו מבוגר על משהו שהוא האמין בו פעם ושינה את דעתו."
+  },
+  "dinner": {
+   "en": "Everyone says one thing they were wrong about this year!",
+   "pt": "Cada um diz uma coisa sobre a qual se enganou este ano!",
+   "he": "כל אחד אומר דבר אחד שהוא טעה בו השנה!"
+  }
+ },
+ {
+  "id": "reflexes",
+  "schema": 1,
+  "n": 86,
+  "cat": "body",
+  "emoji": "⚡",
+  "title": {
+   "en": "Faster than thinking",
+   "pt": "Mais rápido do que pensar",
+   "he": "מהר יותר מלחשוב"
+  },
+  "idea": {
+   "en": "Reflexes are moves your body makes by itself, before your brain even decides, to keep you safe.",
+   "pt": "Os reflexos são movimentos que o corpo faz sozinho, antes de o cérebro decidir, para te proteger.",
+   "he": "רפלקסים הם תנועות שהגוף עושה לבד, עוד לפני שהמוח מחליט, כדי לשמור עלינו."
+  },
+  "hook": {
+   "en": "You touch something very hot. What happens first?",
+   "pt": "Tocas numa coisa muito quente. O que acontece primeiro?",
+   "he": "נוגעים במשהו חם מאוד. מה קורה קודם?"
+  },
+  "options": [
+   {
+    "en": "You think 'hot!', then move",
+    "pt": "Pensas 'quente!' e depois afastas",
+    "he": "חושבים 'חם!' ואז זזים"
+   },
+   {
+    "en": "Your hand jumps back by itself",
+    "pt": "A mão salta para trás sozinha",
+    "he": "היד קופצת אחורה לבד"
+   }
+  ],
+  "answer": 1,
+  "story": [
+   {
+    "scene": "🍳 ✋ 💨",
+    "mood": "wow",
+    "say": {
+     "en": "Lumi's hand brushed the warm oven door. Zip! His hand flew back before he even knew what happened.",
+     "pt": "A mão do Lumi roçou na porta quente do forno. Zás! A mão saltou para trás antes de ele perceber o que tinha acontecido.",
+     "he": "היד של לומי נגעה בדלת התנור החמה. זיפ! היד קפצה אחורה עוד לפני שהוא הבין מה קרה."
+    }
+   },
+   {
+    "scene": "✋ ➡️ 🦴 ➡️ ✋",
+    "mood": "think",
+    "say": {
+     "en": "The message 'HOT!' raced up his arm, and a shortcut in his spine sent back 'MOVE!' without waiting for the brain.",
+     "pt": "A mensagem 'QUENTE!' correu pelo braço acima, e um atalho na coluna mandou logo 'MEXE-TE!' sem esperar pelo cérebro.",
+     "he": "המסר 'חם!' רץ במעלה היד, וקיצור דרך בעמוד השדרה שלח בחזרה 'זוז!' בלי לחכות למוח."
+    }
+   },
+   {
+    "scene": "👁️ 😉 🦵",
+    "mood": "curious",
+    "say": {
+     "en": "Blinking when something flies at your eyes, sneezing, and the doctor's tap on the knee: all reflexes!",
+     "pt": "Pestanejar quando alguma coisa voa para os olhos, espirrar, e o toque do médico no joelho: tudo reflexos!",
+     "he": "למצמץ כשמשהו עף לעיניים, להתעטש, והדפיקה של הרופא על הברך: כולם רפלקסים!"
+    }
+   }
+  ],
+  "reveal": {
+   "en": "Thinking takes time, and sometimes there's no time. Reflexes are your body's emergency shortcuts. Only after your hand moves does your brain catch up and say 'ouch!'",
+   "pt": "Pensar demora, e às vezes não há tempo. Os reflexos são os atalhos de emergência do corpo. Só depois de a mão se mexer é que o cérebro apanha a mensagem e diz 'ai!'",
+   "he": "לחשוב לוקח זמן, ולפעמים אין זמן. רפלקסים הם קיצורי הדרך לחירום של הגוף. רק אחרי שהיד זזה, המוח משיג אותה ואומר 'איי!'"
+  },
+  "mission": {
+   "en": "Test your reaction: someone drops a ruler between your fingers without warning. How far does it fall before you catch it?",
+   "pt": "Testa a tua reação: alguém deixa cair uma régua entre os teus dedos sem avisar. Quanto cai antes de a apanhares?",
+   "he": "תבדקו את מהירות התגובה: מישהו מפיל סרגל בין האצבעות שלכם בלי להזהיר. כמה הוא נופל לפני שתופסים?"
+  },
+  "dinner": {
+   "en": "Who at the table has the fastest reaction? Try the ruler game!",
+   "pt": "Quem na mesa tem a reação mais rápida? Experimentem o jogo da régua!",
+   "he": "למי ליד השולחן יש את התגובה הכי מהירה? תנסו את משחק הסרגל!"
+  }
+ },
+ {
+  "id": "odd-even",
+  "schema": 1,
+  "n": 87,
+  "cat": "math",
+  "emoji": "🧦",
+  "title": {
+   "en": "Odd and even",
+   "pt": "Par e ímpar",
+   "he": "זוגי ואי-זוגי"
+  },
+  "idea": {
+   "en": "Even numbers can be split into pairs with nothing left over. Odd numbers always have one left alone.",
+   "pt": "Os números pares dividem-se em pares sem sobrar nada. Os ímpares deixam sempre um sozinho.",
+   "he": "מספרים זוגיים מתחלקים לזוגות בלי שנשאר כלום. במספרים אי-זוגיים תמיד נשאר אחד לבד."
+  },
+  "hook": {
+   "en": "Lumi has 7 socks. Can every sock have a partner?",
+   "pt": "O Lumi tem 7 meias. Todas podem ter par?",
+   "he": "ללומי יש 7 גרביים. לכל גרב יכול להיות זוג?"
+  },
+  "options": [
+   {
+    "en": "Yes",
+    "pt": "Sim",
+    "he": "כן"
+   },
+   {
+    "en": "No, one is left alone",
+    "pt": "Não, fica uma sozinha",
+    "he": "לא, אחת נשארת לבד"
+   }
+  ],
+  "answer": 1,
+  "story": [
+   {
+    "scene": "🧦🧦🧦🧦🧦🧦🧦",
+    "mood": "think",
+    "say": {
+     "en": "Lumi was sorting the laundry. Pair, pair, pair... and one lonely sock with no partner. Again!",
+     "pt": "O Lumi estava a arrumar a roupa. Par, par, par... e uma meia sozinha, sem par. Outra vez!",
+     "he": "לומי סידר כביסה. זוג, זוג, זוג... וגרב אחת בודדה בלי בן זוג. שוב!"
+    }
+   },
+   {
+    "scene": "👫👫 🧍",
+    "mood": "curious",
+    "say": {
+     "en": "At school, the teacher said: 'Get into pairs!' With 10 kids, everyone had a partner. With 11, one had to join a pair.",
+     "pt": "Na escola, a professora disse: 'Façam pares!' Com 10 crianças, todas tinham par. Com 11, uma teve de se juntar a um par.",
+     "he": "בבית הספר המורה אמרה: 'תתחלקו לזוגות!' עם 10 ילדים לכולם היה זוג. עם 11, אחד היה צריך להצטרף לזוג."
+    }
+   },
+   {
+    "scene": "2️⃣ 4️⃣ 6️⃣ 8️⃣",
+    "mood": "wow",
+    "say": {
+     "en": "Lumi noticed a pattern: numbers ending in 0, 2, 4, 6 or 8 always made perfect pairs. Even! The others: odd.",
+     "pt": "O Lumi reparou num padrão: os números acabados em 0, 2, 4, 6 ou 8 faziam sempre pares perfeitos. Pares! Os outros: ímpares.",
+     "he": "לומי שם לב לדפוס: מספרים שמסתיימים ב-0, 2, 4, 6 או 8 תמיד יצרו זוגות מושלמים. זוגיים! האחרים: אי-זוגיים."
+    }
+   }
+  ],
+  "reveal": {
+   "en": "You can tell if any number is odd or even just by its last digit. Even plus even is even. Odd plus odd is even too! Odd plus even is odd. Try it with your fingers.",
+   "pt": "Consegues saber se qualquer número é par ou ímpar só pelo último algarismo. Par mais par dá par. Ímpar mais ímpar também dá par! Ímpar mais par dá ímpar. Experimenta com os dedos.",
+   "he": "אפשר לדעת אם כל מספר הוא זוגי או אי-זוגי רק לפי הספרה האחרונה. זוגי ועוד זוגי זה זוגי. אי-זוגי ועוד אי-זוגי זה גם זוגי! אי-זוגי ועוד זוגי זה אי-זוגי. תנסו עם האצבעות."
+  },
+  "mission": {
+   "en": "Play odd or even: each player shows some fingers at the same time. Before showing, guess if the total will be odd or even.",
+   "pt": "Joguem ao par ou ímpar: cada um mostra alguns dedos ao mesmo tempo. Antes de mostrar, adivinhem se o total vai ser par ou ímpar.",
+   "he": "תשחקו זוג או פרט: כל אחד מראה כמה אצבעות באותו רגע. לפני כן, תנחשו אם הסכום יהיה זוגי או אי-זוגי."
+  },
+  "dinner": {
+   "en": "Is the number of people at the table odd or even? What about forks?",
+   "pt": "O número de pessoas à mesa é par ou ímpar? E o de garfos?",
+   "he": "מספר האנשים ליד השולחן זוגי או אי-זוגי? ומה עם המזלגות?"
+  }
+ },
+ {
+  "id": "build-test-improve",
+  "schema": 1,
+  "n": 88,
+  "cat": "creativity",
+  "emoji": "✈️",
+  "title": {
+   "en": "Build, test, improve",
+   "pt": "Construir, testar, melhorar",
+   "he": "לבנות, לבדוק, לשפר"
+  },
+  "idea": {
+   "en": "Inventors make a quick first version, test it, see what goes wrong, and make it better. Again and again.",
+   "pt": "Os inventores fazem uma primeira versão rápida, testam, veem o que corre mal e melhoram. Vezes sem conta.",
+   "he": "ממציאים עושים גרסה ראשונה מהירה, בודקים, רואים מה לא עובד ומשפרים. שוב ושוב."
+  },
+  "hook": {
+   "en": "Lumi's paper plane crashes after one metre. What's the best next step?",
+   "pt": "O avião de papel do Lumi cai ao fim de um metro. Qual é o melhor passo a seguir?",
+   "he": "מטוס הנייר של לומי מתרסק אחרי מטר אחד. מה הצעד הכי טוב עכשיו?"
+  },
+  "options": [
+   {
+    "en": "Give up on planes",
+    "pt": "Desistir dos aviões",
+    "he": "לוותר על מטוסים"
+   },
+   {
+    "en": "Change one thing and test again",
+    "pt": "Mudar uma coisa e testar outra vez",
+    "he": "לשנות דבר אחד ולבדוק שוב"
+   }
+  ],
+  "answer": 1,
+  "story": [
+   {
+    "scene": "✈️ 💥",
+    "mood": "think",
+    "say": {
+     "en": "Lumi's first plane went straight down. Nose dive! 'Hmm. Too heavy at the front?'",
+     "pt": "O primeiro avião do Lumi foi direitinho ao chão. Mergulho de nariz! 'Hum. Pesado demais à frente?'",
+     "he": "המטוס הראשון של לומי צלל ישר למטה. צלילה על האף! 'הממ. כבד מדי מקדימה?'"
+    }
+   },
+   {
+    "scene": "✂️ 📄 ✈️",
+    "mood": "curious",
+    "say": {
+     "en": "He folded the wing tips up a little. Test! It flew further, but turned left. He bent one wing. Test again!",
+     "pt": "Dobrou um bocadinho as pontas das asas para cima. Teste! Voou mais longe, mas virou para a esquerda. Dobrou uma asa. Outro teste!",
+     "he": "הוא קיפל את קצות הכנפיים קצת למעלה. ניסוי! הוא עף רחוק יותר, אבל פנה שמאלה. הוא כופף כנף אחת. עוד ניסוי!"
+    }
+   },
+   {
+    "scene": "✈️ ➡️➡️➡️ 🎉",
+    "mood": "happy",
+    "say": {
+     "en": "Plane number seven glided across the whole room. Each crash had taught him something.",
+     "pt": "O avião número sete planou pela sala inteira. Cada queda tinha-lhe ensinado alguma coisa.",
+     "he": "מטוס מספר שבע דאה על פני כל החדר. כל התרסקות לימדה אותו משהו."
+    }
+   }
+  ],
+  "reveal": {
+   "en": "Nobody gets it perfect the first time, not even famous inventors. The Wright brothers tested hundreds of wing shapes before their first flight. Make it, test it, fix one thing, repeat.",
+   "pt": "Ninguém acerta à primeira, nem os inventores famosos. Os irmãos Wright testaram centenas de formas de asa antes do primeiro voo. Faz, testa, corrige uma coisa, repete.",
+   "he": "אף אחד לא מצליח בפעם הראשונה, אפילו לא ממציאים מפורסמים. האחים רייט בדקו מאות צורות של כנפיים לפני הטיסה הראשונה שלהם. עושים, בודקים, מתקנים דבר אחד, וחוזר חלילה."
+  },
+  "mission": {
+   "en": "Have a paper plane contest. After each flight, change one thing. Measure in steps how far each one goes.",
+   "pt": "Façam um concurso de aviões de papel. Depois de cada voo, mudem uma coisa. Meçam em passos até onde vai cada um.",
+   "he": "תעשו תחרות מטוסי נייר. אחרי כל טיסה, תשנו דבר אחד. תמדדו בצעדים כמה רחוק כל אחד הגיע."
+  },
+  "dinner": {
+   "en": "What would you like to invent, and what would your first test be?",
+   "pt": "O que gostavas de inventar, e qual era o teu primeiro teste?",
+   "he": "מה הייתם רוצים להמציא, ומה יהיה הניסוי הראשון?"
+  }
+ },
+ {
+  "id": "fair-play",
+  "schema": 1,
+  "n": 89,
+  "cat": "ethics",
+  "emoji": "🎲",
+  "title": {
+   "en": "Winning fair",
+   "pt": "Ganhar a jogar limpo",
+   "he": "לנצח בהוגנות"
+  },
+  "idea": {
+   "en": "A win only feels good when it's fair. Cheating takes away the fun, for everyone.",
+   "pt": "Uma vitória só sabe bem quando é justa. A batota tira a graça ao jogo, a todos.",
+   "he": "ניצחון מרגיש טוב רק כשהוא הוגן. רמאות לוקחת את הכיף מהמשחק, לכולם."
+  },
+  "hook": {
+   "en": "Lumi could peek at the other player's cards and win easily. Would winning feel good?",
+   "pt": "O Lumi podia espreitar as cartas do outro jogador e ganhar facilmente. Ganhar ia saber bem?",
+   "he": "לומי יכול להציץ בקלפים של השחקן השני ולנצח בקלות. הניצחון ירגיש טוב?"
+  },
+  "options": [
+   {
+    "en": "Yes, a win is a win",
+    "pt": "Sim, ganhar é ganhar",
+    "he": "כן, ניצחון זה ניצחון"
+   },
+   {
+    "en": "Not really",
+    "pt": "Nem por isso",
+    "he": "לא ממש"
+   }
+  ],
+  "answer": null,
+  "story": [
+   {
+    "scene": "🃏 👀",
+    "mood": "think",
+    "say": {
+     "en": "Playing cards with Grandpa, Lumi saw his cards reflected in the window. He could win every round!",
+     "pt": "A jogar às cartas com o avô, o Lumi viu as cartas dele refletidas na janela. Podia ganhar todas as rondas!",
+     "he": "כשהוא שיחק קלפים עם סבא, לומי ראה את הקלפים שלו משתקפים בחלון. הוא יכול לנצח בכל סיבוב!"
+    }
+   },
+   {
+    "scene": "🏆 😕",
+    "mood": "sleepy",
+    "say": {
+     "en": "He won three times. But it felt flat, like eating cake made of cardboard. He hadn't really won anything.",
+     "pt": "Ganhou três vezes. Mas não soube a nada, como comer um bolo de cartão. Não tinha ganhado coisa nenhuma, a sério.",
+     "he": "הוא ניצח שלוש פעמים. אבל זה הרגיש תפל, כמו לאכול עוגה מקרטון. הוא לא באמת ניצח בכלום."
+    }
+   },
+   {
+    "scene": "🃏 😄 👴",
+    "mood": "happy",
+    "say": {
+     "en": "So he moved his chair. He lost the next game, then won one, the real way. That win felt amazing!",
+     "pt": "Então mudou a cadeira de sítio. Perdeu o jogo seguinte, depois ganhou um, a sério. Essa vitória soube lindamente!",
+     "he": "אז הוא הזיז את הכיסא. הוא הפסיד במשחק הבא, ואז ניצח באחד, באמת. הניצחון הזה הרגיש מדהים!"
+    }
+   }
+  ],
+  "reveal": {
+   "en": "The fun of a game is the challenge. Cheating skips the challenge, so the win is empty. And if others find out, they won't want to play with you. Fair play makes games fun for everyone.",
+   "pt": "A graça de um jogo é o desafio. A batota salta o desafio, por isso a vitória fica vazia. E se os outros descobrem, deixam de querer jogar contigo. Jogar limpo torna os jogos divertidos para todos.",
+   "he": "הכיף במשחק הוא האתגר. רמאות מדלגת על האתגר, אז הניצחון ריק. ואם האחרים מגלים, הם לא ירצו לשחק איתנו. משחק הוגן עושה את המשחקים כיפיים לכולם."
+  },
+  "mission": {
+   "en": "Play a board game today and be the referee of fair play: say well done to whoever wins.",
+   "pt": "Joga hoje um jogo de tabuleiro e sê o árbitro do jogo limpo: dá os parabéns a quem ganhar.",
+   "he": "תשחקו היום משחק קופסה, ואתם שופטי ההוגנות: תגידו כל הכבוד למי שמנצח."
+  },
+  "dinner": {
+   "en": "What's harder: losing well or winning well?",
+   "pt": "O que é mais difícil: saber perder ou saber ganhar?",
+   "he": "מה יותר קשה: להפסיד יפה או לנצח יפה?"
+  }
+ },
+ {
+  "id": "compare-yourself",
+  "schema": 1,
+  "n": 90,
+  "cat": "growth",
+  "emoji": "📏",
+  "title": {
+   "en": "Compare with yesterday's you",
+   "pt": "Compara-te com o teu eu de ontem",
+   "he": "להשוות לעצמך של אתמול"
+  },
+  "idea": {
+   "en": "Comparing yourself with others can make you feel bad. Comparing with your past self shows how much you grew.",
+   "pt": "Comparares-te com os outros pode fazer-te sentir mal. Comparares-te contigo no passado mostra quanto cresceste.",
+   "he": "להשוות את עצמנו לאחרים יכול לגרום להרגיש רע. להשוות לעצמנו בעבר מראה כמה גדלנו."
+  },
+  "hook": {
+   "en": "Lumi's friend reads faster than him. Does that mean Lumi isn't getting better?",
+   "pt": "O amigo do Lumi lê mais depressa do que ele. Isso quer dizer que o Lumi não está a melhorar?",
+   "he": "החבר של לומי קורא מהר ממנו. זה אומר שלומי לא משתפר?"
+  },
+  "options": [
+   {
+    "en": "Yes",
+    "pt": "Sim",
+    "he": "כן"
+   },
+   {
+    "en": "No, he should compare with himself",
+    "pt": "Não, deve comparar-se consigo",
+    "he": "לא, הוא צריך להשוות לעצמו"
+   }
+  ],
+  "answer": 1,
+  "story": [
+   {
+    "scene": "📖 🏃 🐢",
+    "mood": "think",
+    "say": {
+     "en": "In class, Lumi's friend finished the book first, again. 'I'm so slow,' Lumi sighed.",
+     "pt": "Na aula, o amigo do Lumi acabou o livro primeiro, outra vez. 'Sou tão lento', suspirou o Lumi.",
+     "he": "בכיתה, החבר של לומי סיים את הספר ראשון, שוב. 'אני כל כך איטי,' נאנח לומי."
+    }
+   },
+   {
+    "scene": "📓 🗓️",
+    "mood": "curious",
+    "say": {
+     "en": "At home, Mum found his reading notebook from last year. Then, he could read three short words. Now, whole pages!",
+     "pt": "Em casa, a mãe encontrou o caderno de leitura do ano passado. Nessa altura, lia três palavras curtas. Agora, páginas inteiras!",
+     "he": "בבית אמא מצאה את מחברת הקריאה שלו מהשנה שעברה. אז הוא קרא שלוש מילים קצרות. עכשיו, עמודים שלמים!"
+    }
+   },
+   {
+    "scene": "📈 😊",
+    "mood": "happy",
+    "say": {
+     "en": "Lumi wasn't slow. He was growing, at his own speed. And his friend had started earlier, that's all.",
+     "pt": "O Lumi não era lento. Estava a crescer, à sua velocidade. E o amigo tinha começado mais cedo, mais nada.",
+     "he": "לומי לא היה איטי. הוא גדל, בקצב שלו. והחבר שלו פשוט התחיל קודם, זה הכול."
+    }
+   }
+  ],
+  "reveal": {
+   "en": "There will always be someone faster, taller or better at something, and someone behind you too. The useful question is: am I better than I was? That race you can always win.",
+   "pt": "Vai haver sempre alguém mais rápido, mais alto ou melhor nalguma coisa, e também alguém atrás de ti. A pergunta útil é: estou melhor do que estava? Essa corrida podes sempre ganhar.",
+   "he": "תמיד יהיה מישהו מהיר יותר, גבוה יותר או טוב יותר במשהו, וגם מישהו מאחורינו. השאלה המועילה היא: האם אני טוב יותר ממה שהייתי? במרוץ הזה אפשר תמיד לנצח."
+  },
+  "mission": {
+   "en": "Find an old drawing or old writing of yours. Compare it with what you can do now. What got better?",
+   "pt": "Procura um desenho ou uma coisa escrita por ti há muito tempo. Compara com o que fazes agora. O que melhorou?",
+   "he": "תמצאו ציור ישן או משהו שכתבתם פעם. תשוו למה שאתם עושים עכשיו. מה השתפר?"
+  },
+  "dinner": {
+   "en": "Tell someone at the table one thing they got better at this year.",
+   "pt": "Diz a alguém da mesa uma coisa em que melhorou este ano.",
+   "he": "תגידו למישהו ליד השולחן דבר אחד שהוא השתפר בו השנה."
+  }
+ }
+]

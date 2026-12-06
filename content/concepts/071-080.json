@@ -1,0 +1,177 @@
+[
+{
+ "id": "ad-tricks", "schema": 1, "n": 71, "cat": "money", "emoji": "📺",
+ "title": {"en": "The tricks of ads", "pt": "Os truques da publicidade", "he": "הטריקים של פרסומות"},
+ "idea": {"en": "Ads are made to make you want things. Knowing their tricks helps you decide for yourself.", "pt": "Os anúncios são feitos para te fazer querer coisas. Conhecer os truques ajuda-te a decidir por ti.", "he": "פרסומות נועדו לגרום לנו לרצות דברים. כשמכירים את הטריקים, אפשר להחליט לבד."},
+ "hook": {"en": "In the ad, the toy robot flies and lights up. At home, will it fly too?", "pt": "No anúncio, o robô voa e acende luzes. Em casa, também vai voar?", "he": "בפרסומת, הרובוט עף ונדלק. בבית הוא גם יעוף?"},
+ "options": [
+  {"en": "Yes, just like the ad", "pt": "Sim, como no anúncio", "he": "כן, בדיוק כמו בפרסומת"},
+  {"en": "Probably not", "pt": "Provavelmente não", "he": "כנראה שלא"}],
+ "answer": 1,
+ "story": [
+  {"scene": "📺 🤖 ✨", "mood": "wow", "say": {"en": "On TV, a robot zoomed through the air, with music and happy kids cheering. Lumi wanted it so much!", "pt": "Na televisão, um robô voava pelos ares, com música e crianças a vibrar. O Lumi queria-o tanto!", "he": "בטלוויזיה רובוט טס באוויר, עם מוזיקה וילדים שמחים שמריעים. לומי כל כך רצה אותו!"}},
+  {"scene": "📦 🤖 😐", "mood": "think", "say": {"en": "He saved up and bought it. At home it was smaller, it didn't fly, and the lights needed extra batteries.", "pt": "Poupou e comprou-o. Em casa era mais pequeno, não voava e as luzes precisavam de pilhas à parte.", "he": "הוא חסך וקנה אותו. בבית הוא היה קטן יותר, הוא לא עף, והאורות היו צריכים סוללות נוספות."}},
+  {"scene": "🔍 📺", "mood": "curious", "say": {"en": "Next time an ad came on, Lumi became a detective: 'Fast camera, loud music, the word NEW... that's a trick!'", "pt": "Da vez seguinte que apareceu um anúncio, o Lumi fez de detetive: 'Câmara rápida, música alta, a palavra NOVO... é um truque!'", "he": "בפעם הבאה שהופיעה פרסומת, לומי היה בלש: 'מצלמה מהירה, מוזיקה חזקה, המילה חדש... זה טריק!'"}}],
+ "reveal": {"en": "Companies pay a lot for ads, so they use tricks: happy music, fast cuts, famous faces, close-ups that make things look bigger. Ads aren't lies always, but they only show the best side. You decide if you really need it.", "pt": "As empresas pagam muito pelos anúncios, por isso usam truques: música alegre, imagens rápidas, caras famosas, planos de perto que fazem as coisas parecer maiores. Nem sempre são mentiras, mas só mostram o lado bom. És tu que decides se precisas mesmo.", "he": "חברות משלמות הרבה על פרסומות, אז הן משתמשות בטריקים: מוזיקה שמחה, קטעים מהירים, פרצופים מפורסמים, צילום מקרוב שגורם לדברים להיראות גדולים. פרסומות הן לא תמיד שקר, אבל הן מראות רק את הצד הכי טוב. אתם מחליטים אם אתם באמת צריכים את זה."},
+ "mission": {"en": "Watch one ad with a grown up and find three tricks it uses to make you want something.", "pt": "Vê um anúncio com um adulto e encontra três truques que ele usa para te fazer querer alguma coisa.", "he": "תראו פרסומת אחת עם מבוגר ותמצאו שלושה טריקים שהיא משתמשת בהם כדי שתרצו משהו."},
+ "dinner": {"en": "Make up an ad for broccoli. What tricks would you use?", "pt": "Inventa um anúncio para os brócolos. Que truques usavas?", "he": "תמציאו פרסומת לברוקולי. באילו טריקים הייתם משתמשים?"}
+},
+{
+ "id": "feelings-messengers", "schema": 1, "n": 72, "cat": "people", "emoji": "🌈",
+ "title": {"en": "Feelings are messengers", "pt": "Os sentimentos são mensageiros", "he": "רגשות הם שליחים"},
+ "idea": {"en": "Every feeling is OK to have. Each one brings a message about what you need.", "pt": "Todos os sentimentos podem ser sentidos. Cada um traz uma mensagem sobre aquilo de que precisas.", "he": "מותר להרגיש כל רגש. כל אחד מביא מסר על מה שאנחנו צריכים."},
+ "hook": {"en": "Is it bad to feel angry?", "pt": "É mau sentir raiva?", "he": "זה רע להרגיש כעס?"},
+ "options": [
+  {"en": "Yes, anger is bad", "pt": "Sim, a raiva é má", "he": "כן, כעס זה רע"},
+  {"en": "No, but what we do with it matters", "pt": "Não, mas importa o que fazemos com ela", "he": "לא, אבל חשוב מה עושים איתו"}],
+ "answer": 1,
+ "story": [
+  {"scene": "😡 🧱", "mood": "wow", "say": {"en": "Lumi's sister took his drawing without asking. He felt hot and fizzy inside, like a shaken bottle. Anger!", "pt": "A irmã do Lumi tirou-lhe o desenho sem pedir. Ele sentiu-se quente e borbulhante por dentro, como uma garrafa abanada. Raiva!", "he": "אחותו של לומי לקחה לו את הציור בלי לבקש. הוא הרגיש חם ותוסס בפנים, כמו בקבוק שניערו. כעס!"}},
+  {"scene": "📨 💭", "mood": "think", "say": {"en": "He stopped and asked: what is this feeling telling me? 'My things matter to me. I want to be asked first.'", "pt": "Parou e perguntou: o que me está este sentimento a dizer? 'As minhas coisas são importantes para mim. Quero que me peçam primeiro.'", "he": "הוא עצר ושאל: מה הרגש הזה אומר לי? 'הדברים שלי חשובים לי. אני רוצה שישאלו אותי קודם.'"}},
+  {"scene": "🗣️ 🤝", "mood": "happy", "say": {"en": "So instead of shouting, he said: 'Please ask before taking my things.' His sister said sorry. The fizz went away.", "pt": "Então, em vez de gritar, disse: 'Por favor, pede antes de tirares as minhas coisas.' A irmã pediu desculpa. O borbulhar passou.", "he": "אז במקום לצעוק, הוא אמר: 'בבקשה תשאלי לפני שאת לוקחת את הדברים שלי.' אחותו אמרה סליחה. התסיסה עברה."}}],
+ "reveal": {"en": "Sadness might say 'I miss something.' Fear says 'Be careful.' Anger says 'Something feels unfair.' Feelings aren't good or bad. Listen to the message, then choose what to do.", "pt": "A tristeza pode dizer 'Tenho saudades de alguma coisa.' O medo diz 'Tem cuidado.' A raiva diz 'Isto parece injusto.' Os sentimentos não são bons nem maus. Ouve a mensagem e depois escolhe o que fazer.", "he": "עצב יכול להגיד 'חסר לי משהו.' פחד אומר 'תיזהר.' כעס אומר 'משהו לא הוגן.' רגשות הם לא טובים ולא רעים. מקשיבים למסר, ואז בוחרים מה לעשות."},
+ "mission": {"en": "When you feel a big feeling today, give it a name and ask: what is it telling me?", "pt": "Quando sentires hoje um sentimento grande, dá-lhe um nome e pergunta: o que me está a dizer?", "he": "כשתרגישו היום רגש גדול, תנו לו שם ותשאלו: מה הוא אומר לי?"},
+ "dinner": {"en": "What feeling did you have most today? What was it telling you?", "pt": "Que sentimento tiveste mais hoje? O que te estava a dizer?", "he": "איזה רגש הרגשתם הכי הרבה היום? מה הוא אמר לכם?"}
+},
+{
+ "id": "magnets", "schema": 1, "n": 73, "cat": "science", "emoji": "🧲",
+ "title": {"en": "Invisible pull", "pt": "Uma força invisível", "he": "משיכה בלתי נראית"},
+ "idea": {"en": "Magnets pull some metals without touching them, and the whole Earth is a giant magnet.", "pt": "Os ímanes puxam alguns metais sem lhes tocar, e a Terra inteira é um íman gigante.", "he": "מגנטים מושכים מתכות מסוימות בלי לגעת בהן, וכל כדור הארץ הוא מגנט ענק."},
+ "hook": {"en": "Will a magnet pick up a metal spoon, a paper clip and a drinks can?", "pt": "Um íman apanha uma colher de metal, um clipe e uma lata de refrigerante?", "he": "מגנט ירים כפית מתכת, אטב משרדי ופחית שתייה?"},
+ "options": [
+  {"en": "All of them", "pt": "Todos", "he": "את כולם"},
+  {"en": "Only some of them", "pt": "Só alguns", "he": "רק חלק מהם"},
+  {"en": "None of them", "pt": "Nenhum", "he": "אף אחד"}],
+ "answer": 1,
+ "story": [
+  {"scene": "🧲 📎", "mood": "wow", "say": {"en": "Lumi held a fridge magnet near a paper clip. Zip! It jumped up and stuck, before the magnet even touched it.", "pt": "O Lumi aproximou um íman do frigorífico de um clipe. Zás! Saltou e colou-se, antes de o íman lhe tocar.", "he": "לומי קירב מגנט של מקרר לאטב. זיפ! הוא קפץ ונדבק, עוד לפני שהמגנט נגע בו."}},
+  {"scene": "🥫 🥄", "mood": "think", "say": {"en": "But the drinks can? Nothing. Some spoons stuck, some didn't. Not every metal likes magnets!", "pt": "Mas a lata? Nada. Algumas colheres colaram, outras não. Nem todos os metais gostam de ímanes!", "he": "אבל הפחית? כלום. חלק מהכפיות נדבקו, חלק לא. לא כל מתכת אוהבת מגנטים!"}},
+  {"scene": "🧭 🌍", "mood": "curious", "say": {"en": "Then Grandpa showed him a compass. The needle is a tiny magnet, and it always points north, because the Earth is a magnet too.", "pt": "Depois o avô mostrou-lhe uma bússola. A agulha é um ímanzinho e aponta sempre para norte, porque a Terra também é um íman.", "he": "אחר כך סבא הראה לו מצפן. המחט היא מגנט קטן, והיא תמיד מצביעה צפונה, כי גם כדור הארץ הוא מגנט."}}],
+ "reveal": {"en": "Magnets pull iron and steel, but not aluminium, like most drinks cans. Every magnet has two ends: opposite ends pull together, the same ends push away. Sailors used compasses to cross oceans.", "pt": "Os ímanes puxam o ferro e o aço, mas não o alumínio, como o da maioria das latas. Todos os ímanes têm duas pontas: pontas diferentes atraem-se e pontas iguais afastam-se. Os marinheiros usavam bússolas para atravessar oceanos.", "he": "מגנטים מושכים ברזל ופלדה, אבל לא אלומיניום, כמו ברוב פחיות השתייה. לכל מגנט יש שני קצוות: קצוות הפוכים נמשכים, וקצוות זהים נדחים. ימאים השתמשו במצפנים כדי לחצות אוקיינוסים."},
+ "mission": {"en": "Take a fridge magnet on a hunt. Find five things it sticks to and five it doesn't.", "pt": "Leva um íman do frigorífico numa caçada. Encontra cinco coisas onde cola e cinco onde não cola.", "he": "קחו מגנט של מקרר לציד. מצאו חמישה דברים שהוא נדבק אליהם וחמישה שלא."},
+ "dinner": {"en": "If you had a super magnet, what would you use it for?", "pt": "Se tivesses um superíman, para que é que o usavas?", "he": "אם היה לכם סופר-מגנט, למה הייתם משתמשים בו?"}
+},
+{
+ "id": "ant-trails", "schema": 1, "n": 74, "cat": "nature", "emoji": "🐜",
+ "title": {"en": "Ants follow the smell", "pt": "As formigas seguem o cheiro", "he": "נמלים הולכות לפי הריח"},
+ "idea": {"en": "Ants leave invisible smell trails, so the whole colony can find food together, without a boss.", "pt": "As formigas deixam rastos de cheiro invisíveis, para a colónia inteira encontrar comida, sem precisar de chefe.", "he": "נמלים משאירות שבילי ריח בלתי נראים, כך שכל המושבה מוצאת אוכל יחד, בלי בוס."},
+ "hook": {"en": "A crumb falls on the floor. Soon there's a long line of ants. How did they all know?", "pt": "Cai uma migalha no chão. Pouco depois há uma fila comprida de formigas. Como é que souberam todas?", "he": "פירור נופל על הרצפה. אחרי זמן קצר יש שורה ארוכה של נמלים. איך כולן ידעו?"},
+ "options": [
+  {"en": "They saw it from far away", "pt": "Viram-na de longe", "he": "הן ראו אותו מרחוק"},
+  {"en": "One left a smell trail", "pt": "Uma deixou um rasto de cheiro", "he": "אחת השאירה שביל ריח"},
+  {"en": "The queen told them", "pt": "A rainha disse-lhes", "he": "המלכה אמרה להן"}],
+ "answer": 1,
+ "story": [
+  {"scene": "🍪 🐜", "mood": "curious", "say": {"en": "One ant found Lumi's cookie crumb. She took a tiny bit and hurried home, touching the ground with her body as she went.", "pt": "Uma formiga encontrou uma migalha da bolacha do Lumi. Levou um bocadinho e voltou para casa à pressa, a tocar no chão pelo caminho.", "he": "נמלה אחת מצאה פירור מהעוגייה של לומי. היא לקחה חתיכה קטנה ומיהרה הביתה, ונגעה באדמה כל הדרך."}},
+  {"scene": "〰️ 🐜🐜🐜", "mood": "wow", "say": {"en": "She was leaving a smell trail! Other ants sniffed it with their antennas and followed it straight to the cookie.", "pt": "Estava a deixar um rasto de cheiro! As outras formigas cheiraram-no com as antenas e foram direitinhas à bolacha.", "he": "היא השאירה שביל ריח! נמלים אחרות הריחו אותו עם המחושים והלכו ישר לעוגייה."}},
+  {"scene": "🐜🐜🐜🐜🐜", "mood": "happy", "say": {"en": "Each one added more smell on the way back. The trail got stronger, the line got longer. No boss, just teamwork!", "pt": "Cada uma deixava mais cheiro no regresso. O rasto ficava mais forte e a fila mais comprida. Sem chefe, só trabalho de equipa!", "he": "כל אחת הוסיפה עוד ריח בדרך חזרה. השביל התחזק, השורה התארכה. בלי בוס, רק עבודת צוות!"}}],
+ "reveal": {"en": "Ants talk with smells called pheromones. When the food is gone, they stop adding smell and the trail fades. The queen doesn't give orders: she lays eggs. Thousands of ants decide together, one sniff at a time.", "pt": "As formigas falam através de cheiros chamados feromonas. Quando a comida acaba, deixam de pôr cheiro e o rasto desaparece. A rainha não dá ordens: põe ovos. Milhares de formigas decidem juntas, uma cheiradela de cada vez.", "he": "נמלים מדברות עם ריחות שנקראים פרומונים. כשהאוכל נגמר, הן מפסיקות להוסיף ריח והשביל נעלם. המלכה לא נותנת פקודות: היא מטילה ביצים. אלפי נמלים מחליטות יחד, הרחה אחרי הרחה."},
+ "mission": {"en": "Outside, put a crumb near some ants and watch for ten minutes. Then wipe your finger across their path. What happens?", "pt": "Lá fora, põe uma migalha perto de umas formigas e observa durante dez minutos. Depois passa o dedo no caminho delas. O que acontece?", "he": "בחוץ, תשימו פירור ליד נמלים ותסתכלו עשר דקות. אחר כך תעבירו אצבע על השביל שלהן. מה קורה?"},
+ "dinner": {"en": "If people talked with smells, what would 'good morning' smell like?", "pt": "Se as pessoas falassem com cheiros, a que cheirava 'bom dia'?", "he": "אם אנשים היו מדברים בריחות, איך היה מריח 'בוקר טוב'?"}
+},
+{
+ "id": "test-it", "schema": 1, "n": 75, "cat": "thinking", "emoji": "🧪",
+ "title": {"en": "Don't argue, test it", "pt": "Não discutas, experimenta", "he": "לא להתווכח, לבדוק"},
+ "idea": {"en": "When people disagree about how the world works, a fair test can find the answer.", "pt": "Quando as pessoas discordam sobre como o mundo funciona, uma experiência justa pode encontrar a resposta.", "he": "כשאנשים לא מסכימים איך העולם עובד, ניסוי הוגן יכול למצוא את התשובה."},
+ "hook": {"en": "Lumi says hot water freezes faster. His sister says cold water does. How can they find out?", "pt": "O Lumi diz que a água quente congela mais depressa. A irmã diz que é a fria. Como podem descobrir?", "he": "לומי אומר שמים חמים קופאים מהר יותר. אחותו אומרת שקרים. איך הם יכולים לגלות?"},
+ "options": [
+  {"en": "Shout louder", "pt": "Gritar mais alto", "he": "לצעוק יותר חזק"},
+  {"en": "Ask who is older", "pt": "Ver quem é mais velho", "he": "לבדוק מי יותר גדול"},
+  {"en": "Do a test", "pt": "Fazer uma experiência", "he": "לעשות ניסוי"}],
+ "answer": 2,
+ "story": [
+  {"scene": "🥶 🔥 😠", "mood": "wow", "say": {"en": "'Hot freezes faster!' 'No, cold!' They argued for ten minutes. Nobody changed their mind.", "pt": "'A quente congela mais depressa!' 'Não, a fria!' Discutiram dez minutos. Ninguém mudou de ideias.", "he": "'חמים קופאים מהר יותר!' 'לא, קרים!' הם התווכחו עשר דקות. אף אחד לא שינה את דעתו."}},
+  {"scene": "🧊 🥛🥛", "mood": "think", "say": {"en": "Mum said: 'Test it. Two same cups, same amount of water, same place in the freezer. Only one thing different: the temperature.'", "pt": "A mãe disse: 'Experimentem. Dois copos iguais, a mesma quantidade de água, o mesmo sítio no congelador. Só uma coisa diferente: a temperatura.'", "he": "אמא אמרה: 'תבדקו. שתי כוסות זהות, אותה כמות מים, אותו מקום במקפיא. רק דבר אחד שונה: הטמפרטורה.'"}},
+  {"scene": "⏱️ 🔍", "mood": "curious", "say": {"en": "They checked every half hour and wrote it down. Now they weren't fighting. They were scientists!", "pt": "Foram ver de meia em meia hora e apontaram tudo. Já não estavam a discutir. Eram cientistas!", "he": "הם בדקו כל חצי שעה ורשמו הכול. עכשיו הם לא רבו. הם היו מדענים!"}}],
+ "reveal": {"en": "A fair test changes just one thing and keeps everything else the same. That's how scientists find out what's true. The answer to this one is tricky: it depends on many things. Try it and see what you get!", "pt": "Uma experiência justa muda só uma coisa e mantém tudo o resto igual. É assim que os cientistas descobrem o que é verdade. A resposta a esta é complicada: depende de muitas coisas. Experimenta e vê o que te dá!", "he": "ניסוי הוגן משנה רק דבר אחד ומשאיר את כל השאר אותו דבר. ככה מדענים מגלים מה נכון. התשובה לשאלה הזאת מסובכת: היא תלויה בהרבה דברים. תנסו ותראו מה יוצא לכם!"},
+ "mission": {"en": "Pick a question you argue about, like which paper plane flies furthest. Design a fair test and run it.", "pt": "Escolhe uma pergunta sobre a qual discutam, como qual avião de papel voa mais longe. Planeia uma experiência justa e faz-a.", "he": "תבחרו שאלה שאתם מתווכחים עליה, כמו איזה מטוס נייר עף הכי רחוק. תתכננו ניסוי הוגן ותעשו אותו."},
+ "dinner": {"en": "What's a question our family could answer with a test?", "pt": "Que pergunta podia a nossa família responder com uma experiência?", "he": "על איזו שאלה המשפחה שלנו יכולה לענות בעזרת ניסוי?"}
+},
+{
+ "id": "lungs", "schema": 1, "n": 76, "cat": "body", "emoji": "🫁",
+ "title": {"en": "Two balloons inside", "pt": "Dois balões cá dentro", "he": "שני בלונים בפנים"},
+ "idea": {"en": "Your lungs fill with air like balloons. They take in oxygen your body needs and breathe out what it doesn't.", "pt": "Os pulmões enchem-se de ar como balões. Recebem o oxigénio de que o corpo precisa e deitam fora o que não precisa.", "he": "הריאות מתמלאות באוויר כמו בלונים. הן מכניסות חמצן שהגוף צריך ומוציאות את מה שהוא לא צריך."},
+ "hook": {"en": "About how many times do you breathe in one day?", "pt": "Mais ou menos quantas vezes respiras num dia?", "he": "בערך כמה פעמים אתם נושמים ביום אחד?"},
+ "options": [
+  {"en": "About 100", "pt": "Umas 100", "he": "בערך 100"},
+  {"en": "About 2,000", "pt": "Umas 2000", "he": "בערך 2,000"},
+  {"en": "More than 20,000", "pt": "Mais de 20 000", "he": "יותר מ-20,000"}],
+ "answer": 2,
+ "story": [
+  {"scene": "🎈 🎈", "mood": "curious", "say": {"en": "Lumi put his hands on his ribs and took a deep breath. His chest went out! 'Something is filling up in there.'", "pt": "O Lumi pôs as mãos nas costelas e respirou fundo. O peito foi para fora! 'Há qualquer coisa a encher aqui dentro.'", "he": "לומי שם ידיים על הצלעות ונשם עמוק. החזה שלו התרחב! 'משהו מתמלא שם בפנים.'"}},
+  {"scene": "🌬️ ➡️ ❤️", "mood": "think", "say": {"en": "His lungs were filling with air. Tiny pockets inside pass oxygen into his blood, and the heart sends it everywhere.", "pt": "Os pulmões estavam a encher-se de ar. Lá dentro, uns saquinhos minúsculos passam o oxigénio para o sangue, e o coração manda-o para todo o lado.", "he": "הריאות שלו התמלאו באוויר. כיסים זעירים בפנים מעבירים חמצן לדם, והלב שולח אותו לכל מקום."}},
+  {"scene": "😴 🌬️", "mood": "sleepy", "say": {"en": "That night, Lumi noticed he was still breathing, even half asleep. He never has to remember to do it!", "pt": "Nessa noite, o Lumi reparou que continuava a respirar, mesmo meio a dormir. Nunca se tem de lembrar de o fazer!", "he": "באותו לילה לומי שם לב שהוא עדיין נושם, גם חצי ישן. הוא אף פעם לא צריך לזכור לעשות את זה!"}}],
+ "reveal": {"en": "You breathe over 20,000 times a day, mostly without thinking. A big muscle under your lungs, the diaphragm, pulls down to suck air in. Slow, deep breaths can also help you calm down.", "pt": "Respiras mais de 20 000 vezes por dia, quase sempre sem pensar. Um músculo grande por baixo dos pulmões, o diafragma, puxa para baixo para o ar entrar. Respirar devagar e fundo também ajuda a acalmar.", "he": "אתם נושמים יותר מ-20,000 פעמים ביום, בדרך כלל בלי לחשוב. שריר גדול מתחת לריאות, הסרעפת, מושך למטה כדי לשאוב אוויר פנימה. נשימות איטיות ועמוקות גם עוזרות להירגע."},
+ "mission": {"en": "Count your breaths for one minute while sitting still. Then run on the spot and count again.", "pt": "Conta as tuas respirações durante um minuto, sentado e quieto. Depois corre no mesmo sítio e conta outra vez.", "he": "תספרו את הנשימות שלכם במשך דקה בישיבה. ואז תרוצו במקום ותספרו שוב."},
+ "dinner": {"en": "Who can blow a feather or a napkin furthest across the table?", "pt": "Quem consegue soprar uma pena ou um guardanapo mais longe na mesa?", "he": "מי מצליח לנשוף נוצה או מפית הכי רחוק על השולחן?"}
+},
+{
+ "id": "a-million", "schema": 1, "n": 77, "cat": "math", "emoji": "🔢",
+ "title": {"en": "How big is a million?", "pt": "Quão grande é um milhão?", "he": "כמה גדול זה מיליון?"},
+ "idea": {"en": "A million is a thousand thousands. It's much, much bigger than it sounds.", "pt": "Um milhão são mil vezes mil. É muito, muito maior do que parece.", "he": "מיליון זה אלף פעמים אלף. זה הרבה הרבה יותר גדול ממה שזה נשמע."},
+ "hook": {"en": "If you count one number every second, without stopping, how long to reach a million?", "pt": "Se contares um número por segundo, sem parar, quanto tempo demoras a chegar a um milhão?", "he": "אם סופרים מספר אחד כל שנייה, בלי לעצור, כמה זמן ייקח להגיע למיליון?"},
+ "options": [
+  {"en": "About an hour", "pt": "Mais ou menos uma hora", "he": "בערך שעה"},
+  {"en": "About a day", "pt": "Mais ou menos um dia", "he": "בערך יום"},
+  {"en": "More than 11 days", "pt": "Mais de 11 dias", "he": "יותר מ-11 ימים"}],
+ "answer": 2,
+ "story": [
+  {"scene": "🗣️ 1, 2, 3...", "mood": "curious", "say": {"en": "'I'll count to a million!' said Lumi. 'One, two, three...' After a whole minute he was only at sixty.", "pt": "'Vou contar até um milhão!', disse o Lumi. 'Um, dois, três...' Ao fim de um minuto inteiro, só ia no sessenta.", "he": "'אני אספור עד מיליון!' אמר לומי. 'אחת, שתיים, שלוש...' אחרי דקה שלמה הוא היה רק בשישים."}},
+  {"scene": "🧮 📅", "mood": "think", "say": {"en": "Grandma did the math. Counting day and night, never sleeping, never eating, it would take more than eleven days!", "pt": "A avó fez as contas. A contar dia e noite, sem dormir e sem comer, ia demorar mais de onze dias!", "he": "סבתא עשתה חשבון. לספור יום ולילה, בלי לישון ובלי לאכול, ייקח יותר מאחד עשר ימים!"}},
+  {"scene": "🍚 🍚 🍚", "mood": "wow", "say": {"en": "'A million grains of rice would fill a big bucket,' she said. 'And a million euros in coins would be too heavy to lift!'", "pt": "'Um milhão de grãos de arroz enchia um balde grande', disse ela. 'E um milhão de euros em moedas era pesado demais para levantar!'", "he": "'מיליון גרגרי אורז ימלאו דלי גדול,' היא אמרה. 'ומיליון יורו במטבעות יהיו כבדים מדי להרים!'"}}],
+ "reveal": {"en": "A million seconds is about 11 and a half days. A billion seconds is more than 30 years! Big numbers are hard to imagine, so comparing them with things we know helps a lot.", "pt": "Um milhão de segundos são cerca de 11 dias e meio. Mil milhões de segundos são mais de 30 anos! Os números grandes são difíceis de imaginar, por isso compará-los com coisas que conhecemos ajuda muito.", "he": "מיליון שניות זה בערך 11 וחצי ימים. מיליארד שניות זה יותר מ-30 שנה! קשה לדמיין מספרים גדולים, אז מאוד עוזר להשוות אותם לדברים שאנחנו מכירים."},
+ "mission": {"en": "Count how many grains of rice fit in one teaspoon. How many teaspoons would make a million?", "pt": "Conta quantos grãos de arroz cabem numa colher de chá. Quantas colheres eram precisas para um milhão?", "he": "תספרו כמה גרגרי אורז נכנסים בכפית. כמה כפיות צריך בשביל מיליון?"},
+ "dinner": {"en": "What do you think there are a million of in the world?", "pt": "De que é que achas que há um milhão no mundo?", "he": "ממה לדעתכם יש מיליון בעולם?"}
+},
+{
+ "id": "story-problem", "schema": 1, "n": 78, "cat": "creativity", "emoji": "📖",
+ "title": {"en": "Every story needs a problem", "pt": "Todas as histórias precisam de um problema", "he": "כל סיפור צריך בעיה"},
+ "idea": {"en": "A good story has someone who wants something, a problem in the way, and a way through it.", "pt": "Uma boa história tem alguém que quer uma coisa, um problema pelo caminho e uma maneira de o resolver.", "he": "בסיפור טוב יש מישהו שרוצה משהו, בעיה שעומדת בדרך, ודרך לעבור אותה."},
+ "hook": {"en": "Which story is more exciting?", "pt": "Que história é mais emocionante?", "he": "איזה סיפור יותר מרגש?"},
+ "options": [
+  {"en": "A rabbit eats a carrot. The end.", "pt": "Um coelho come uma cenoura. Fim.", "he": "ארנב אוכל גזר. הסוף."},
+  {"en": "A rabbit wants a carrot, but a fox guards it", "pt": "Um coelho quer uma cenoura, mas uma raposa guarda-a", "he": "ארנב רוצה גזר, אבל שועל שומר עליו"}],
+ "answer": 1,
+ "story": [
+  {"scene": "🐇 🥕", "mood": "sleepy", "say": {"en": "Lumi wrote a story: 'A rabbit found a carrot and ate it.' He read it out loud. Everyone yawned.", "pt": "O Lumi escreveu uma história: 'Um coelho encontrou uma cenoura e comeu-a.' Leu-a em voz alta. Toda a gente bocejou.", "he": "לומי כתב סיפור: 'ארנב מצא גזר ואכל אותו.' הוא הקריא אותו. כולם פיהקו."}},
+  {"scene": "🐇 🦊 🥕", "mood": "think", "say": {"en": "So he added a problem: the carrot was in a garden guarded by a sleepy fox. Now everyone leaned in.", "pt": "Então acrescentou um problema: a cenoura estava numa horta guardada por uma raposa ensonada. Agora toda a gente se inclinou para ouvir.", "he": "אז הוא הוסיף בעיה: הגזר היה בגינה ששומר עליה שועל מנומנם. עכשיו כולם התקרבו להקשיב."}},
+  {"scene": "🐇 🎶 🦊😴", "mood": "happy", "say": {"en": "The rabbit sang a lullaby until the fox snored, then tiptoed in. 'Again!' shouted his sister.", "pt": "O coelho cantou uma canção de embalar até a raposa ressonar, e depois entrou em bicos de pés. 'Outra vez!', gritou a irmã.", "he": "הארנב שר שיר ערש עד שהשועל נחר, ואז נכנס על קצות האצבעות. 'עוד פעם!' צעקה אחותו."}}],
+ "reveal": {"en": "Almost every story, from fairy tales to films, has the same bones: a character, something they want, a problem, and how they solve it. The problem is what makes us care.", "pt": "Quase todas as histórias, dos contos de fadas aos filmes, têm o mesmo esqueleto: uma personagem, uma coisa que ela quer, um problema e a maneira como o resolve. É o problema que nos faz importar.", "he": "כמעט כל סיפור, מאגדות ועד סרטים, בנוי מאותו שלד: דמות, משהו שהיא רוצה, בעיה, ואיך היא פותרת אותה. הבעיה היא מה שגורם לנו להתעניין."},
+ "mission": {"en": "Make up a story with a parent: you choose the character, they choose the problem, together you find the solution.", "pt": "Inventa uma história com um dos pais: tu escolhes a personagem, eles escolhem o problema e juntos encontram a solução.", "he": "תמציאו סיפור עם הורה: אתם בוחרים את הדמות, הוא בוחר את הבעיה, וביחד מוצאים פתרון."},
+ "dinner": {"en": "What was the biggest problem in your favourite film, and how was it solved?", "pt": "Qual era o maior problema do teu filme preferido, e como foi resolvido?", "he": "מה הייתה הבעיה הכי גדולה בסרט האהוב עליכם, ואיך היא נפתרה?"}
+},
+{
+ "id": "not-yours", "schema": 1, "n": 79, "cat": "ethics", "emoji": "🎒",
+ "title": {"en": "Not mine to take", "pt": "Não é meu", "he": "זה לא שלי"},
+ "idea": {"en": "Taking something that isn't yours, even something small, hurts trust. Ask first, give back.", "pt": "Tirar uma coisa que não é tua, mesmo pequena, estraga a confiança. Pede primeiro, devolve depois.", "he": "לקחת משהו שלא שלנו, אפילו משהו קטן, פוגע באמון. שואלים קודם, ומחזירים."},
+ "hook": {"en": "Lumi finds a nice eraser on the floor at school. What should he do?", "pt": "O Lumi encontra uma borracha gira no chão da escola. O que deve fazer?", "he": "לומי מוצא מחק יפה על הרצפה בבית הספר. מה הוא צריך לעשות?"},
+ "options": [
+  {"en": "Keep it, he found it", "pt": "Ficar com ela, encontrou-a", "he": "לשמור, הוא מצא אותו"},
+  {"en": "Try to find who lost it", "pt": "Tentar encontrar o dono", "he": "לנסות למצוא מי איבד"}],
+ "answer": 1,
+ "story": [
+  {"scene": "🧽 ✨", "mood": "curious", "say": {"en": "Under a desk, Lumi found a strawberry-shaped eraser that smelled like strawberries. 'Finders keepers!' he thought.", "pt": "Debaixo de uma mesa, o Lumi encontrou uma borracha em forma de morango, com cheiro a morango. 'Achado não é roubado!', pensou.", "he": "מתחת לשולחן לומי מצא מחק בצורת תות עם ריח של תות. 'מי שמוצא, זוכה!' הוא חשב."}},
+  {"scene": "😢 🔍", "mood": "think", "say": {"en": "Then he saw a girl searching her bag, almost crying. 'My grandma gave me my eraser,' she said.", "pt": "Depois viu uma menina a procurar na mochila, quase a chorar. 'A minha avó deu-me a minha borracha', disse ela.", "he": "ואז הוא ראה ילדה מחפשת בתיק, כמעט בוכה. 'סבתא שלי נתנה לי את המחק,' היא אמרה."}},
+  {"scene": "🍓 🤲 😊", "mood": "happy", "say": {"en": "Lumi held it out: 'Is this it?' Her whole face lit up. That felt much better than any eraser.", "pt": "O Lumi estendeu a mão: 'É esta?' A cara dela iluminou-se toda. Isso soube muito melhor do que qualquer borracha.", "he": "לומי הושיט את היד: 'זה המחק?' כל הפנים שלה נדלקו. זה הרגיש הרבה יותר טוב מכל מחק."}}],
+ "reveal": {"en": "Things often matter to people more than we can see: a gift, a memory, saved pocket money. Asking before borrowing, and returning what you find, makes people trust you. Everyone wants to live where things are safe.", "pt": "As coisas são muitas vezes mais importantes para as pessoas do que conseguimos ver: um presente, uma recordação, a mesada poupada. Pedir antes de pegar e devolver o que encontras faz com que as pessoas confiem em ti. Toda a gente quer viver num sítio onde as coisas estão seguras.", "he": "לפעמים דברים חשובים לאנשים יותר ממה שאנחנו רואים: מתנה, זיכרון, דמי כיס שנחסכו. לשאול לפני שלוקחים, ולהחזיר את מה שמוצאים, גורם לאנשים לסמוך עלינו. כולם רוצים לחיות במקום שבו הדברים בטוחים."},
+ "mission": {"en": "Today, ask before using anything that belongs to someone else, even a pencil.", "pt": "Hoje, pede antes de usares qualquer coisa que seja de outra pessoa, mesmo um lápis.", "he": "היום, תשאלו לפני שאתם משתמשים במשהו של מישהו אחר, אפילו עיפרון."},
+ "dinner": {"en": "Have you ever lost something special? How did it feel?", "pt": "Já perdeste alguma coisa especial? Como te sentiste?", "he": "איבדתם פעם משהו מיוחד? איך הרגשתם?"}
+},
+{
+ "id": "practise-hard-part", "schema": 1, "n": 80, "cat": "growth", "emoji": "🎹",
+ "title": {"en": "Practise the hard part", "pt": "Treinar a parte difícil", "he": "להתאמן על החלק הקשה"},
+ "idea": {"en": "The fastest way to get better is to practise the part you find hardest, not the part you already know.", "pt": "A maneira mais rápida de melhorar é treinar a parte que achas mais difícil, e não a que já sabes.", "he": "הדרך הכי מהירה להשתפר היא להתאמן על החלק הכי קשה לנו, ולא על מה שכבר יודעים."},
+ "hook": {"en": "Lumi plays his song from the start every time, but always gets stuck at the same spot. What would help most?", "pt": "O Lumi toca a música sempre desde o início, mas encrava sempre no mesmo sítio. O que ajudava mais?", "he": "לומי מנגן את השיר כל פעם מההתחלה, אבל תמיד נתקע באותו מקום. מה הכי יעזור?"},
+ "options": [
+  {"en": "Play from the start again", "pt": "Tocar outra vez desde o início", "he": "לנגן שוב מההתחלה"},
+  {"en": "Practise just the tricky bit", "pt": "Treinar só a parte difícil", "he": "להתאמן רק על הקטע הקשה"}],
+ "answer": 1,
+ "story": [
+  {"scene": "🎹 🔁", "mood": "think", "say": {"en": "Lumi played the easy beginning, the easy middle... and crash, the hard bit. Again from the start. Crash. Again. Crash.", "pt": "O Lumi tocava o princípio fácil, o meio fácil... e pumba, a parte difícil. Outra vez do início. Pumba. Outra vez. Pumba.", "he": "לומי ניגן את ההתחלה הקלה, את האמצע הקל... ובום, החלק הקשה. שוב מההתחלה. בום. שוב. בום."}},
+  {"scene": "🎯 🎹", "mood": "curious", "say": {"en": "His teacher said: 'Play only those four notes, slowly, ten times.' Boring? A little. But his fingers started to learn.", "pt": "A professora disse: 'Toca só aquelas quatro notas, devagar, dez vezes.' Aborrecido? Um bocadinho. Mas os dedos começaram a aprender.", "he": "המורה אמרה: 'תנגן רק את ארבעת התווים האלה, לאט, עשר פעמים.' משעמם? קצת. אבל האצבעות התחילו ללמוד."}},
+  {"scene": "🎶 😄", "mood": "happy", "say": {"en": "The next day he played the whole song without stopping. The hard part was now the easy part!", "pt": "No dia seguinte tocou a música inteira sem parar. A parte difícil tinha passado a ser fácil!", "he": "למחרת הוא ניגן את כל השיר בלי לעצור. החלק הקשה נהיה החלק הקל!"}}],
+ "reveal": {"en": "Doing what we already know feels nice, but it doesn't teach much. Experts find their weakest spot and practise it slowly, again and again. It's the same for football, reading or drawing.", "pt": "Fazer o que já sabemos sabe bem, mas não ensina muito. Os especialistas encontram o seu ponto mais fraco e treinam-no devagar, vezes sem conta. É igual no futebol, na leitura ou no desenho.", "he": "לעשות את מה שכבר יודעים מרגיש נעים, אבל זה לא מלמד הרבה. מומחים מוצאים את הנקודה הכי חלשה שלהם ומתאמנים עליה לאט, שוב ושוב. זה אותו דבר בכדורגל, בקריאה או בציור."},
+ "mission": {"en": "Pick one thing you're learning. Find its hardest part and practise only that, slowly, five times.", "pt": "Escolhe uma coisa que estás a aprender. Encontra a parte mais difícil e treina só essa, devagar, cinco vezes.", "he": "תבחרו משהו שאתם לומדים. תמצאו את החלק הכי קשה בו ותתאמנו רק עליו, לאט, חמש פעמים."},
+ "dinner": {"en": "What's the hardest part of something you're learning right now?", "pt": "Qual é a parte mais difícil de uma coisa que estás a aprender agora?", "he": "מה החלק הכי קשה במשהו שאתם לומדים עכשיו?"}
+}
+]

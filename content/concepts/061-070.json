@@ -1,0 +1,175 @@
+[
+{
+ "id": "earth-spins", "schema": 1, "n": 61, "cat": "science", "emoji": "🌍",
+ "title": {"en": "The spinning Earth", "pt": "A Terra que gira", "he": "כדור הארץ מסתובב"},
+ "idea": {"en": "Day and night happen because the Earth spins. The sun doesn't move across the sky: we do.", "pt": "O dia e a noite acontecem porque a Terra gira. Não é o sol que atravessa o céu: somos nós que andamos.", "he": "יום ולילה קורים כי כדור הארץ מסתובב. השמש לא זזה בשמיים: אנחנו זזים."},
+ "hook": {"en": "Every day the sun rises in the east and sets in the west. What is really moving?", "pt": "Todos os dias o sol nasce a nascente e põe-se a poente. O que é que se está mesmo a mexer?", "he": "כל יום השמש זורחת במזרח ושוקעת במערב. מה באמת זז?"},
+ "options": [
+  {"en": "The sun goes around us", "pt": "O sol anda à nossa volta", "he": "השמש מסתובבת סביבנו"},
+  {"en": "The Earth spins", "pt": "A Terra gira", "he": "כדור הארץ מסתובב"},
+  {"en": "The clouds push the sun", "pt": "As nuvens empurram o sol", "he": "העננים דוחפים את השמש"}],
+ "answer": 1,
+ "story": [
+  {"scene": "🌅 👀", "mood": "think", "say": {"en": "Lumi watched the sunset. 'The sun is going to sleep behind the hills,' he said. Grandpa smiled: 'Or are we turning away from it?'", "pt": "O Lumi via o pôr do sol. 'O sol vai dormir atrás dos montes', disse. O avô sorriu: 'Ou somos nós que nos estamos a virar?'", "he": "לומי הסתכל על השקיעה. 'השמש הולכת לישון מאחורי הגבעות,' הוא אמר. סבא חייך: 'או שאנחנו מסתובבים ממנה?'"}},
+  {"scene": "🔦 🍊", "mood": "curious", "say": {"en": "Grandpa shone a torch at an orange and slowly turned it. One side was bright, the other dark. Turn, turn: day, night!", "pt": "O avô apontou uma lanterna a uma laranja e rodou-a devagar. Um lado estava iluminado, o outro às escuras. Roda, roda: dia, noite!", "he": "סבא כיוון פנס לתפוז וסובב אותו לאט. צד אחד היה מואר, השני חשוך. מסתובב, מסתובב: יום, לילה!"}},
+  {"scene": "🌍 💨", "mood": "wow", "say": {"en": "'We're spinning right now?' asked Lumi. 'Very fast, and we don't even feel it,' said Grandpa.", "pt": "'Estamos a girar agora mesmo?', perguntou o Lumi. 'Muito depressa, e nem sentimos', disse o avô.", "he": "'אנחנו מסתובבים ממש עכשיו?' שאל לומי. 'מהר מאוד, ואנחנו אפילו לא מרגישים,' אמר סבא."}}],
+ "reveal": {"en": "The Earth turns all the way around once a day. When your side faces the sun, it's day. When it faces away, it's night. While we sleep in Portugal, children in Australia are having lunch!", "pt": "A Terra dá uma volta inteira por dia. Quando o teu lado está virado para o sol, é dia. Quando está virado para o outro lado, é noite. Enquanto dormimos em Portugal, as crianças na Austrália estão a almoçar!", "he": "כדור הארץ מסתובב סיבוב שלם פעם ביום. כשהצד שלנו פונה לשמש, יש יום. כשהוא פונה הצידה, יש לילה. כשאנחנו ישנים בפורטוגל, ילדים באוסטרליה אוכלים ארוחת צהריים!"},
+ "mission": {"en": "Do the orange and torch trick in a dark room. Stick a tiny paper person on the orange and watch them go from day to night.", "pt": "Faz o truque da laranja e da lanterna num quarto escuro. Cola um bonequinho de papel na laranja e vê-o passar do dia para a noite.", "he": "תעשו את הטריק של התפוז והפנס בחדר חשוך. תדביקו על התפוז איש קטן מנייר ותראו אותו עובר מיום ללילה."},
+ "dinner": {"en": "If the Earth stopped spinning, what would our days be like?", "pt": "Se a Terra parasse de girar, como seriam os nossos dias?", "he": "אם כדור הארץ היה מפסיק להסתובב, איך היו נראים הימים שלנו?"}
+},
+{
+ "id": "budget-jars", "schema": 1, "n": 62, "cat": "money", "emoji": "🫙",
+ "title": {"en": "Spend, save, give", "pt": "Gastar, poupar, dar", "he": "להוציא, לחסוך, לתת"},
+ "idea": {"en": "A budget is a plan for your money before you spend it. Splitting it into jars makes the plan easy.", "pt": "Um orçamento é um plano para o teu dinheiro antes de o gastares. Dividi-lo em frascos torna o plano fácil.", "he": "תקציב זו תוכנית לכסף שלנו לפני שמוציאים אותו. לחלק אותו לצנצנות עושה את התוכנית קלה."},
+ "hook": {"en": "Lumi got 3 euros. If he spends it all today, what happens to the bike he's dreaming of?", "pt": "O Lumi recebeu 3 euros. Se os gastar todos hoje, o que acontece à bicicleta com que sonha?", "he": "לומי קיבל 3 יורו. אם הוא יוציא הכול היום, מה יקרה לאופניים שהוא חולם עליהם?"},
+ "options": [
+  {"en": "It gets closer", "pt": "Fica mais perto", "he": "הם מתקרבים"},
+  {"en": "It doesn't get any closer", "pt": "Não fica nada mais perto", "he": "הם לא מתקרבים בכלל"}],
+ "answer": 1,
+ "story": [
+  {"scene": "🪙🪙🪙", "mood": "think", "say": {"en": "Lumi always spent his coins the same day. Then he never had money for the big things he really wanted.", "pt": "O Lumi gastava sempre as moedas no mesmo dia. Depois nunca tinha dinheiro para as coisas grandes que queria mesmo.", "he": "לומי תמיד הוציא את המטבעות באותו יום. ואז אף פעם לא היה לו כסף לדברים הגדולים שהוא באמת רצה."}},
+  {"scene": "🫙 🫙 🫙", "mood": "curious", "say": {"en": "So he labelled three jars: SPEND, SAVE, GIVE. Each time he got 3 coins, one went into each jar.", "pt": "Então etiquetou três frascos: GASTAR, POUPAR, DAR. Sempre que recebia 3 moedas, punha uma em cada frasco.", "he": "אז הוא סימן שלוש צנצנות: להוציא, לחסוך, לתת. כל פעם שקיבל 3 מטבעות, אחד נכנס לכל צנצנת."}},
+  {"scene": "🍬 🚲 🎁", "mood": "happy", "say": {"en": "He still bought small treats. The bike jar slowly filled. And the give jar bought food for the animal shelter!", "pt": "Continuou a comprar pequenos miminhos. O frasco da bicicleta foi enchendo devagar. E o frasco do dar comprou comida para o abrigo de animais!", "he": "הוא עדיין קנה פינוקים קטנים. צנצנת האופניים התמלאה לאט. וצנצנת הנתינה קנתה אוכל למקלט לבעלי חיים!"}}],
+ "reveal": {"en": "Grown ups do the same thing with a budget: before money is spent, they decide where each part goes. A plan means today can be fun and tomorrow is taken care of too.", "pt": "Os adultos fazem o mesmo com um orçamento: antes de gastar, decidem para onde vai cada parte. Com um plano, hoje pode ser divertido e o amanhã também fica tratado.", "he": "מבוגרים עושים אותו דבר עם תקציב: לפני שמוציאים, מחליטים לאן הולך כל חלק. עם תוכנית, היום יכול להיות כיפי וגם המחר מסודר."},
+ "mission": {"en": "Make three jars or envelopes: spend, save, give. Decide together how to split the next money you get.", "pt": "Faz três frascos ou envelopes: gastar, poupar, dar. Decidam juntos como dividir o próximo dinheiro que receberes.", "he": "תכינו שלוש צנצנות או מעטפות: להוציא, לחסוך, לתת. תחליטו יחד איך לחלק את הכסף הבא שתקבלו."},
+ "dinner": {"en": "If our family had a give jar, who would we help with it?", "pt": "Se a nossa família tivesse um frasco do dar, a quem ajudávamos?", "he": "אם למשפחה שלנו הייתה צנצנת נתינה, למי היינו עוזרים בה?"}
+},
+{
+ "id": "body-language", "schema": 1, "n": 63, "cat": "people", "emoji": "🙆",
+ "title": {"en": "Talking without words", "pt": "Falar sem palavras", "he": "לדבר בלי מילים"},
+ "idea": {"en": "Faces, hands and bodies send messages too. Noticing them helps you understand how people feel.", "pt": "As caras, as mãos e o corpo também mandam mensagens. Reparar nelas ajuda a perceber o que as pessoas sentem.", "he": "גם פנים, ידיים וגוף שולחים מסרים. כששמים לב אליהם, מבינים יותר טוב מה אנשים מרגישים."},
+ "hook": {"en": "Lumi's friend says 'I'm fine', but his arms are crossed and he's looking at the floor. Is he fine?", "pt": "O amigo do Lumi diz 'Estou bem', mas tem os braços cruzados e está a olhar para o chão. Estará bem?", "he": "החבר של לומי אומר 'אני בסדר', אבל הידיים שלו שלובות והוא מסתכל על הרצפה. הוא בסדר?"},
+ "options": [
+  {"en": "Yes, he said so", "pt": "Sim, ele disse", "he": "כן, הוא אמר"},
+  {"en": "Maybe not", "pt": "Talvez não", "he": "אולי לא"}],
+ "answer": 1,
+ "story": [
+  {"scene": "🙅 😶", "mood": "think", "say": {"en": "'I'm fine,' said Lumi's friend. But his mouth was tight and he wouldn't look up. His body was saying something else.", "pt": "'Estou bem', disse o amigo do Lumi. Mas tinha a boca apertada e não levantava os olhos. O corpo dele dizia outra coisa.", "he": "'אני בסדר,' אמר החבר של לומי. אבל הפה שלו היה קפוץ והוא לא הרים את העיניים. הגוף שלו אמר משהו אחר."}},
+  {"scene": "🤔 💬", "mood": "curious", "say": {"en": "Lumi sat next to him quietly. After a while he asked: 'You look a bit sad. Do you want to talk?'", "pt": "O Lumi sentou-se ao lado dele, calado. Passado um bocado, perguntou: 'Pareces um bocadinho triste. Queres falar?'", "he": "לומי ישב לידו בשקט. אחרי כמה זמן הוא שאל: 'אתה נראה קצת עצוב. רוצה לדבר?'"}},
+  {"scene": "🐶 😢 🤗", "mood": "happy", "say": {"en": "His friend's dog was sick. He hadn't wanted to say it. Lumi had heard it anyway, without any words.", "pt": "O cão do amigo estava doente. Ele não tinha querido dizer. Mas o Lumi tinha percebido na mesma, sem palavras.", "he": "הכלב של החבר היה חולה. הוא לא רצה להגיד. אבל לומי שמע את זה בכל זאת, בלי מילים."}}],
+ "reveal": {"en": "We talk with our faces, our eyes, our hands and how we stand. Smiles, frowns, slumped shoulders and bouncy steps all say something. When words and body don't match, the body is often telling the truth.", "pt": "Falamos com a cara, com os olhos, com as mãos e com a maneira como estamos de pé. Os sorrisos, as caras fechadas, os ombros descaídos e os passos saltitantes dizem todos alguma coisa. Quando as palavras e o corpo não combinam, muitas vezes é o corpo que diz a verdade.", "he": "אנחנו מדברים עם הפנים, העיניים, הידיים והדרך שבה אנחנו עומדים. חיוך, פרצוף כועס, כתפיים שמוטות וצעדים קופצניים, כולם אומרים משהו. כשהמילים והגוף לא מתאימים, הרבה פעמים הגוף מספר את האמת."},
+ "mission": {"en": "Play feelings charades: act out a feeling without words. Can the others guess it?", "pt": "Joguem às mímicas dos sentimentos: representa um sentimento sem palavras. Os outros conseguem adivinhar?", "he": "תשחקו פנטומימה של רגשות: תציגו רגש בלי מילים. האחרים מצליחים לנחש?"},
+ "dinner": {"en": "Without saying a word, show how your day was. Everyone guesses!", "pt": "Sem dizeres uma palavra, mostra como foi o teu dia. Todos adivinham!", "he": "בלי להגיד מילה, תראו איך היה היום שלכם. כולם מנחשים!"}
+},
+{
+ "id": "plants-eat-light", "schema": 1, "n": 64, "cat": "nature", "emoji": "🌿",
+ "title": {"en": "Plants eat sunlight", "pt": "As plantas comem luz", "he": "צמחים אוכלים אור"},
+ "idea": {"en": "Plants make their own food from sunlight, water and air, and they give out the oxygen we breathe.", "pt": "As plantas fazem a sua própria comida com luz do sol, água e ar, e libertam o oxigénio que respiramos.", "he": "צמחים מכינים לעצמם אוכל מאור שמש, מים ואוויר, ומשחררים את החמצן שאנחנו נושמים."},
+ "hook": {"en": "A big tree weighs as much as many cars. Where did all that wood come from?", "pt": "Uma árvore grande pesa tanto como muitos carros. De onde veio aquela madeira toda?", "he": "עץ גדול שוקל כמו הרבה מכוניות. מאיפה הגיע כל העץ הזה?"},
+ "options": [
+  {"en": "Mostly from the soil", "pt": "Quase toda da terra", "he": "בעיקר מהאדמה"},
+  {"en": "Mostly from the air", "pt": "Quase toda do ar", "he": "בעיקר מהאוויר"},
+  {"en": "From the rain only", "pt": "Só da chuva", "he": "רק מהגשם"}],
+ "answer": 1,
+ "story": [
+  {"scene": "🌳 🤔", "mood": "think", "say": {"en": "Lumi hugged a huge oak tree. 'You don't have a mouth,' he said. 'So how did you get so big?'", "pt": "O Lumi abraçou um carvalho enorme. 'Tu não tens boca', disse ele. 'Então como é que ficaste tão grande?'", "he": "לומי חיבק עץ אלון ענק. 'אין לך פה,' הוא אמר. 'אז איך נהיית כל כך גדול?'"}},
+  {"scene": "☀️ 🍃 💨", "mood": "curious", "say": {"en": "The leaves are like little kitchens. They catch sunlight, drink water from the roots, and take in an invisible gas from the air.", "pt": "As folhas são como pequenas cozinhas. Apanham a luz do sol, bebem a água das raízes e respiram um gás invisível que está no ar.", "he": "העלים הם כמו מטבחים קטנים. הם קולטים אור שמש, שותים מים מהשורשים, ולוקחים מהאוויר גז בלתי נראה."}},
+  {"scene": "🍬 🌬️ 😮‍💨", "mood": "wow", "say": {"en": "With the sun's energy, they turn that into sugar to grow. And they breathe out oxygen, the air that we need!", "pt": "Com a energia do sol, transformam isso em açúcar para crescer. E deitam cá para fora oxigénio, o ar de que precisamos!", "he": "בעזרת האנרגיה של השמש הם הופכים את זה לסוכר כדי לגדול. והם נושפים החוצה חמצן, האוויר שאנחנו צריכים!"}}],
+ "reveal": {"en": "This is called photosynthesis. Surprisingly, most of a tree's wood is built from a gas in the air, carbon dioxide. We breathe out what plants need, and plants give out what we need. A perfect team!", "pt": "Isto chama-se fotossíntese. Surpreendentemente, a maior parte da madeira de uma árvore é feita de um gás do ar, o dióxido de carbono. Nós expiramos aquilo de que as plantas precisam, e as plantas libertam aquilo de que nós precisamos. Uma equipa perfeita!", "he": "לזה קוראים פוטוסינתזה. באופן מפתיע, רוב העץ של עץ בנוי מגז שנמצא באוויר, פחמן דו-חמצני. אנחנו נושפים את מה שצמחים צריכים, וצמחים משחררים את מה שאנחנו צריכים. צוות מושלם!"},
+ "mission": {"en": "Put a leaf in a glass of water in the sun. After an hour, look closely. Can you see tiny bubbles on it?", "pt": "Põe uma folha num copo de água ao sol. Ao fim de uma hora, olha bem. Vês bolhinhas na folha?", "he": "תשימו עלה בכוס מים בשמש. אחרי שעה תסתכלו טוב. רואים עליו בועות קטנות?"},
+ "dinner": {"en": "Which food on your plate grew by eating sunlight?", "pt": "Que comida do teu prato cresceu a comer luz do sol?", "he": "איזה אוכל בצלחת שלכם גדל מאכילת אור שמש?"}
+},
+{
+ "id": "first-impressions", "schema": 1, "n": 65, "cat": "thinking", "emoji": "📕",
+ "title": {"en": "Look past the cover", "pt": "Para lá da capa", "he": "מעבר לכריכה"},
+ "idea": {"en": "First impressions can be wrong. Get to know something, or someone, before you decide.", "pt": "As primeiras impressões podem estar erradas. Conhece primeiro uma coisa, ou alguém, antes de decidires.", "he": "רושם ראשון יכול להטעות. כדאי להכיר משהו, או מישהו, לפני שמחליטים."},
+ "hook": {"en": "A book has a boring grey cover. Will the story be boring too?", "pt": "Um livro tem uma capa cinzenta e sem graça. A história também vai ser aborrecida?", "he": "לספר יש כריכה אפורה ומשעממת. גם הסיפור יהיה משעמם?"},
+ "options": [
+  {"en": "Yes, surely", "pt": "Sim, de certeza", "he": "כן, בטוח"},
+  {"en": "Can't know until I read it", "pt": "Só sei se o ler", "he": "אי אפשר לדעת עד שקוראים"}],
+ "answer": 1,
+ "story": [
+  {"scene": "📕 😒", "mood": "think", "say": {"en": "At the library, Lumi skipped a plain grey book. 'Boring,' he said, and picked one with a shiny dragon on it.", "pt": "Na biblioteca, o Lumi passou à frente de um livro cinzento e simples. 'Aborrecido', disse, e escolheu um com um dragão brilhante.", "he": "בספרייה לומי דילג על ספר אפור ופשוט. 'משעמם,' הוא אמר, ובחר ספר עם דרקון נוצץ."}},
+  {"scene": "🐉 😴", "mood": "sleepy", "say": {"en": "The dragon book was... not very good. Then his sister read him a page from the grey one.", "pt": "O livro do dragão era... assim-assim. Depois a irmã leu-lhe uma página do cinzento.", "he": "ספר הדרקון היה... לא משהו. ואז אחותו הקריאה לו עמוד מהספר האפור."}},
+  {"scene": "🏴‍☠️ 🗺️ 😮", "mood": "wow", "say": {"en": "Pirates! A secret map! A talking parrot! Lumi read it all in three days. It became his favourite book.", "pt": "Piratas! Um mapa secreto! Um papagaio que fala! O Lumi leu-o todo em três dias. Ficou o seu livro preferido.", "he": "פיראטים! מפה סודית! תוכי מדבר! לומי קרא את כולו בשלושה ימים. הוא נהיה הספר האהוב עליו."}}],
+ "reveal": {"en": "Our brains decide fast, from what they see first. That helps sometimes, but it's often wrong about books, food and especially people. The quiet kid in class might be the funniest friend you'll ever have.", "pt": "O cérebro decide depressa, pelo que vê primeiro. Às vezes ajuda, mas engana-se muitas vezes com livros, comida e sobretudo pessoas. O miúdo calado da turma pode ser o amigo mais divertido que vais ter.", "he": "המוח מחליט מהר, לפי מה שהוא רואה קודם. לפעמים זה עוזר, אבל הרבה פעמים זה טועה לגבי ספרים, אוכל ובעיקר אנשים. הילד השקט בכיתה יכול להיות החבר הכי מצחיק שיהיה לכם."},
+ "mission": {"en": "Try one thing today you think you won't like: a food, a game or a book. Was your first guess right?", "pt": "Experimenta hoje uma coisa de que achas que não vais gostar: uma comida, um jogo ou um livro. O teu primeiro palpite estava certo?", "he": "תנסו היום משהו שאתם חושבים שלא תאהבו: אוכל, משחק או ספר. הניחוש הראשון שלכם היה נכון?"},
+ "dinner": {"en": "Who is someone you liked more once you got to know them?", "pt": "De quem é que gostaste mais depois de o conheceres melhor?", "he": "מי מישהו שאהבתם יותר אחרי שהכרתם אותו?"}
+},
+{
+ "id": "pupils", "schema": 1, "n": 66, "cat": "body", "emoji": "👁️",
+ "title": {"en": "Eyes that adjust", "pt": "Olhos que se ajustam", "he": "עיניים שמתכווננות"},
+ "idea": {"en": "The black dot in your eye is a hole called the pupil. It grows in the dark and shrinks in bright light.", "pt": "A bolinha preta do olho é um buraco chamado pupila. Cresce no escuro e encolhe com luz forte.", "he": "הנקודה השחורה בעין היא חור שנקרא אישון. הוא גדל בחושך ומתכווץ באור חזק."},
+ "hook": {"en": "What is the black dot in the middle of your eye?", "pt": "O que é a bolinha preta no meio do olho?", "he": "מה זאת הנקודה השחורה באמצע העין?"},
+ "options": [
+  {"en": "A black sticker", "pt": "Um autocolante preto", "he": "מדבקה שחורה"},
+  {"en": "A hole that lets light in", "pt": "Um buraco que deixa entrar a luz", "he": "חור שמכניס אור"},
+  {"en": "Your brain", "pt": "O cérebro", "he": "המוח"}],
+ "answer": 1,
+ "story": [
+  {"scene": "🪞 👁️", "mood": "curious", "say": {"en": "Lumi looked into the mirror, very close. In the middle of the coloured part of his eye: a little black circle.", "pt": "O Lumi olhou-se ao espelho, muito de perto. No meio da parte colorida do olho: um circulozinho preto.", "he": "לומי הסתכל במראה, ממש מקרוב. באמצע החלק הצבעוני של העין: עיגול שחור קטן."}},
+  {"scene": "🌑 ⚫", "mood": "think", "say": {"en": "He turned off the light for a while, then turned it on and looked fast. The black circle was huge! Then it shrank, smaller and smaller.", "pt": "Apagou a luz durante um bocado, depois acendeu-a e olhou depressa. O círculo preto estava enorme! Depois foi encolhendo, cada vez mais pequeno.", "he": "הוא כיבה את האור לכמה זמן, ואז הדליק והסתכל מהר. העיגול השחור היה ענק! ואז הוא התכווץ, קטן וקטן יותר."}},
+  {"scene": "📷 👁️", "mood": "wow", "say": {"en": "His eye was working like a camera, opening wide to catch more light in the dark, and closing small in the sun.", "pt": "O olho estava a funcionar como uma máquina fotográfica: abria muito para apanhar mais luz no escuro e fechava-se ao sol.", "he": "העין שלו עבדה כמו מצלמה: נפתחה גדול כדי לתפוס יותר אור בחושך, ונסגרה קטן בשמש."}}],
+ "reveal": {"en": "The pupil is a real hole that lets light into your eye. The coloured part around it, the iris, is a ring of muscle that makes the hole bigger or smaller. It happens by itself, without you deciding.", "pt": "A pupila é um buraco a sério que deixa entrar a luz no olho. A parte colorida à volta, a íris, é um anel de músculo que torna o buraco maior ou mais pequeno. Acontece sozinho, sem tu decidires.", "he": "האישון הוא חור אמיתי שמכניס אור לעין. החלק הצבעוני מסביב, הקשתית, הוא טבעת של שריר שמגדילה או מקטינה את החור. זה קורה לבד, בלי שמחליטים."},
+ "mission": {"en": "With a grown up, sit in a dim room for a minute. Then switch on the light and watch each other's pupils shrink.", "pt": "Com um adulto, fiquem um minuto num quarto com pouca luz. Depois acendam a luz e vejam as pupilas um do outro a encolher.", "he": "עם מבוגר, שבו דקה בחדר חשוך למחצה. ואז תדליקו את האור ותסתכלו איך האישונים של כל אחד מתכווצים."},
+ "dinner": {"en": "Why do you think cats can see so well at night?", "pt": "Porque achas que os gatos veem tão bem à noite?", "he": "למה לדעתכם חתולים רואים כל כך טוב בלילה?"}
+},
+{
+ "id": "zero", "schema": 1, "n": 67, "cat": "math", "emoji": "0️⃣",
+ "title": {"en": "The big idea of zero", "pt": "A grande ideia do zero", "he": "הרעיון הגדול של אפס"},
+ "idea": {"en": "Zero means 'nothing', but it's also a clever placeholder that makes 1 different from 10 and 100.", "pt": "O zero quer dizer 'nada', mas também é um marcador esperto que faz o 1 diferente do 10 e do 100.", "he": "אפס אומר 'כלום', אבל הוא גם שומר מקום חכם שעושה את 1 שונה מ-10 ומ-100."},
+ "hook": {"en": "Was zero always a number?", "pt": "O zero sempre foi um número?", "he": "האם אפס תמיד היה מספר?"},
+ "options": [
+  {"en": "Yes, from the start", "pt": "Sim, desde sempre", "he": "כן, מההתחלה"},
+  {"en": "No, someone had to invent it", "pt": "Não, alguém teve de o inventar", "he": "לא, מישהו היה צריך להמציא אותו"}],
+ "answer": 1,
+ "story": [
+  {"scene": "🍎🍎 ➡️ 🫥", "mood": "think", "say": {"en": "Lumi ate both apples. 'How many are left?' asked Mum. 'None!' But how do you write none?", "pt": "O Lumi comeu as duas maçãs. 'Quantas sobram?', perguntou a mãe. 'Nenhuma!' Mas como se escreve nenhuma?", "he": "לומי אכל את שני התפוחים. 'כמה נשארו?' שאלה אמא. 'אף אחד!' אבל איך כותבים אף אחד?"}},
+  {"scene": "1️⃣ 🔟 💯", "mood": "curious", "say": {"en": "Then he looked at 1, 10 and 100. The 1 was the same, but the zeros pushed it to a bigger place. One, ten, one hundred!", "pt": "Depois olhou para 1, 10 e 100. O 1 era o mesmo, mas os zeros empurravam-no para um lugar maior. Um, dez, cem!", "he": "ואז הוא הסתכל על 1, 10 ו-100. ה-1 היה אותו דבר, אבל האפסים דחפו אותו למקום גדול יותר. אחד, עשר, מאה!"}},
+  {"scene": "📜 🇮🇳", "mood": "wow", "say": {"en": "Long ago, people had no zero, and big numbers were very hard to write. Mathematicians in India made zero a real number.", "pt": "Há muito tempo, não havia zero, e os números grandes eram muito difíceis de escrever. Uns matemáticos na Índia fizeram do zero um número a sério.", "he": "פעם לא היה אפס, והיה קשה מאוד לכתוב מספרים גדולים. מתמטיקאים בהודו הפכו את האפס למספר אמיתי."}}],
+ "reveal": {"en": "More than 1,300 years ago, mathematicians in India wrote rules for zero as a number. It travelled to Europe much later. Without zero, there would be no computers, which count only with 0 and 1!", "pt": "Há mais de 1300 anos, uns matemáticos na Índia escreveram regras para o zero como número. Só muito mais tarde chegou à Europa. Sem o zero, não havia computadores, que contam só com 0 e 1!", "he": "לפני יותר מ-1,300 שנה, מתמטיקאים בהודו כתבו חוקים לאפס בתור מספר. הוא הגיע לאירופה הרבה יותר מאוחר. בלי אפס לא היו מחשבים, שסופרים רק עם 0 ו-1!"},
+ "mission": {"en": "Find five zeros around the house: on clocks, prices, phone numbers or remote controls.", "pt": "Encontra cinco zeros pela casa: em relógios, preços, números de telefone ou comandos.", "he": "מצאו חמישה אפסים בבית: על שעונים, מחירים, מספרי טלפון או שלטים."},
+ "dinner": {"en": "What would be hard to do if zero didn't exist?", "pt": "O que seria difícil de fazer se o zero não existisse?", "he": "מה היה קשה לעשות אם לא היה אפס?"}
+},
+{
+ "id": "copy-then-change", "schema": 1, "n": 68, "cat": "creativity", "emoji": "🖌️",
+ "title": {"en": "Copy, then change", "pt": "Copiar e depois mudar", "he": "להעתיק ואז לשנות"},
+ "idea": {"en": "Artists often learn by copying work they love, then changing it until it becomes their own.", "pt": "Os artistas aprendem muitas vezes a copiar trabalhos de que gostam, e depois mudam-nos até ficarem seus.", "he": "אמנים הרבה פעמים לומדים מהעתקה של עבודות שהם אוהבים, ואז משנים עד שזה נהיה שלהם."},
+ "hook": {"en": "Is it OK to copy a drawing you love?", "pt": "Faz mal copiar um desenho de que gostas?", "he": "זה בסדר להעתיק ציור שאתם אוהבים?"},
+ "options": [
+  {"en": "Never, that's cheating", "pt": "Nunca, é batota", "he": "אף פעם, זה רמאות"},
+  {"en": "Yes, to learn, if you don't pretend it's yours", "pt": "Sim, para aprender, sem dizer que é teu", "he": "כן, כדי ללמוד, בלי להגיד שזה שלך"}],
+ "answer": 1,
+ "story": [
+  {"scene": "🐱 ✏️", "mood": "think", "say": {"en": "Lumi loved a drawing of a cat in a book. He tried to draw his own cat, but it looked like a potato with ears.", "pt": "O Lumi adorava o desenho de um gato num livro. Tentou desenhar o seu gato, mas parecia uma batata com orelhas.", "he": "לומי אהב ציור של חתול בספר. הוא ניסה לצייר חתול משלו, אבל זה נראה כמו תפוח אדמה עם אוזניים."}},
+  {"scene": "📖 ✏️ 🐱", "mood": "curious", "say": {"en": "So he copied the book's cat, slowly, line by line. Oh! The ears start like this. The tail curls like that.", "pt": "Então copiou o gato do livro, devagar, linha a linha. Ah! As orelhas começam assim. A cauda enrola-se assado.", "he": "אז הוא העתיק את החתול מהספר, לאט, קו אחרי קו. אה! האוזניים מתחילות ככה. הזנב מתעקל ככה."}},
+  {"scene": "🐱🎩🚀", "mood": "happy", "say": {"en": "Then he drew a new cat: with a hat, riding a rocket. The tricks he copied were now his tricks. The idea was all his own!", "pt": "Depois desenhou um gato novo: de chapéu, montado num foguetão. Os truques que copiou eram agora os seus. A ideia era toda dele!", "he": "ואז הוא צייר חתול חדש: עם כובע, רוכב על טיל. הטריקים שהעתיק נהיו הטריקים שלו. הרעיון היה כולו שלו!"}}],
+ "reveal": {"en": "Famous painters learned by copying older masters. Musicians start by playing other people's songs. Copying to learn is fine. Then you mix, change and add your own ideas. Just never say someone else's work is yours.", "pt": "Pintores famosos aprenderam a copiar mestres mais antigos. Os músicos começam por tocar canções de outras pessoas. Copiar para aprender não faz mal. Depois misturas, mudas e juntas as tuas ideias. Só nunca digas que o trabalho de outra pessoa é teu.", "he": "ציירים מפורסמים למדו מהעתקה של אמנים ותיקים. מוזיקאים מתחילים מנגינה של שירים של אחרים. להעתיק כדי ללמוד זה בסדר. אחר כך מערבבים, משנים ומוסיפים רעיונות משלכם. רק אף פעם לא אומרים שעבודה של מישהו אחר היא שלנו."},
+ "mission": {"en": "Copy a picture you like. Then draw it again, but change three things to make it yours.", "pt": "Copia um desenho de que gostes. Depois desenha-o outra vez, mas muda três coisas para ficar teu.", "he": "תעתיקו ציור שאתם אוהבים. ואז תציירו אותו שוב, אבל תשנו שלושה דברים כדי שיהיה שלכם."},
+ "dinner": {"en": "Who would you like to learn from, if you could copy anyone's skill?", "pt": "Com quem gostavas de aprender, se pudesses copiar o jeito de alguém?", "he": "ממי הייתם רוצים ללמוד, אם הייתם יכולים להעתיק מיומנות של מישהו?"}
+},
+{
+ "id": "sharing", "schema": 1, "n": 69, "cat": "ethics", "emoji": "🧸",
+ "title": {"en": "Sharing makes more", "pt": "Partilhar dá mais", "he": "לשתף נותן יותר"},
+ "idea": {"en": "When you share, you have less of the thing, but often more fun, friends and good feelings.", "pt": "Quando partilhas, ficas com menos da coisa, mas muitas vezes com mais diversão, amigos e bons sentimentos.", "he": "כשמשתפים, נשאר פחות מהדבר עצמו, אבל הרבה פעמים יש יותר כיף, חברים ותחושה טובה."},
+ "hook": {"en": "Lumi has a big box of blocks. His friend has none. If he shares, will he have more or less fun?", "pt": "O Lumi tem uma caixa grande de blocos. O amigo não tem nenhum. Se partilhar, vai divertir-se mais ou menos?", "he": "ללומי יש קופסה גדולה של קוביות. לחבר שלו אין. אם הוא ישתף, יהיה לו יותר כיף או פחות?"},
+ "options": [
+  {"en": "Less, fewer blocks for him", "pt": "Menos, fica com menos blocos", "he": "פחות, יהיו לו פחות קוביות"},
+  {"en": "More, they can build together", "pt": "Mais, podem construir juntos", "he": "יותר, הם יכולים לבנות ביחד"}],
+ "answer": null,
+ "story": [
+  {"scene": "🧱 🧒", "mood": "think", "say": {"en": "Lumi was building a castle alone. His friend watched. 'Can I have some blocks?' 'No, I need them all!'", "pt": "O Lumi estava a construir um castelo sozinho. O amigo ficou a ver. 'Dás-me alguns blocos?' 'Não, preciso de todos!'", "he": "לומי בנה טירה לבד. החבר שלו הסתכל. 'אפשר כמה קוביות?' 'לא, אני צריך את כולן!'"}},
+  {"scene": "🏰 😐", "mood": "sleepy", "say": {"en": "The castle was finished. Nobody to show it to, nobody to play knights with. It was a bit lonely.", "pt": "O castelo ficou pronto. Ninguém a quem o mostrar, ninguém com quem brincar aos cavaleiros. Era um bocadinho solitário.", "he": "הטירה הייתה גמורה. אין למי להראות, אין עם מי לשחק אבירים. זה היה קצת בודד."}},
+  {"scene": "🏰🏰 🐉 😄", "mood": "happy", "say": {"en": "So he shared half. His friend built a second castle, and a dragon! Now there was a whole story to play.", "pt": "Então partilhou metade. O amigo construiu um segundo castelo, e um dragão! Agora havia uma história inteira para brincar.", "he": "אז הוא נתן חצי. החבר בנה טירה שנייה, ודרקון! עכשיו היה סיפור שלם לשחק בו."}}],
+ "reveal": {"en": "There's no wrong answer here: sharing does mean having less of the thing itself. But many things get better when shared: games, jokes, stories, food at a picnic. And it's still OK to keep a few special things just for you.", "pt": "Aqui não há respostas erradas: partilhar quer mesmo dizer ficar com menos da coisa. Mas muitas coisas ficam melhores quando se partilham: jogos, piadas, histórias, a comida num piquenique. E não faz mal guardares algumas coisas especiais só para ti.", "he": "אין פה תשובה לא נכונה: לשתף באמת אומר שנשאר פחות מהדבר עצמו. אבל הרבה דברים נהיים טובים יותר כשמשתפים: משחקים, בדיחות, סיפורים, אוכל בפיקניק. וזה עדיין בסדר לשמור כמה דברים מיוחדים רק לעצמכם."},
+ "mission": {"en": "Share something today: a toy, a snack, or a turn. Notice how the other person reacts.", "pt": "Partilha hoje alguma coisa: um brinquedo, um lanche ou a tua vez. Repara como reage a outra pessoa.", "he": "תשתפו היום משהו: צעצוע, חטיף או תור. שימו לב איך האדם השני מגיב."},
+ "dinner": {"en": "What's one thing you never want to share, and why?", "pt": "Que coisa é que nunca queres partilhar, e porquê?", "he": "מה הדבר שאף פעם לא תרצו לשתף, ולמה?"}
+},
+{
+ "id": "gratitude", "schema": 1, "n": 70, "cat": "growth", "emoji": "🙏",
+ "title": {"en": "Noticing the good", "pt": "Reparar no que é bom", "he": "לשים לב לטוב"},
+ "idea": {"en": "Noticing good things, even small ones, trains your brain to feel happier.", "pt": "Reparar nas coisas boas, mesmo nas pequenas, treina o cérebro para se sentir mais feliz.", "he": "לשים לב לדברים טובים, גם לקטנים, מאמן את המוח להרגיש שמח יותר."},
+ "hook": {"en": "Lumi had a bad day. Can he still find three good things that happened?", "pt": "O Lumi teve um dia mau. Mesmo assim, consegue encontrar três coisas boas que aconteceram?", "he": "ללומי היה יום רע. הוא עדיין יכול למצוא שלושה דברים טובים שקרו?"},
+ "options": [
+  {"en": "No, it was all bad", "pt": "Não, foi tudo mau", "he": "לא, הכול היה רע"},
+  {"en": "Yes, if he looks", "pt": "Sim, se procurar", "he": "כן, אם הוא יחפש"}],
+ "answer": 1,
+ "story": [
+  {"scene": "🌧️ 😞", "mood": "think", "say": {"en": "It rained, Lumi lost his pencil, and he fell in the playground. At bedtime he said: 'Worst day ever.'", "pt": "Choveu, o Lumi perdeu o lápis e caiu no recreio. À hora de deitar disse: 'O pior dia de sempre.'", "he": "ירד גשם, לומי איבד את העיפרון, והוא נפל בחצר. לפני השינה הוא אמר: 'היום הכי גרוע אי פעם.'"}},
+  {"scene": "🤔 1️⃣2️⃣3️⃣", "mood": "curious", "say": {"en": "Dad asked: 'Can you find three good things?' Lumi thought. A friend helped him up. Soup was hot. The puddles were great for jumping.", "pt": "O pai perguntou: 'Consegues encontrar três coisas boas?' O Lumi pensou. Um amigo ajudou-o a levantar-se. A sopa estava quentinha. As poças eram ótimas para saltar.", "he": "אבא שאל: 'אתה מוצא שלושה דברים טובים?' לומי חשב. חבר עזר לו לקום. המרק היה חם. השלוליות היו מעולות לקפיצות."}},
+  {"scene": "🛏️ 😊", "mood": "happy", "say": {"en": "The day hadn't changed. But Lumi fell asleep smiling. Thinking about the good parts felt better.", "pt": "O dia não tinha mudado. Mas o Lumi adormeceu a sorrir. Pensar nas partes boas soube melhor.", "he": "היום לא השתנה. אבל לומי נרדם עם חיוך. לחשוב על החלקים הטובים הרגיש יותר טוב."}}],
+ "reveal": {"en": "Our brains notice bad things more easily, to keep us safe. Gratitude is practising the opposite: looking for good things on purpose. People who do it often say they feel calmer and happier.", "pt": "O cérebro repara mais facilmente nas coisas más, para nos proteger. A gratidão é treinar o contrário: procurar coisas boas de propósito. As pessoas que o fazem muitas vezes dizem que se sentem mais calmas e mais felizes.", "he": "המוח שם לב בקלות לדברים רעים, כדי לשמור עלינו. הכרת תודה היא אימון של ההפך: לחפש דברים טובים בכוונה. אנשים שעושים את זה הרבה אומרים שהם מרגישים רגועים ושמחים יותר."},
+ "mission": {"en": "Before sleep tonight, say three good things from today, even tiny ones.", "pt": "Hoje antes de dormir, diz três coisas boas do dia, mesmo pequeninas.", "he": "הלילה לפני השינה, תגידו שלושה דברים טובים מהיום, אפילו קטנטנים."},
+ "dinner": {"en": "Everyone says one thing they're thankful for today. No repeats!", "pt": "Cada um diz uma coisa pela qual está grato hoje. Não se pode repetir!", "he": "כל אחד אומר דבר אחד שהוא מודה עליו היום. בלי לחזור!"}
+}
+]
