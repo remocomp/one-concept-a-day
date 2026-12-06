@@ -1,0 +1,174 @@
+[
+{
+ "id": "saying-no", "schema": 1, "n": 101, "cat": "people", "emoji": "✋",
+ "title": {"en": "Saying no kindly", "pt": "Dizer que não com gentileza", "he": "להגיד לא בעדינות"},
+ "idea": {"en": "You're allowed to say no. You can say it clearly and kindly at the same time.", "pt": "Podes dizer que não. Podes dizê-lo de forma clara e simpática ao mesmo tempo.", "he": "מותר להגיד לא. אפשר להגיד את זה ברור ובעדינות באותו זמן."},
+ "hook": {"en": "A friend wants Lumi to jump off a high wall. Lumi doesn't want to. What can he say?", "pt": "Um amigo quer que o Lumi salte de um muro alto. O Lumi não quer. O que pode dizer?", "he": "חבר רוצה שלומי יקפוץ מחומה גבוהה. לומי לא רוצה. מה הוא יכול להגיד?"},
+ "options": [
+  {"en": "'OK...' and jump anyway", "pt": "'Pronto...' e saltar na mesma", "he": "'טוב...' ולקפוץ בכל זאת"},
+  {"en": "'No thanks, let's do something else'", "pt": "'Não, obrigado, vamos fazer outra coisa'", "he": "'לא תודה, בוא נעשה משהו אחר'"},
+  {"en": "Run away and say nothing", "pt": "Fugir sem dizer nada", "he": "לברוח בלי להגיד כלום"}],
+ "answer": 1,
+ "story": [
+  {"scene": "🧱 ⬇️ 😟", "mood": "think", "say": {"en": "'Jump! Don't be a baby!' said his friend from the top of the wall. Lumi's tummy said no. But his mouth wanted to say yes.", "pt": "'Salta! Não sejas bebé!', disse o amigo lá de cima do muro. A barriga do Lumi dizia que não. Mas a boca queria dizer que sim.", "he": "'תקפוץ! אל תהיה תינוק!' אמר החבר מלמעלה על החומה. הבטן של לומי אמרה לא. אבל הפה רצה להגיד כן."}},
+  {"scene": "🗣️ 💪", "mood": "curious", "say": {"en": "He took a breath and said: 'No thanks. It's too high for me. Want to race to the tree instead?'", "pt": "Respirou fundo e disse: 'Não, obrigado. É alto demais para mim. Queres antes fazer uma corrida até à árvore?'", "he": "הוא לקח נשימה ואמר: 'לא תודה. זה גבוה מדי בשבילי. רוצה במקום זה להתחרות עד העץ?'"}},
+  {"scene": "🏃🏃 🌳", "mood": "happy", "say": {"en": "His friend shrugged and climbed down. 'OK, race you!' Saying no hadn't ended the friendship at all.", "pt": "O amigo encolheu os ombros e desceu. 'Está bem, aposto que ganho!' Dizer que não não tinha acabado com a amizade.", "he": "החבר משך בכתפיים וירד. 'בסדר, נתחרה!' להגיד לא בכלל לא הרס את החברות."}}],
+ "reveal": {"en": "A kind no is clear, friendly, and sometimes offers something else. You don't need a long excuse. Real friends accept a no. If someone keeps pushing, that's a good time to tell a grown up.", "pt": "Um não simpático é claro, amigável e às vezes propõe outra coisa. Não precisas de uma desculpa comprida. Os amigos a sério aceitam um não. Se alguém continuar a insistir, é boa altura para contar a um adulto.", "he": "לא עדין הוא ברור, ידידותי, ולפעמים מציע משהו אחר. לא צריך תירוץ ארוך. חברים אמיתיים מקבלים לא. אם מישהו ממשיך ללחוץ, זה זמן טוב לספר למבוגר."},
+ "mission": {"en": "Practise with a grown up: they ask you silly things, and you say a kind, clear no.", "pt": "Pratica com um adulto: ele pede-te coisas tolas e tu dizes um não claro e simpático.", "he": "תתאמנו עם מבוגר: הוא מבקש מכם דברים מטופשים, ואתם אומרים לא ברור ועדין."},
+ "dinner": {"en": "When is it hard to say no? When is it important?", "pt": "Quando é difícil dizer que não? Quando é importante?", "he": "מתי קשה להגיד לא? מתי זה חשוב?"}
+},
+{
+ "id": "ice-water-steam", "schema": 1, "n": 102, "cat": "science", "emoji": "🧊",
+ "title": {"en": "Solid, liquid, gas", "pt": "Sólido, líquido, gasoso", "he": "מוצק, נוזל, גז"},
+ "idea": {"en": "Ice, water and steam are the same thing in three forms. Heat and cold change one into another.", "pt": "O gelo, a água e o vapor são a mesma coisa em três formas. O calor e o frio transformam uma na outra.", "he": "קרח, מים ואדים הם אותו דבר בשלוש צורות. חום וקור הופכים אחד לשני."},
+ "hook": {"en": "Is an ice cube the same stuff as the water in your glass?", "pt": "Um cubo de gelo é feito da mesma coisa que a água do teu copo?", "he": "קוביית קרח עשויה מאותו חומר כמו המים בכוס?"},
+ "options": [
+  {"en": "Yes, just cold and hard", "pt": "Sim, só que fria e dura", "he": "כן, רק קר וקשה"},
+  {"en": "No, it's something else", "pt": "Não, é outra coisa", "he": "לא, זה משהו אחר"}],
+ "answer": 0,
+ "story": [
+  {"scene": "🧊 ☀️", "mood": "curious", "say": {"en": "Lumi put an ice cube on a plate in the sun. Slowly its edges got shiny, then it became a little puddle.", "pt": "O Lumi pôs um cubo de gelo num prato ao sol. Devagarinho, as pontas ficaram brilhantes, e depois virou uma pocinha.", "he": "לומי שם קוביית קרח על צלחת בשמש. לאט לאט הקצוות שלה נהיו מבריקים, ואז היא הפכה לשלולית קטנה."}},
+  {"scene": "🫖 ♨️", "mood": "wow", "say": {"en": "In the kitchen, Mum boiled water. Bubbles! And a cloud came out of the kettle and disappeared into the air.", "pt": "Na cozinha, a mãe ferveu água. Bolhas! E saiu uma nuvem da chaleira, que desapareceu no ar.", "he": "במטבח אמא הרתיחה מים. בועות! וענן יצא מהקומקום ונעלם באוויר."}},
+  {"scene": "🪞 💧", "mood": "think", "say": {"en": "She held a cold mirror over it. Tiny drops appeared! The steam had turned back into water. Same stuff all along.", "pt": "Ela pôs um espelho frio por cima. Apareceram gotinhas! O vapor tinha voltado a ser água. Sempre a mesma coisa.", "he": "היא החזיקה מעליו מראה קרה. הופיעו טיפות קטנות! האדים חזרו להיות מים. כל הזמן אותו חומר."}}],
+ "reveal": {"en": "Everything is made of tiny bits. In ice they hold tight: solid. In water they slide around: liquid. In steam they fly apart: gas. Water is special because we see all three forms every day.", "pt": "Tudo é feito de bocadinhos minúsculos. No gelo estão bem agarrados: sólido. Na água deslizam uns pelos outros: líquido. No vapor voam para todo o lado: gasoso. A água é especial porque vemos as três formas todos os dias.", "he": "הכול עשוי מחלקיקים זעירים. בקרח הם צמודים חזק: מוצק. במים הם מחליקים זה על זה: נוזל. באדים הם עפים לכל הכיוונים: גז. מים מיוחדים, כי אנחנו רואים את שלוש הצורות כל יום."},
+ "mission": {"en": "Race two ice cubes: one in the sun, one in the shade. Time how long each takes to melt.", "pt": "Façam uma corrida entre dois cubos de gelo: um ao sol, outro à sombra. Cronometrem quanto tempo demora cada um a derreter.", "he": "תעשו מרוץ בין שתי קוביות קרח: אחת בשמש, אחת בצל. תמדדו כמה זמן לוקח לכל אחת להימס."},
+ "dinner": {"en": "What other things melt or freeze? Chocolate? Butter? Candles?", "pt": "Que outras coisas derretem ou congelam? Chocolate? Manteiga? Velas?", "he": "אילו עוד דברים נמסים או קופאים? שוקולד? חמאה? נרות?"}
+},
+{
+ "id": "borrowing", "schema": 1, "n": 103, "cat": "money", "emoji": "🤝",
+ "title": {"en": "Borrowing has a price", "pt": "Pedir emprestado tem um preço", "he": "להלוות עולה כסף"},
+ "idea": {"en": "Borrowed money must be paid back, often with extra on top. That's why borrowing needs care.", "pt": "O dinheiro emprestado tem de ser devolvido, muitas vezes com um extra. Por isso, pedir emprestado exige cuidado.", "he": "כסף שלווים צריך להחזיר, הרבה פעמים עם תוספת. בגלל זה צריך זהירות כשלווים."},
+ "hook": {"en": "Lumi borrows 5 euros from his sister. She says: 'Pay me back 6.' Why 6?", "pt": "O Lumi pede 5 euros emprestados à irmã. Ela diz: 'Devolves-me 6.' Porquê 6?", "he": "לומי לווה 5 יורו מאחותו. היא אומרת: 'תחזיר לי 6.' למה 6?"},
+ "options": [
+  {"en": "She made a mistake", "pt": "Enganou-se", "he": "היא טעתה"},
+  {"en": "The extra is the price of borrowing", "pt": "O extra é o preço do empréstimo", "he": "התוספת היא המחיר של ההלוואה"}],
+ "answer": 1,
+ "story": [
+  {"scene": "🎟️ 🪙", "mood": "think", "say": {"en": "Lumi wanted a ticket for the fair today, but his money jar was empty. His sister had 5 euros saved.", "pt": "O Lumi queria um bilhete para a feira hoje, mas o frasco do dinheiro estava vazio. A irmã tinha 5 euros poupados.", "he": "לומי רצה כרטיס ליריד היום, אבל צנצנת הכסף שלו הייתה ריקה. לאחותו היו 5 יורו חסכונות."}},
+  {"scene": "🤝 5️⃣ ➡️ 6️⃣", "mood": "curious", "say": {"en": "'I'll lend you 5,' she said, 'but you pay me back 6, because I can't use my money while you have it.'", "pt": "'Empresto-te 5', disse ela, 'mas devolves-me 6, porque eu não posso usar o meu dinheiro enquanto o tens tu.'", "he": "'אני אלווה לך 5,' היא אמרה, 'אבל תחזיר לי 6, כי אני לא יכולה להשתמש בכסף שלי כשהוא אצלך.'"}},
+  {"scene": "🎡 😄 ➡️ 😬", "mood": "wow", "say": {"en": "The fair was fun. But for the next three weeks, all Lumi's pocket money went to his sister. Hmm. Was it worth it?", "pt": "A feira foi divertida. Mas nas três semanas seguintes, a mesada do Lumi foi toda para a irmã. Hum. Valeu a pena?", "he": "היריד היה כיף. אבל בשלושת השבועות הבאים כל דמי הכיס של לומי הלכו לאחותו. הממ. זה היה שווה?"}}],
+ "reveal": {"en": "When grown ups borrow from a bank, they pay back more than they borrowed. That extra is called interest. Borrowing can help with big important things, like a house. But borrowing for small wants often costs more than it's worth.", "pt": "Quando os adultos pedem dinheiro ao banco, devolvem mais do que pediram. Esse extra chama-se juro. Pedir emprestado pode ajudar em coisas grandes e importantes, como uma casa. Mas pedir emprestado para pequenos desejos costuma custar mais do que vale.", "he": "כשמבוגרים לווים מבנק, הם מחזירים יותר ממה שלוו. התוספת הזאת נקראת ריבית. הלוואה יכולה לעזור בדברים גדולים וחשובים, כמו בית. אבל הלוואה בשביל רצונות קטנים הרבה פעמים עולה יותר ממה שהיא שווה."},
+ "mission": {"en": "Ask a grown up: what is a loan? Have they ever borrowed for something big?", "pt": "Pergunta a um adulto: o que é um empréstimo? Alguma vez pediu emprestado para uma coisa grande?", "he": "תשאלו מבוגר: מה זו הלוואה? הוא לווה פעם בשביל משהו גדול?"},
+ "dinner": {"en": "Would you rather wait and save, or borrow now and pay back more? Why?", "pt": "Preferias esperar e poupar, ou pedir emprestado agora e devolver mais? Porquê?", "he": "מה הייתם מעדיפים: לחכות ולחסוך, או ללוות עכשיו ולהחזיר יותר? למה?"}
+},
+{
+ "id": "tree-rings", "schema": 1, "n": 104, "cat": "nature", "emoji": "🪵",
+ "title": {"en": "Trees keep a diary", "pt": "As árvores têm um diário", "he": "לעצים יש יומן"},
+ "idea": {"en": "Many trees grow one ring each year. Counting the rings tells you how old the tree was.", "pt": "Muitas árvores crescem um anel por ano. Contar os anéis diz-te que idade tinha a árvore.", "he": "הרבה עצים מגדלים טבעת אחת כל שנה. כשסופרים את הטבעות, יודעים בן כמה היה העץ."},
+ "hook": {"en": "A tree stump has 40 rings. How old was the tree?", "pt": "Um tronco cortado tem 40 anéis. Que idade tinha a árvore?", "he": "בגדם של עץ יש 40 טבעות. בן כמה היה העץ?"},
+ "options": [
+  {"en": "4 years", "pt": "4 anos", "he": "4 שנים"},
+  {"en": "About 40 years", "pt": "Cerca de 40 anos", "he": "בערך 40 שנה"},
+  {"en": "400 years", "pt": "400 anos", "he": "400 שנה"}],
+ "answer": 1,
+ "story": [
+  {"scene": "🪵 🔍", "mood": "curious", "say": {"en": "In the forest, Lumi found a cut tree stump. On top were circles inside circles, like a target.", "pt": "Na floresta, o Lumi encontrou um tronco cortado. Em cima havia círculos dentro de círculos, como um alvo.", "he": "ביער לומי מצא גדם של עץ כרות. למעלה היו עיגולים בתוך עיגולים, כמו מטרה."}},
+  {"scene": "1️⃣ 2️⃣ 3️⃣ ... 🔟", "mood": "think", "say": {"en": "Grandma said: 'Every year the tree adds one ring. Count them from the middle out.' Lumi counted forty!", "pt": "A avó disse: 'Todos os anos a árvore junta um anel. Conta-os do meio para fora.' O Lumi contou quarenta!", "he": "סבתא אמרה: 'כל שנה העץ מוסיף טבעת אחת. תספור מהאמצע החוצה.' לומי ספר ארבעים!"}},
+  {"scene": "🌧️ 🟫 ☀️ 🟤", "mood": "wow", "say": {"en": "Some rings were thick, some thin. 'Thick ones were rainy years,' she said. 'Thin ones were dry.' The tree had written its life story!", "pt": "Uns anéis eram grossos, outros finos. 'Os grossos foram anos de chuva', disse ela. 'Os finos foram anos secos.' A árvore tinha escrito a história da sua vida!", "he": "חלק מהטבעות היו עבות, חלק דקות. 'העבות היו שנים גשומות,' היא אמרה. 'הדקות היו יבשות.' העץ כתב את סיפור חייו!"}}],
+ "reveal": {"en": "Scientists study tree rings to learn about the weather long ago, before anyone wrote it down. Some trees are thousands of years old. A tree's rings are like a diary written in wood.", "pt": "Os cientistas estudam os anéis das árvores para saber como era o tempo há muito tempo, antes de alguém o escrever. Algumas árvores têm milhares de anos. Os anéis são como um diário escrito em madeira.", "he": "מדענים חוקרים טבעות של עצים כדי ללמוד על מזג האוויר לפני הרבה זמן, לפני שמישהו כתב אותו. יש עצים בני אלפי שנים. הטבעות של עץ הן כמו יומן כתוב בעץ."},
+ "mission": {"en": "Find a cut log or a slice of wood, maybe in a park or on firewood. Count its rings. How old was it?", "pt": "Encontra um tronco cortado ou uma rodela de madeira, num parque ou na lenha. Conta os anéis. Que idade tinha?", "he": "מצאו בול עץ כרות או פרוסת עץ, אולי בפארק או בעצי הסקה. תספרו את הטבעות. בן כמה הוא היה?"},
+ "dinner": {"en": "If you had a ring for each year, what would your thickest ring be about?", "pt": "Se tivesses um anel por cada ano, de que falava o teu anel mais grosso?", "he": "אם הייתה לכם טבעת לכל שנה, על מה הייתה הטבעת הכי עבה שלכם?"}
+},
+{
+ "id": "analogies", "schema": 1, "n": 105, "cat": "thinking", "emoji": "🔗",
+ "title": {"en": "It's like...", "pt": "É como...", "he": "זה כמו..."},
+ "idea": {"en": "Comparing something new to something you already know, an analogy, helps you understand it fast.", "pt": "Comparar uma coisa nova com uma que já conheces, uma analogia, ajuda a percebê-la depressa.", "he": "להשוות משהו חדש למשהו שכבר מכירים, אנלוגיה, עוזר להבין אותו מהר."},
+ "hook": {"en": "How would you explain a heart to someone who's never heard of one?", "pt": "Como explicavas o coração a alguém que nunca ouviu falar dele?", "he": "איך הייתם מסבירים מה זה לב למישהו שאף פעם לא שמע?"},
+ "options": [
+  {"en": "With a long list of facts", "pt": "Com uma lista comprida de factos", "he": "עם רשימה ארוכה של עובדות"},
+  {"en": "'It's like a pump'", "pt": "'É como uma bomba de água'", "he": "'זה כמו משאבה'"}],
+ "answer": 1,
+ "story": [
+  {"scene": "👶 ❓", "mood": "think", "say": {"en": "Lumi's little cousin asked: 'What's electricity?' Lumi started: 'Electrons and... wires and...' His cousin looked lost.", "pt": "O primo pequeno do Lumi perguntou: 'O que é a eletricidade?' O Lumi começou: 'Eletrões e... fios e...' O primo ficou perdido.", "he": "בן הדוד הקטן של לומי שאל: 'מה זה חשמל?' לומי התחיל: 'אלקטרונים ו... חוטים ו...' בן הדוד נראה אבוד."}},
+  {"scene": "💡 💧", "mood": "curious", "say": {"en": "So Lumi tried again: 'It's like water in a hose. The wire is the hose. The switch is the tap.'", "pt": "Então o Lumi tentou outra vez: 'É como a água numa mangueira. O fio é a mangueira. O interruptor é a torneira.'", "he": "אז לומי ניסה שוב: 'זה כמו מים בצינור. החוט הוא הצינור. המתג הוא הברז.'"}},
+  {"scene": "😃 💡", "mood": "happy", "say": {"en": "'Oh! So when I switch on the light, I open the tap!' His cousin understood in one second.", "pt": "'Ah! Então quando acendo a luz, abro a torneira!' O primo percebeu num segundo.", "he": "'אה! אז כשאני מדליק את האור, אני פותח את הברז!' בן הדוד הבין בשנייה."}}],
+ "reveal": {"en": "Analogies are bridges from what you know to what you don't. Your brain is like a library, the eye is like a camera. Great teachers and inventors use them all the time. Just remember: an analogy is never exactly the same thing.", "pt": "As analogias são pontes entre o que sabes e o que não sabes. O cérebro é como uma biblioteca, o olho é como uma câmara. Os grandes professores e inventores usam-nas sempre. Só não te esqueças: uma analogia nunca é exatamente a mesma coisa.", "he": "אנלוגיות הן גשרים ממה שיודעים למה שלא יודעים. המוח הוא כמו ספרייה, העין היא כמו מצלמה. מורים וממציאים גדולים משתמשים בהן כל הזמן. רק תזכרו: אנלוגיה אף פעם היא לא בדיוק אותו דבר."},
+ "mission": {"en": "Finish these: school is like... a family is like... sleep is like... Share your best one.", "pt": "Completa: a escola é como... uma família é como... dormir é como... Partilha a tua melhor.", "he": "תשלימו: בית ספר זה כמו... משפחה זה כמו... שינה זה כמו... תשתפו את הכי טובה."},
+ "dinner": {"en": "Our family is like a... what? Everyone gives an answer!", "pt": "A nossa família é como um... o quê? Todos respondem!", "he": "המשפחה שלנו היא כמו... מה? כל אחד עונה!"}
+},
+{
+ "id": "skin-renews", "schema": 1, "n": 106, "cat": "body", "emoji": "🩹",
+ "title": {"en": "Skin that fixes itself", "pt": "A pele que se arranja sozinha", "he": "עור שמתקן את עצמו"},
+ "idea": {"en": "Your skin is always making new cells. It can heal small cuts all by itself.", "pt": "A pele está sempre a fazer células novas. Consegue sarar cortes pequenos sozinha.", "he": "העור כל הזמן מייצר תאים חדשים. הוא יכול לרפא חתכים קטנים לבד."},
+ "hook": {"en": "Lumi scraped his knee. In two weeks, where will the scrape be?", "pt": "O Lumi esfolou o joelho. Daqui a duas semanas, onde vai estar o arranhão?", "he": "לומי שרט את הברך. בעוד שבועיים, איפה תהיה השריטה?"},
+ "options": [
+  {"en": "Still the same", "pt": "Igual", "he": "אותו דבר"},
+  {"en": "Almost gone, new skin grew", "pt": "Quase desaparecido, cresceu pele nova", "he": "כמעט נעלמה, צמח עור חדש"}],
+ "answer": 1,
+ "story": [
+  {"scene": "🛴 💥 🦵", "mood": "wow", "say": {"en": "Lumi fell off his scooter and scraped his knee. Ouch! Mum cleaned it gently and put on a plaster.", "pt": "O Lumi caiu da trotinete e esfolou o joelho. Ai! A mãe limpou com cuidado e pôs um penso.", "he": "לומי נפל מהקורקינט ושרט את הברך. איי! אמא ניקתה בעדינות ושמה פלסטר."}},
+  {"scene": "🟤 ⏳", "mood": "curious", "say": {"en": "The next days, a hard brown crust appeared: a scab. 'Don't pick it,' said Mum. 'Underneath, new skin is being built.'", "pt": "Nos dias seguintes, apareceu uma crosta castanha e dura. 'Não a tires', disse a mãe. 'Por baixo, está a ser feita pele nova.'", "he": "בימים הבאים הופיע גלד חום וקשה. 'אל תקלף אותו,' אמרה אמא. 'מתחת, נבנה עור חדש.'"}},
+  {"scene": "🦵 ✨", "mood": "happy", "say": {"en": "Two weeks later, the scab fell off by itself. Pink new skin underneath! His body had fixed itself.", "pt": "Duas semanas depois, a crosta caiu sozinha. Pele nova cor-de-rosa por baixo! O corpo tinha-se arranjado sozinho.", "he": "שבועיים אחר כך הגלד נפל לבד. עור חדש וורוד מתחת! הגוף תיקן את עצמו."}}],
+ "reveal": {"en": "Your skin is your biggest organ. It's always making new cells underneath and shedding old ones on top, so its outer layer is replaced roughly every month. A scab is a natural plaster while the repair happens.", "pt": "A pele é o maior órgão do corpo. Está sempre a fazer células novas por baixo e a largar as velhas por cima, por isso a camada de fora é substituída mais ou menos todos os meses. A crosta é um penso natural enquanto se faz o arranjo.", "he": "העור הוא האיבר הכי גדול בגוף. הוא כל הזמן מייצר תאים חדשים מלמטה ומשיר תאים ישנים מלמעלה, כך שהשכבה החיצונית מתחלפת בערך כל חודש. גלד הוא פלסטר טבעי בזמן שהתיקון קורה."},
+ "mission": {"en": "Look at your skin with a magnifying glass, if you have one: fingertips, elbow, palm. What patterns do you see?", "pt": "Olha para a pele com uma lupa, se tiveres: pontas dos dedos, cotovelo, palma da mão. Que padrões vês?", "he": "תסתכלו על העור בזכוכית מגדלת, אם יש: קצות האצבעות, המרפק, כף היד. אילו דפוסים אתם רואים?"},
+ "dinner": {"en": "What's the best scar story in our family?", "pt": "Qual é a melhor história de cicatriz na nossa família?", "he": "מה סיפור הצלקת הכי טוב במשפחה שלנו?"}
+},
+{
+ "id": "tally-chart", "schema": 1, "n": 107, "cat": "math", "emoji": "📊",
+ "title": {"en": "Counting into pictures", "pt": "Contar com desenhos", "he": "לספור בתמונות"},
+ "idea": {"en": "Counting things and drawing them as a chart lets you see the answer at a glance.", "pt": "Contar coisas e desenhá-las num gráfico permite ver a resposta num instante.", "he": "לספור דברים ולצייר אותם בגרף מאפשר לראות את התשובה במבט אחד."},
+ "hook": {"en": "What's the quickest way to know which fruit the family likes most?", "pt": "Qual é a maneira mais rápida de saber de que fruta a família gosta mais?", "he": "מה הדרך הכי מהירה לדעת איזה פרי המשפחה הכי אוהבת?"},
+ "options": [
+  {"en": "Guess", "pt": "Adivinhar", "he": "לנחש"},
+  {"en": "Ask everyone and draw a chart", "pt": "Perguntar a todos e fazer um gráfico", "he": "לשאול את כולם ולצייר גרף"}],
+ "answer": 1,
+ "story": [
+  {"scene": "🍎 🍌 🍓 ❓", "mood": "think", "say": {"en": "Lumi wanted to know the family's favourite fruit. Everyone shouted at once! He couldn't hear anything.", "pt": "O Lumi queria saber a fruta preferida da família. Toda a gente gritou ao mesmo tempo! Não se percebia nada.", "he": "לומי רצה לדעת מה הפרי האהוב על המשפחה. כולם צעקו ביחד! אי אפשר היה לשמוע כלום."}},
+  {"scene": "📝 |||| |", "mood": "curious", "say": {"en": "So he asked one by one and made a line for each vote. Four lines, then a fifth line across: a bundle of five!", "pt": "Então perguntou um a um e fez um risco por cada voto. Quatro riscos, e o quinto atravessado: um molho de cinco!", "he": "אז הוא שאל אחד אחד ועשה קו על כל הצבעה. ארבעה קווים, ואז החמישי באלכסון: חבילה של חמש!"}},
+  {"scene": "📊 🍓", "mood": "wow", "say": {"en": "Then he coloured a bar for each fruit. Strawberries' bar was the tallest. Everyone could see the answer instantly!", "pt": "Depois pintou uma barra para cada fruta. A barra dos morangos era a mais alta. Toda a gente viu logo a resposta!", "he": "ואז הוא צבע עמודה לכל פרי. העמודה של התותים הייתה הכי גבוהה. כולם ראו את התשובה מיד!"}}],
+ "reveal": {"en": "Tally marks help you count fast. A bar chart turns numbers into a picture, and our eyes understand pictures faster than lists. Scientists, doctors and businesses use charts every day.", "pt": "Os riscos de contagem ajudam a contar depressa. Um gráfico de barras transforma números num desenho, e os olhos percebem desenhos mais depressa do que listas. Os cientistas, os médicos e as empresas usam gráficos todos os dias.", "he": "קווי ספירה עוזרים לספור מהר. גרף עמודות הופך מספרים לתמונה, והעיניים מבינות תמונות מהר יותר מרשימות. מדענים, רופאים ועסקים משתמשים בגרפים כל יום."},
+ "mission": {"en": "Run a survey: ask at least five people a question, like their favourite animal. Make a bar chart.", "pt": "Faz um inquérito: pergunta a pelo menos cinco pessoas uma coisa, como o animal preferido. Faz um gráfico de barras.", "he": "תעשו סקר: תשאלו לפחות חמישה אנשים שאלה, כמו מה החיה האהובה עליהם. תציירו גרף עמודות."},
+ "dinner": {"en": "Vote: what should we have for dinner next Friday? Count the votes!", "pt": "Votação: o que jantamos na próxima sexta? Contem os votos!", "he": "הצבעה: מה נאכל לארוחת ערב ביום שישי הבא? תספרו את הקולות!"}
+},
+{
+ "id": "design-for-someone", "schema": 1, "n": 108, "cat": "creativity", "emoji": "🎁",
+ "title": {"en": "Design for someone", "pt": "Criar para alguém", "he": "לעצב בשביל מישהו"},
+ "idea": {"en": "Great designers start by asking what the person really needs, then build for them, not for themselves.", "pt": "Os bons designers começam por perguntar do que a pessoa precisa mesmo, e depois criam para ela, não para si.", "he": "מעצבים טובים מתחילים בלשאול מה האדם באמת צריך, ואז בונים בשבילו, לא בשביל עצמם."},
+ "hook": {"en": "Lumi wants to make a birthday present for Grandma. What should he do first?", "pt": "O Lumi quer fazer um presente de anos para a avó. O que deve fazer primeiro?", "he": "לומי רוצה להכין מתנת יום הולדת לסבתא. מה כדאי לו לעשות קודם?"},
+ "options": [
+  {"en": "Make what he likes", "pt": "Fazer aquilo de que ele gosta", "he": "להכין מה שהוא אוהב"},
+  {"en": "Think about what Grandma needs and loves", "pt": "Pensar no que a avó precisa e adora", "he": "לחשוב מה סבתא צריכה ואוהבת"}],
+ "answer": 1,
+ "story": [
+  {"scene": "🤖 🎁", "mood": "think", "say": {"en": "Lumi started building Grandma a robot made of boxes. Then he stopped. 'Does Grandma even like robots?'", "pt": "O Lumi começou a construir um robô de caixas para a avó. Depois parou. 'Será que a avó gosta de robôs?'", "he": "לומי התחיל לבנות לסבתא רובוט מקופסאות. ואז עצר. 'סבתא בכלל אוהבת רובוטים?'"}},
+  {"scene": "👵 🌱 👓", "mood": "curious", "say": {"en": "He watched her. She loved her plants. She was always looking for her glasses. Her hands got cold in the garden.", "pt": "Observou-a. Ela adorava as plantas. Estava sempre à procura dos óculos. As mãos ficavam-lhe frias no jardim.", "he": "הוא הסתכל עליה. היא אהבה את הצמחים שלה. היא כל הזמן חיפשה את המשקפיים. הידיים שלה התקררו בגינה."}},
+  {"scene": "🪴 👓 🧤", "mood": "happy", "say": {"en": "So he decorated a pot with a little hook on the side for her glasses. Grandma laughed and hugged him for a long time.", "pt": "Então decorou um vaso com um ganchinho de lado para os óculos. A avó riu-se e abraçou-o durante muito tempo.", "he": "אז הוא קישט עציץ עם וו קטן בצד בשביל המשקפיים. סבתא צחקה וחיבקה אותו הרבה זמן."}}],
+ "reveal": {"en": "Designers call this thinking about the user. Before inventing, watch and ask: what is hard for this person? What do they love? The best things are made with someone special in mind.", "pt": "Os designers chamam a isto pensar no utilizador. Antes de inventar, observa e pergunta: o que é difícil para esta pessoa? De que gosta? As melhores coisas são feitas a pensar em alguém especial.", "he": "מעצבים קוראים לזה לחשוב על המשתמש. לפני שממציאים, מסתכלים ושואלים: מה קשה לאדם הזה? מה הוא אוהב? הדברים הכי טובים נעשים כשחושבים על מישהו מיוחד."},
+ "mission": {"en": "Watch a family member for a day. Find one small problem they have. Invent or make something to help.", "pt": "Observa alguém da família durante um dia. Encontra um pequeno problema que tenha. Inventa ou faz alguma coisa para ajudar.", "he": "תסתכלו על בן משפחה במשך יום. תמצאו בעיה קטנה שיש לו. תמציאו או תכינו משהו שיעזור."},
+ "dinner": {"en": "What's something at home that's annoying to use? How could we redesign it?", "pt": "Que coisa em casa é chata de usar? Como podíamos melhorá-la?", "he": "מה יש בבית שמעצבן להשתמש בו? איך אפשר לעצב אותו מחדש?"}
+},
+{
+ "id": "why-rules", "schema": 1, "n": 109, "cat": "ethics", "emoji": "🚦",
+ "title": {"en": "Why rules exist", "pt": "Para que servem as regras", "he": "בשביל מה יש חוקים"},
+ "idea": {"en": "Good rules help everyone stay safe and get along. Asking why a rule exists helps you understand it.", "pt": "As boas regras ajudam todos a estar seguros e a darem-se bem. Perguntar para que serve uma regra ajuda a percebê-la.", "he": "חוקים טובים עוזרים לכולם להיות בטוחים ולהסתדר. לשאול למה יש חוק עוזר להבין אותו."},
+ "hook": {"en": "What would happen if there were no traffic lights in the city?", "pt": "O que acontecia se não houvesse semáforos na cidade?", "he": "מה היה קורה אם לא היו רמזורים בעיר?"},
+ "options": [
+  {"en": "Everyone would drive faster", "pt": "Andavam todos mais depressa", "he": "כולם היו נוסעים מהר יותר"},
+  {"en": "Lots of crashes and jams", "pt": "Muitos acidentes e filas", "he": "הרבה תאונות ופקקים"}],
+ "answer": 1,
+ "story": [
+  {"scene": "⚽ 🤷", "mood": "think", "say": {"en": "Lumi's friends played football with no rules. Hands allowed! Goals anywhere! Five balls! In ten minutes, everyone was arguing.", "pt": "Os amigos do Lumi jogaram à bola sem regras. Podia ser com as mãos! Golos em qualquer sítio! Cinco bolas! Em dez minutos, estavam todos a discutir.", "he": "החברים של לומי שיחקו כדורגל בלי חוקים. מותר ידיים! שערים בכל מקום! חמישה כדורים! תוך עשר דקות כולם התווכחו."}},
+  {"scene": "📋 ⚽", "mood": "curious", "say": {"en": "So they agreed on three rules together. No hands, one ball, two goals. Suddenly the game was fun again.", "pt": "Então combinaram três regras juntos. Sem mãos, uma bola, duas balizas. De repente, o jogo voltou a ser divertido.", "he": "אז הם הסכימו יחד על שלושה חוקים. בלי ידיים, כדור אחד, שני שערים. פתאום המשחק שוב היה כיף."}},
+  {"scene": "🚦 🚸", "mood": "happy", "say": {"en": "Walking home, Lumi waited at the red light. 'This is a rule too,' he thought. 'So nobody gets hurt.'", "pt": "A caminho de casa, o Lumi esperou no sinal vermelho. 'Isto também é uma regra', pensou. 'Para ninguém se magoar.'", "he": "בדרך הביתה לומי חיכה ברמזור אדום. 'גם זה חוק,' הוא חשב. 'כדי שאף אחד לא ייפגע.'"}}],
+ "reveal": {"en": "Rules are agreements that help people live and play together. A good rule has a reason, like safety or fairness. If a rule seems unfair, you can ask why, and sometimes people change rules together.", "pt": "As regras são acordos que ajudam as pessoas a viver e a brincar juntas. Uma boa regra tem uma razão, como a segurança ou a justiça. Se uma regra parecer injusta, podes perguntar porquê, e às vezes as pessoas mudam as regras em conjunto.", "he": "חוקים הם הסכמות שעוזרות לאנשים לחיות ולשחק ביחד. לחוק טוב יש סיבה, כמו בטיחות או הוגנות. אם חוק נראה לא הוגן, אפשר לשאול למה, ולפעמים אנשים משנים חוקים ביחד."},
+ "mission": {"en": "Pick three rules at home. For each one, find the reason behind it.", "pt": "Escolhe três regras de casa. Para cada uma, descobre a razão por trás.", "he": "תבחרו שלושה חוקים בבית. לכל אחד, תמצאו את הסיבה שמאחוריו."},
+ "dinner": {"en": "If you could add one new family rule, what would it be, and why?", "pt": "Se pudesses acrescentar uma regra nova à família, qual era, e porquê?", "he": "אם הייתם יכולים להוסיף חוק חדש במשפחה, מה הוא היה, ולמה?"}
+},
+{
+ "id": "picture-the-goal", "schema": 1, "n": 110, "cat": "growth", "emoji": "🎯",
+ "title": {"en": "Picture the finish line", "pt": "Imagina a meta", "he": "לדמיין את קו הסיום"},
+ "idea": {"en": "A clear goal, something you can picture, makes it easier to keep going and know your next step.", "pt": "Um objetivo claro, que consigas imaginar, ajuda a continuar e a saber qual é o próximo passo.", "he": "מטרה ברורה, משהו שאפשר לדמיין, עוזרת להמשיך ולדעת מה הצעד הבא."},
+ "hook": {"en": "Which goal is easier to work on?", "pt": "Em que objetivo é mais fácil trabalhar?", "he": "על איזו מטרה קל יותר לעבוד?"},
+ "options": [
+  {"en": "'Get better at swimming'", "pt": "'Nadar melhor'", "he": "'להשתפר בשחייה'"},
+  {"en": "'Swim one whole length by summer'", "pt": "'Nadar uma piscina inteira até ao verão'", "he": "'לשחות אורך בריכה שלם עד הקיץ'"}],
+ "answer": 1,
+ "story": [
+  {"scene": "🏊 ❓", "mood": "think", "say": {"en": "'I want to be better at swimming,' said Lumi. But every lesson felt the same. He didn't know if he was getting closer.", "pt": "'Quero nadar melhor', disse o Lumi. Mas todas as aulas pareciam iguais. Não sabia se estava mais perto.", "he": "'אני רוצה להשתפר בשחייה,' אמר לומי. אבל כל שיעור הרגיש אותו דבר. הוא לא ידע אם הוא מתקרב."}},
+  {"scene": "🏊 ➡️ 🏁", "mood": "curious", "say": {"en": "His coach asked: 'What does better look like?' Lumi thought: 'Swimming one whole length without stopping!' Now he could picture it.", "pt": "O treinador perguntou: 'Como é que é nadar melhor?' O Lumi pensou: 'Nadar uma piscina inteira sem parar!' Agora conseguia imaginá-lo.", "he": "המאמן שאל: 'איך נראה להשתפר?' לומי חשב: 'לשחות אורך שלם בלי לעצור!' עכשיו הוא יכול היה לדמיין את זה."}},
+  {"scene": "📈 🏁 🎉", "mood": "happy", "say": {"en": "Each week he swam a bit further: a quarter, a half, three quarters... and in June, the whole length!", "pt": "Todas as semanas nadava um bocadinho mais: um quarto, metade, três quartos... e em junho, a piscina inteira!", "he": "כל שבוע הוא שחה קצת יותר רחוק: רבע, חצי, שלושה רבעים... וביוני, אורך שלם!"}}],
+ "reveal": {"en": "Vague goals are like walking in fog. A clear goal says what, how much, and by when. Then you can break it into steps and see your progress. Picturing yourself at the finish line also helps.", "pt": "Os objetivos vagos são como andar no nevoeiro. Um objetivo claro diz o quê, quanto e até quando. Assim podes dividi-lo em passos e ver os teus progressos. Imaginares-te na meta também ajuda.", "he": "מטרות מעורפלות הן כמו ללכת בערפל. מטרה ברורה אומרת מה, כמה, ועד מתי. ואז אפשר לחלק אותה לצעדים ולראות התקדמות. גם לדמיין את עצמכם בקו הסיום עוזר."},
+ "mission": {"en": "Choose one clear goal for this month: what, how much, by when. Draw yourself reaching it and hang it up.", "pt": "Escolhe um objetivo claro para este mês: o quê, quanto, até quando. Desenha-te a alcançá-lo e pendura o desenho.", "he": "תבחרו מטרה ברורה אחת לחודש הזה: מה, כמה, עד מתי. תציירו את עצמכם מגיעים אליה ותתלו את הציור."},
+ "dinner": {"en": "What's one family goal we could reach together this year?", "pt": "Que objetivo podia a família alcançar junta este ano?", "he": "איזו מטרה משפחתית אחת נוכל להשיג יחד השנה?"}
+}
+]

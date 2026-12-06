@@ -1,0 +1,176 @@
+[
+{
+ "id": "levers", "schema": 1, "n": 111, "cat": "science", "emoji": "⚖️",
+ "title": {"en": "The power of a lever", "pt": "A força de uma alavanca", "he": "הכוח של מנוף"},
+ "idea": {"en": "A lever, like a seesaw, lets a small push lift something heavy, if you push far from the pivot.", "pt": "Uma alavanca, como um balancé, deixa um empurrão pequeno levantar uma coisa pesada, se empurrares longe do ponto de apoio.", "he": "מנוף, כמו נדנדה, מאפשר לדחיפה קטנה להרים משהו כבד, אם דוחפים רחוק מנקודת המשען."},
+ "hook": {"en": "Lumi and his big dad are on a seesaw. How can Lumi lift Dad up?", "pt": "O Lumi e o pai, que é grande, estão no balancé. Como pode o Lumi levantar o pai?", "he": "לומי ואבא הגדול שלו על נדנדה. איך לומי יכול להרים את אבא?"},
+ "options": [
+  {"en": "It's impossible", "pt": "É impossível", "he": "זה בלתי אפשרי"},
+  {"en": "Dad sits closer to the middle", "pt": "O pai senta-se mais perto do meio", "he": "אבא יושב קרוב יותר לאמצע"},
+  {"en": "Lumi jumps really high", "pt": "O Lumi salta muito alto", "he": "לומי קופץ ממש גבוה"}],
+ "answer": 1,
+ "story": [
+  {"scene": "👨 ⬇️ ⚖️ ⬆️ 🧒", "mood": "wow", "say": {"en": "Dad sat on one end of the seesaw. Bump! Lumi shot up into the air on the other end and stayed there.", "pt": "O pai sentou-se numa ponta do balancé. Pumba! O Lumi foi disparado pelo ar na outra ponta e ficou lá em cima.", "he": "אבא התיישב בקצה אחד של הנדנדה. בום! לומי עף לאוויר בקצה השני ונשאר שם."}},
+  {"scene": "👨 ↔️ 🧒", "mood": "curious", "say": {"en": "'Move closer to the middle, Dad!' Dad slid forward. Closer, closer... and Lumi slowly came down. Now they balanced!", "pt": "'Chega-te mais para o meio, pai!' O pai foi para a frente. Mais perto, mais perto... e o Lumi foi descendo devagar. Agora estavam equilibrados!", "he": "'תתקרב לאמצע, אבא!' אבא החליק קדימה. קרוב יותר, קרוב יותר... ולומי ירד לאט. עכשיו הם היו מאוזנים!"}},
+  {"scene": "🪨 🪵 💪", "mood": "happy", "say": {"en": "Later, Lumi used a long stick over a small stone to lift a big rock. Push far from the stone: easy!", "pt": "Mais tarde, o Lumi usou um pau comprido em cima de uma pedrinha para levantar uma pedra grande. Empurrar longe da pedrinha: fácil!", "he": "אחר כך לומי השתמש במקל ארוך מעל אבן קטנה כדי להרים סלע גדול. לדחוף רחוק מהאבן: קל!"}}],
+ "reveal": {"en": "The point a lever turns on is called the pivot. The further from it you push, the less force you need. Scissors, bottle openers and wheelbarrows are levers. A Greek thinker once said: give me a long enough lever and I'll move the world!", "pt": "O ponto onde a alavanca gira chama-se ponto de apoio. Quanto mais longe dele empurras, menos força precisas. As tesouras, os abre-garrafas e os carrinhos de mão são alavancas. Um pensador grego disse um dia: deem-me uma alavanca suficientemente grande e eu movo o mundo!", "he": "הנקודה שהמנוף מסתובב עליה נקראת נקודת משען. ככל שדוחפים רחוק יותר ממנה, צריך פחות כוח. מספריים, פותחן בקבוקים ומריצה הם מנופים. הוגה יווני אמר פעם: תנו לי מנוף ארוך מספיק ואזיז את העולם!"},
+ "mission": {"en": "Balance a ruler on a pencil. Put coins on each end. How can one coin balance two?", "pt": "Equilibra uma régua em cima de um lápis. Põe moedas nas pontas. Como é que uma moeda consegue equilibrar duas?", "he": "תאזנו סרגל על עיפרון. תשימו מטבעות בקצוות. איך מטבע אחד יכול לאזן שניים?"},
+ "dinner": {"en": "Find a lever at the table. Hint: what do you use to cut or open things?", "pt": "Encontra uma alavanca na mesa. Pista: o que usas para cortar ou abrir coisas?", "he": "תמצאו מנוף על השולחן. רמז: במה משתמשים כדי לחתוך או לפתוח?"}
+},
+{
+ "id": "compare-prices", "schema": 1, "n": 112, "cat": "money", "emoji": "🏷️",
+ "title": {"en": "Same thing, different price", "pt": "A mesma coisa, preços diferentes", "he": "אותו דבר, מחיר אחר"},
+ "idea": {"en": "The same thing can cost very different amounts in different places. Comparing first saves money.", "pt": "A mesma coisa pode custar preços muito diferentes em sítios diferentes. Comparar primeiro poupa dinheiro.", "he": "אותו דבר יכול לעלות סכומים שונים מאוד במקומות שונים. להשוות קודם חוסך כסף."},
+ "hook": {"en": "A bottle of water costs 50 cents at the supermarket. At the airport, how much might it cost?", "pt": "Uma garrafa de água custa 50 cêntimos no supermercado. No aeroporto, quanto pode custar?", "he": "בקבוק מים עולה 50 סנט בסופרמרקט. כמה הוא עשוי לעלות בשדה התעופה?"},
+ "options": [
+  {"en": "The same", "pt": "O mesmo", "he": "אותו דבר"},
+  {"en": "Much more", "pt": "Muito mais", "he": "הרבה יותר"},
+  {"en": "Less", "pt": "Menos", "he": "פחות"}],
+ "answer": 1,
+ "story": [
+  {"scene": "🛒 🥫 0.50€", "mood": "curious", "say": {"en": "At the supermarket, Lumi saw his favourite juice: 1 euro. He remembered it.", "pt": "No supermercado, o Lumi viu o seu sumo preferido: 1 euro. Fixou o preço.", "he": "בסופרמרקט לומי ראה את המיץ האהוב עליו: 1 יורו. הוא זכר את המחיר."}},
+  {"scene": "✈️ 🥫 3€", "mood": "wow", "say": {"en": "A week later at the airport, the very same juice cost 3 euros! 'Three times more? For the same bottle?'", "pt": "Uma semana depois, no aeroporto, o mesmíssimo sumo custava 3 euros! 'Três vezes mais? Pela mesma garrafa?'", "he": "שבוע אחר כך בשדה התעופה, אותו מיץ בדיוק עלה 3 יורו! 'פי שלושה? על אותו בקבוק?'"}},
+  {"scene": "🧠 💡", "mood": "think", "say": {"en": "Dad explained: 'Here they know you have nowhere else to buy. So next trip, we'll bring our own!'", "pt": "O pai explicou: 'Aqui sabem que não tens outro sítio onde comprar. Na próxima viagem, levamos o nosso!'", "he": "אבא הסביר: 'כאן יודעים שאין לך מקום אחר לקנות. אז בטיול הבא, נביא משלנו!'"}}],
+ "reveal": {"en": "Prices depend on where you are, how easy it is to buy elsewhere, and what the shop's costs are. Smart shoppers compare before buying, and ask: is this a good price, or just a convenient one?", "pt": "Os preços dependem de onde estás, da facilidade de comprar noutro sítio e dos custos da loja. Quem compra bem compara antes de comprar e pergunta: este preço é bom, ou só dá jeito?", "he": "מחירים תלויים במקום שבו אתם נמצאים, בכמה קל לקנות במקום אחר, ובהוצאות של החנות. קונים חכמים משווים לפני שקונים, ושואלים: זה מחיר טוב, או רק נוח?"},
+ "mission": {"en": "Choose one product, like a bar of chocolate. Check its price in two different shops or online. What's the difference?", "pt": "Escolhe um produto, como uma tablete de chocolate. Vê o preço em duas lojas diferentes ou na internet. Qual é a diferença?", "he": "תבחרו מוצר אחד, כמו חפיסת שוקולד. תבדקו את המחיר שלו בשתי חנויות שונות או באינטרנט. מה ההבדל?"},
+ "dinner": {"en": "Guess the price of three things on the table. Who gets closest?", "pt": "Adivinhem o preço de três coisas da mesa. Quem fica mais perto?", "he": "תנחשו את המחיר של שלושה דברים על השולחן. מי הכי קרוב?"}
+},
+{
+ "id": "rumours", "schema": 1, "n": 113, "cat": "people", "emoji": "📢",
+ "title": {"en": "Stories change as they travel", "pt": "As histórias mudam pelo caminho", "he": "סיפורים משתנים בדרך"},
+ "idea": {"en": "When a story passes from person to person, it changes. Check before you believe or repeat it.", "pt": "Quando uma história passa de pessoa para pessoa, muda. Confirma antes de acreditares ou de a repetires.", "he": "כשסיפור עובר מאדם לאדם, הוא משתנה. בודקים לפני שמאמינים או מספרים הלאה."},
+ "hook": {"en": "In the telephone game, a message is whispered from kid to kid. What arrives at the end?", "pt": "No jogo do telefone estragado, uma mensagem passa em segredo de criança em criança. O que chega ao fim?", "he": "במשחק טלפון שבור, מסר עובר בלחישה מילד לילד. מה מגיע בסוף?"},
+ "options": [
+  {"en": "The exact same message", "pt": "Exatamente a mesma mensagem", "he": "בדיוק אותו מסר"},
+  {"en": "Something quite different", "pt": "Uma coisa bastante diferente", "he": "משהו די שונה"}],
+ "answer": 1,
+ "story": [
+  {"scene": "🤫 👂 👂 👂", "mood": "curious", "say": {"en": "In class they played telephone. The first kid whispered: 'The cat sat on a red hat.'", "pt": "Na aula jogaram ao telefone estragado. A primeira criança sussurrou: 'O gato sentou-se num chapéu vermelho.'", "he": "בכיתה שיחקו טלפון שבור. הילד הראשון לחש: 'החתול ישב על כובע אדום.'"}},
+  {"scene": "🦇 🎩 🍞", "mood": "wow", "say": {"en": "Ten whispers later, the last kid said: 'A bat ate bread in a hat!' Everyone burst out laughing.", "pt": "Dez segredos depois, a última criança disse: 'Um morcego comeu pão dentro de um chapéu!' Toda a gente desatou a rir.", "he": "עשר לחישות אחר כך, הילד האחרון אמר: 'עטלף אכל לחם בכובע!' כולם פרצו בצחוק."}},
+  {"scene": "💬 🤔", "mood": "think", "say": {"en": "The next day, Lumi heard: 'Your friend said you're mean!' He remembered the game, and asked his friend himself. It wasn't true at all.", "pt": "No dia seguinte, o Lumi ouviu: 'O teu amigo disse que és mau!' Lembrou-se do jogo e foi perguntar ao amigo. Não era nada verdade.", "he": "למחרת לומי שמע: 'החבר שלך אמר שאתה רע!' הוא נזכר במשחק, ושאל את החבר בעצמו. זה בכלל לא היה נכון."}}],
+ "reveal": {"en": "Each person changes a story a little: they forget a bit, add a bit, or hear it wrong. That's how rumours grow. If you hear something about someone, ask them, or don't pass it on.", "pt": "Cada pessoa muda um bocadinho a história: esquece uma parte, acrescenta outra, ou ouve mal. É assim que crescem os boatos. Se ouvires uma coisa sobre alguém, pergunta-lhe a ele, ou não passes a história.", "he": "כל אדם משנה קצת את הסיפור: שוכח קצת, מוסיף קצת, או שומע לא נכון. ככה שמועות גדלות. אם שומעים משהו על מישהו, שואלים אותו, או לא מעבירים הלאה."},
+ "mission": {"en": "Play telephone with your family tonight. Start with a long sentence and see what comes out at the end.", "pt": "Joguem ao telefone estragado em família hoje à noite. Comecem com uma frase comprida e vejam o que sai no fim.", "he": "תשחקו טלפון שבור עם המשפחה הערב. תתחילו במשפט ארוך ותראו מה יוצא בסוף."},
+ "dinner": {"en": "Why do you think people like passing on stories about others?", "pt": "Porque achas que as pessoas gostam de passar histórias sobre os outros?", "he": "למה לדעתכם אנשים אוהבים להעביר סיפורים על אחרים?"}
+},
+{
+ "id": "spider-silk", "schema": 1, "n": 114, "cat": "nature", "emoji": "🕸️",
+ "title": {"en": "Stronger than steel", "pt": "Mais forte do que o aço", "he": "חזק יותר מפלדה"},
+ "idea": {"en": "Spider silk is thin, stretchy and incredibly strong, and spiders make it inside their bodies.", "pt": "A seda de aranha é fina, elástica e incrivelmente forte, e as aranhas fazem-na dentro do corpo.", "he": "משי של עכביש דק, גמיש וחזק בצורה מדהימה, ועכבישים מייצרים אותו בתוך הגוף."},
+ "hook": {"en": "Thread for thread, what's stronger: spider silk or steel?", "pt": "Fio por fio, o que é mais forte: a seda de aranha ou o aço?", "he": "חוט מול חוט, מה חזק יותר: משי של עכביש או פלדה?"},
+ "options": [
+  {"en": "Steel, of course", "pt": "O aço, claro", "he": "פלדה, ברור"},
+  {"en": "Spider silk", "pt": "A seda de aranha", "he": "משי של עכביש"}],
+ "answer": 1,
+ "story": [
+  {"scene": "🕸️ 💧 🌅", "mood": "curious", "say": {"en": "One morning, Lumi found a spider web covered in dew, sparkling like a necklace between two bushes.", "pt": "Numa manhã, o Lumi encontrou uma teia de aranha cheia de orvalho, a brilhar como um colar entre dois arbustos.", "he": "בוקר אחד לומי מצא קורי עכביש מכוסים בטל, נוצצים כמו שרשרת בין שני שיחים."}},
+  {"scene": "🕷️ 🧵", "mood": "think", "say": {"en": "The spider had made it all in one night, pulling silk from tiny tubes at the end of its body. Spiral by spiral.", "pt": "A aranha tinha-a feito toda numa noite, a puxar seda de uns tubinhos na ponta do corpo. Espiral a espiral.", "he": "העכביש עשה את כל זה בלילה אחד, כשהוא מושך משי מצינורות זעירים בקצה הגוף. ספירלה אחרי ספירלה."}},
+  {"scene": "🐝 🕸️ 💪", "mood": "wow", "say": {"en": "A bee flew into the web. The web stretched, but didn't break. Such a thin thread, holding so tight!", "pt": "Uma abelha voou contra a teia. A teia esticou, mas não partiu. Um fio tão fino, a segurar com tanta força!", "he": "דבורה עפה לתוך הקורים. הקורים נמתחו, אבל לא נקרעו. חוט כל כך דק, שמחזיק כל כך חזק!"}}],
+ "reveal": {"en": "For its thickness, spider silk is stronger than steel, and it stretches too. Scientists are trying to copy it for things like strong ropes and medical stitches. Spiders even recycle old webs by eating them!", "pt": "Para a sua grossura, a seda de aranha é mais forte do que o aço, e ainda estica. Os cientistas estão a tentar copiá-la para coisas como cordas fortes e pontos para feridas. As aranhas até reciclam as teias velhas, comendo-as!", "he": "ביחס לעובי שלו, משי של עכביש חזק יותר מפלדה, והוא גם נמתח. מדענים מנסים להעתיק אותו לדברים כמו חבלים חזקים ותפרים רפואיים. עכבישים אפילו ממחזרים קורים ישנים: הם אוכלים אותם!"},
+ "mission": {"en": "Go on a web hunt outside, best in the morning. How many different web shapes can you find? Don't touch them!", "pt": "Vai à caça de teias lá fora, de preferência de manhã. Quantas formas diferentes de teia consegues encontrar? Não lhes toques!", "he": "צאו לציד קורים בחוץ, הכי טוב בבוקר. כמה צורות שונות של קורים תמצאו? לא לגעת!"},
+ "dinner": {"en": "If you could make one super material, what would it be like?", "pt": "Se pudesses inventar um supermaterial, como era?", "he": "אם הייתם יכולים להמציא חומר-על, איך הוא היה?"}
+},
+{
+ "id": "memory-palace", "schema": 1, "n": 115, "cat": "thinking", "emoji": "🏰",
+ "title": {"en": "The memory palace", "pt": "O palácio da memória", "he": "ארמון הזיכרון"},
+ "idea": {"en": "Your brain remembers places and funny pictures very well. Placing things to remember in an imagined room is a memory trick.", "pt": "O cérebro lembra-se muito bem de sítios e de imagens engraçadas. Pôr as coisas a lembrar numa sala imaginada é um truque de memória.", "he": "המוח זוכר טוב מאוד מקומות ותמונות מצחיקות. לשים דברים שרוצים לזכור בחדר דמיוני זה טריק זיכרון."},
+ "hook": {"en": "Lumi must remember: milk, bread, apples, soap. What's the best trick?", "pt": "O Lumi tem de se lembrar de: leite, pão, maçãs, sabonete. Qual é o melhor truque?", "he": "לומי צריך לזכור: חלב, לחם, תפוחים, סבון. מה הטריק הכי טוב?"},
+ "options": [
+  {"en": "Repeat the list again and again", "pt": "Repetir a lista muitas vezes", "he": "לחזור על הרשימה שוב ושוב"},
+  {"en": "Picture each one somewhere in his house", "pt": "Imaginar cada coisa num sítio de casa", "he": "לדמיין כל אחד במקום אחר בבית"}],
+ "answer": 1,
+ "story": [
+  {"scene": "📝 😵", "mood": "think", "say": {"en": "Mum asked Lumi to remember four things for the shop. By the time they got there, he only remembered bread.", "pt": "A mãe pediu ao Lumi para se lembrar de quatro coisas para a loja. Quando lá chegaram, só se lembrava do pão.", "he": "אמא ביקשה מלומי לזכור ארבעה דברים לחנות. עד שהגיעו, הוא זכר רק לחם."}},
+  {"scene": "🚪🥛 🛋️🍞 🛁🍎", "mood": "curious", "say": {"en": "Next time, he imagined walking into his house: a river of milk at the front door, a giant bread sofa, apples swimming in the bath...", "pt": "Da vez seguinte, imaginou-se a entrar em casa: um rio de leite à porta, um sofá gigante de pão, maçãs a nadar na banheira...", "he": "בפעם הבאה, הוא דמיין שהוא נכנס הביתה: נהר של חלב בדלת הכניסה, ספה ענקית מלחם, תפוחים שוחים באמבטיה..."}},
+  {"scene": "🧼 🛏️ 😂", "mood": "happy", "say": {"en": "...and a bar of soap sleeping in his bed. At the shop, he 'walked' through the house in his head and remembered everything!", "pt": "...e um sabonete a dormir na cama dele. Na loja, 'passeou' pela casa dentro da cabeça e lembrou-se de tudo!", "he": "...וסבון ישן במיטה שלו. בחנות, הוא 'הלך' בבית בתוך הראש וזכר הכול!"}}],
+ "reveal": {"en": "This trick is more than 2,000 years old. Our brains are great at remembering places and silly, surprising pictures. Memory champions use it to remember hundreds of things in order.", "pt": "Este truque tem mais de 2000 anos. O cérebro é ótimo a lembrar-se de sítios e de imagens tolas e surpreendentes. Os campeões de memória usam-no para se lembrarem de centenas de coisas pela ordem certa.", "he": "הטריק הזה בן יותר מ-2,000 שנה. המוח מעולה בלזכור מקומות ותמונות מטופשות ומפתיעות. אלופי זיכרון משתמשים בו כדי לזכור מאות דברים לפי הסדר."},
+ "mission": {"en": "Ask someone to give you a list of five random things. Use your memory palace. Can you say them all an hour later?", "pt": "Pede a alguém uma lista de cinco coisas ao calhas. Usa o teu palácio da memória. Consegues dizê-las todas uma hora depois?", "he": "תבקשו ממישהו רשימה של חמישה דברים אקראיים. תשתמשו בארמון הזיכרון. אתם מצליחים להגיד את כולם אחרי שעה?"},
+ "dinner": {"en": "Test: everyone says a word, and one person tries to remember them all using the palace!", "pt": "Teste: cada um diz uma palavra, e uma pessoa tenta lembrar-se de todas com o palácio!", "he": "מבחן: כל אחד אומר מילה, ומישהו אחד מנסה לזכור את כולן בעזרת הארמון!"}
+},
+{
+ "id": "body-water", "schema": 1, "n": 116, "cat": "body", "emoji": "💧",
+ "title": {"en": "You are mostly water", "pt": "Somos quase só água", "he": "אנחנו בעיקר מים"},
+ "idea": {"en": "More than half of your body is water. You lose some every day, so you need to drink to refill it.", "pt": "Mais de metade do corpo é água. Perdes um bocado todos os dias, por isso tens de beber para voltar a encher.", "he": "יותר מחצי מהגוף שלנו הוא מים. כל יום מאבדים קצת, ולכן צריך לשתות כדי למלא מחדש."},
+ "hook": {"en": "How much of your body is water?", "pt": "Quanto do teu corpo é água?", "he": "כמה מהגוף שלכם הוא מים?"},
+ "options": [
+  {"en": "A tiny bit", "pt": "Um bocadinho", "he": "קצת מאוד"},
+  {"en": "About a quarter", "pt": "Cerca de um quarto", "he": "בערך רבע"},
+  {"en": "More than half", "pt": "Mais de metade", "he": "יותר מחצי"}],
+ "answer": 2,
+ "story": [
+  {"scene": "🧒 💧💧💧", "mood": "wow", "say": {"en": "'You're more than half water,' said the doctor. Lumi looked at his arm. It didn't look like water at all!", "pt": "'Mais de metade de ti é água', disse a médica. O Lumi olhou para o braço. Não parecia nada água!", "he": "'יותר מחצי ממך זה מים,' אמרה הרופאה. לומי הסתכל על היד שלו. זה בכלל לא נראה כמו מים!"}},
+  {"scene": "😓 🌬️ 🚽", "mood": "think", "say": {"en": "The water is inside every cell, in your blood, your brain, even your bones. And you lose it all day: sweating, breathing, going to the toilet.", "pt": "A água está dentro de todas as células, no sangue, no cérebro, até nos ossos. E perde-se o dia todo: a suar, a respirar, a ir à casa de banho.", "he": "המים נמצאים בתוך כל תא, בדם, במוח, אפילו בעצמות. ומאבדים אותם כל היום: בהזעה, בנשימה, בשירותים."}},
+  {"scene": "🥤 🧠 ✨", "mood": "happy", "say": {"en": "After football, Lumi had a headache. He drank a big glass of water, and after a while, he felt better.", "pt": "Depois do futebol, o Lumi tinha dores de cabeça. Bebeu um copo grande de água e, passado um bocado, sentiu-se melhor.", "he": "אחרי כדורגל היה ללומי כאב ראש. הוא שתה כוס מים גדולה, ואחרי זמן מה הרגיש יותר טוב."}}],
+ "reveal": {"en": "Water carries food around your body, keeps you cool and helps your brain work. Thirst is your body's signal to refill. Water is the best drink, and fruit like watermelon is full of it too.", "pt": "A água leva comida pelo corpo, refresca-te e ajuda o cérebro a funcionar. A sede é o sinal do corpo para voltares a encher. A água é a melhor bebida, e frutas como a melancia também estão cheias dela.", "he": "מים מובילים מזון בגוף, מקררים אותנו ועוזרים למוח לעבוד. צמא הוא האות של הגוף למלא מחדש. מים הם המשקה הכי טוב, וגם פירות כמו אבטיח מלאים בהם."},
+ "mission": {"en": "Count how many glasses of water you drink today. Try to drink one more than usual.", "pt": "Conta quantos copos de água bebes hoje. Tenta beber mais um do que o costume.", "he": "תספרו כמה כוסות מים אתם שותים היום. תנסו לשתות אחת יותר מהרגיל."},
+ "dinner": {"en": "Which food at the table has the most water in it?", "pt": "Que comida na mesa tem mais água?", "he": "באיזה אוכל על השולחן יש הכי הרבה מים?"}
+},
+{
+ "id": "sixty", "schema": 1, "n": 117, "cat": "math", "emoji": "⏰",
+ "title": {"en": "Why 60 minutes?", "pt": "Porquê 60 minutos?", "he": "למה 60 דקות?"},
+ "idea": {"en": "We count most things in tens, but time in sixties. That idea comes from people who lived thousands of years ago.", "pt": "Contamos quase tudo às dezenas, mas o tempo às sessentas. Essa ideia vem de pessoas que viveram há milhares de anos.", "he": "את רוב הדברים סופרים בעשרות, אבל את הזמן בשישים. הרעיון הזה בא מאנשים שחיו לפני אלפי שנים."},
+ "hook": {"en": "Why does an hour have 60 minutes, and not 100?", "pt": "Porque é que uma hora tem 60 minutos, e não 100?", "he": "למה בשעה יש 60 דקות, ולא 100?"},
+ "options": [
+  {"en": "Nobody knows", "pt": "Ninguém sabe", "he": "אף אחד לא יודע"},
+  {"en": "Ancient people loved the number 60", "pt": "Povos antigos adoravam o número 60", "he": "עמים עתיקים אהבו את המספר 60"},
+  {"en": "Clocks are too small for 100", "pt": "Os relógios são pequenos para 100", "he": "שעונים קטנים מדי בשביל 100"}],
+ "answer": 1,
+ "story": [
+  {"scene": "🕐 🤔", "mood": "think", "say": {"en": "Lumi was learning to read the clock. '60 seconds, 60 minutes... but everything else is in tens! Why?'", "pt": "O Lumi estava a aprender a ver as horas. '60 segundos, 60 minutos... mas tudo o resto é às dezenas! Porquê?'", "he": "לומי למד לקרוא שעון. '60 שניות, 60 דקות... אבל כל השאר בעשרות! למה?'"}},
+  {"scene": "🏺 ☀️ 🌙", "mood": "curious", "say": {"en": "Thousands of years ago, the Babylonians counted in sixties. Sixty is easy to share: by 2, 3, 4, 5, 6, 10, 12, 15, 20 and 30!", "pt": "Há milhares de anos, os babilónios contavam às sessentas. É fácil dividir sessenta: por 2, 3, 4, 5, 6, 10, 12, 15, 20 e 30!", "he": "לפני אלפי שנים הבבלים ספרו בשישים. קל לחלק שישים: ב-2, 3, 4, 5, 6, 10, 12, 15, 20 ו-30!"}},
+  {"scene": "⏱️ ½ ¼", "mood": "happy", "say": {"en": "'So half an hour is 30 minutes, a quarter is 15, a third is 20. No messy numbers!' Lumi liked those Babylonians.", "pt": "'Então meia hora são 30 minutos, um quarto são 15, um terço são 20. Sem números complicados!' O Lumi gostou daqueles babilónios.", "he": "'אז חצי שעה זה 30 דקות, רבע זה 15, שליש זה 20. בלי מספרים מבולגנים!' לומי חיבב את הבבלים האלה."}}],
+ "reveal": {"en": "The Babylonians lived where Iraq is today. Their love of 60 gave us 60 seconds, 60 minutes and 360 degrees in a circle. Ten is easy to count on fingers, but 60 is easier to share.", "pt": "Os babilónios viviam onde hoje é o Iraque. O gosto deles pelo 60 deu-nos 60 segundos, 60 minutos e 360 graus num círculo. O dez é fácil de contar pelos dedos, mas o 60 é mais fácil de dividir.", "he": "הבבלים חיו איפה שהיום עיראק. האהבה שלהם ל-60 נתנה לנו 60 שניות, 60 דקות ו-360 מעלות במעגל. קל לספור עשר על האצבעות, אבל קל יותר לחלק 60."},
+ "mission": {"en": "Sit still with eyes closed and try to guess when one minute has passed. How close were you?", "pt": "Senta-te quieto, de olhos fechados, e tenta adivinhar quando passou um minuto. Ficaste perto?", "he": "תשבו בשקט בעיניים עצומות ותנסו לנחש מתי עברה דקה. כמה קרוב הייתם?"},
+ "dinner": {"en": "What's the longest minute you can think of? And the shortest?", "pt": "Qual é o minuto mais comprido de que te lembras? E o mais curto?", "he": "מה הדקה הכי ארוכה שאתם יכולים לחשוב עליה? ומה הכי קצרה?"}
+},
+{
+ "id": "music-anything", "schema": 1, "n": 118, "cat": "creativity", "emoji": "🥄",
+ "title": {"en": "Music from anything", "pt": "Música com qualquer coisa", "he": "מוזיקה מכל דבר"},
+ "idea": {"en": "Rhythm is a pattern of sounds in time. You can make music with almost anything around you.", "pt": "O ritmo é um padrão de sons no tempo. Podes fazer música com quase tudo o que te rodeia.", "he": "קצב הוא דפוס של צלילים בזמן. אפשר לעשות מוזיקה כמעט מכל דבר שיש מסביב."},
+ "hook": {"en": "Can you make music with pots, spoons and glasses?", "pt": "Consegues fazer música com tachos, colheres e copos?", "he": "אפשר לעשות מוזיקה עם סירים, כפות וכוסות?"},
+ "options": [
+  {"en": "No, only with real instruments", "pt": "Não, só com instrumentos a sério", "he": "לא, רק עם כלים אמיתיים"},
+  {"en": "Yes!", "pt": "Sim!", "he": "כן!"}],
+ "answer": 1,
+ "story": [
+  {"scene": "🍳 🥄 🥁", "mood": "happy", "say": {"en": "Lumi turned a pot upside down and tapped it with a wooden spoon. Boom. Then a metal lid. Clang! He had a drum kit!", "pt": "O Lumi virou um tacho ao contrário e bateu-lhe com uma colher de pau. Bum. Depois uma tampa de metal. Clang! Tinha uma bateria!", "he": "לומי הפך סיר ותופף עליו בכף עץ. בום. אחר כך מכסה מתכת. קלאנג! הייתה לו מערכת תופים!"}},
+  {"scene": "🥛🥛🥛 🎶", "mood": "curious", "say": {"en": "Then he filled glasses with different amounts of water and tapped them. Each one sang a different note!", "pt": "Depois encheu copos com quantidades diferentes de água e bateu-lhes. Cada um cantava uma nota diferente!", "he": "אחר כך מילא כוסות בכמויות שונות של מים ונקש עליהן. כל אחת שרה צליל אחר!"}},
+  {"scene": "👏 🦶 🎵", "mood": "wow", "say": {"en": "Boom, boom, clang! Boom, boom, clang! A pattern. The whole family joined in with clapping and stomping. A kitchen band!", "pt": "Bum, bum, clang! Bum, bum, clang! Um padrão. A família toda juntou-se a bater palmas e os pés. Uma banda de cozinha!", "he": "בום, בום, קלאנג! בום, בום, קלאנג! דפוס. כל המשפחה הצטרפה במחיאות כפיים ורקיעות. להקת מטבח!"}}],
+ "reveal": {"en": "Rhythm is what makes music feel like music: a pattern that repeats. Some famous drummers started on pots and buckets. Less water in a glass makes a higher note, more water a lower one.", "pt": "O ritmo é o que faz a música parecer música: um padrão que se repete. Alguns bateristas famosos começaram em tachos e baldes. Menos água no copo dá uma nota mais aguda, mais água dá uma mais grave.", "he": "קצב הוא מה שעושה מוזיקה למוזיקה: דפוס שחוזר. כמה מתופפים מפורסמים התחילו על סירים ודליים. פחות מים בכוס עושים צליל גבוה יותר, יותר מים צליל נמוך יותר."},
+ "mission": {"en": "Make a band with three kitchen instruments. Create a rhythm and teach it to someone.", "pt": "Faz uma banda com três instrumentos da cozinha. Cria um ritmo e ensina-o a alguém.", "he": "תקימו להקה עם שלושה כלים מהמטבח. תמציאו קצב ותלמדו אותו מישהו."},
+ "dinner": {"en": "Clap a rhythm. The next person copies it and adds one beat!", "pt": "Bate um ritmo com as palmas. O seguinte copia-o e acrescenta uma batida!", "he": "תמחאו כפיים בקצב. הבא בתור מעתיק ומוסיף מחיאה אחת!"}
+},
+{
+ "id": "forgiveness", "schema": 1, "n": 119, "cat": "ethics", "emoji": "🕊️",
+ "title": {"en": "Letting it go", "pt": "Perdoar", "he": "לסלוח"},
+ "idea": {"en": "Forgiving means choosing to stop being angry at someone who said sorry. It helps you as much as them.", "pt": "Perdoar é escolher deixar de estar zangado com alguém que pediu desculpa. Ajuda-te tanto a ti como a essa pessoa.", "he": "לסלוח זה לבחור להפסיק לכעוס על מישהו שביקש סליחה. זה עוזר לנו בדיוק כמו לו."},
+ "hook": {"en": "A friend broke Lumi's kite by accident and said sorry. Lumi is still angry a week later. Who feels bad?", "pt": "Um amigo partiu o papagaio do Lumi sem querer e pediu desculpa. Uma semana depois, o Lumi continua zangado. Quem se sente mal?", "he": "חבר שבר בטעות את העפיפון של לומי וביקש סליחה. שבוע אחר כך לומי עדיין כועס. מי מרגיש רע?"},
+ "options": [
+  {"en": "Only the friend", "pt": "Só o amigo", "he": "רק החבר"},
+  {"en": "Both of them", "pt": "Os dois", "he": "שניהם"}],
+ "answer": 1,
+ "story": [
+  {"scene": "🪁 💔", "mood": "think", "say": {"en": "Crack! His friend stepped on the kite. 'I'm so sorry, it was an accident.' But Lumi turned away. He was furious.", "pt": "Crac! O amigo pisou o papagaio. 'Desculpa, foi sem querer.' Mas o Lumi virou-lhe as costas. Estava furioso.", "he": "קראק! החבר דרך על העפיפון. 'סליחה, זה היה בטעות.' אבל לומי הסתובב. הוא היה זועם."}},
+  {"scene": "🎒 😠 ⏳", "mood": "sleepy", "say": {"en": "For days, Lumi carried the anger around like a heavy backpack. He didn't play with his friend. He felt grumpy all the time.", "pt": "Durante dias, o Lumi andou com a zanga às costas como uma mochila pesada. Não brincava com o amigo. Andava sempre mal-disposto.", "he": "במשך ימים לומי סחב את הכעס כמו תיק כבד. הוא לא שיחק עם החבר. הוא היה ממורמר כל הזמן."}},
+  {"scene": "🤝 🪁 ✨", "mood": "happy", "say": {"en": "Finally he said: 'I forgive you.' The backpack fell off. And together they built a new kite, even better.", "pt": "Por fim, disse: 'Eu perdoo-te.' A mochila caiu. E juntos fizeram um papagaio novo, ainda melhor.", "he": "בסוף הוא אמר: 'אני סולח לך.' התיק נפל. וביחד הם בנו עפיפון חדש, אפילו יותר טוב."}}],
+ "reveal": {"en": "Staying angry can feel like carrying something heavy. Forgiving doesn't mean what happened was OK. It means you choose not to carry it anymore. It's easier when someone truly says sorry, and it can take time.", "pt": "Ficar zangado pode ser como carregar uma coisa pesada. Perdoar não quer dizer que o que aconteceu esteve bem. Quer dizer que escolhes não carregar mais aquilo. É mais fácil quando alguém pede mesmo desculpa, e pode levar tempo.", "he": "להישאר כועסים יכול להרגיש כמו לסחוב משהו כבד. לסלוח לא אומר שמה שקרה היה בסדר. זה אומר שבוחרים לא לסחוב את זה יותר. זה קל יותר כשמישהו באמת מבקש סליחה, וזה יכול לקחת זמן."},
+ "mission": {"en": "Is there something small you're still angry about? Think about whether you're ready to let it go.", "pt": "Há alguma coisa pequena com que ainda estejas zangado? Pensa se estás pronto para deixar passar.", "he": "יש משהו קטן שאתם עדיין כועסים עליו? תחשבו אם אתם מוכנים לשחרר."},
+ "dinner": {"en": "Is it harder to say sorry or to forgive?", "pt": "É mais difícil pedir desculpa ou perdoar?", "he": "מה יותר קשה: לבקש סליחה או לסלוח?"}
+},
+{
+ "id": "curious-questions", "schema": 1, "n": 120, "cat": "growth", "emoji": "🔭",
+ "title": {"en": "Questions are superpowers", "pt": "As perguntas são superpoderes", "he": "שאלות הן כוח-על"},
+ "idea": {"en": "Asking questions is how every discovery starts. There are no silly questions when you really want to know.", "pt": "Fazer perguntas é como começam todas as descobertas. Não há perguntas tolas quando queres mesmo saber.", "he": "לשאול שאלות זה איך שמתחילה כל תגלית. אין שאלות טיפשיות כשבאמת רוצים לדעת."},
+ "hook": {"en": "In class, Lumi doesn't understand something. He's scared to ask. What usually happens if he asks?", "pt": "Na aula, o Lumi não percebe uma coisa. Tem medo de perguntar. O que costuma acontecer se perguntar?", "he": "בכיתה לומי לא מבין משהו. הוא מפחד לשאול. מה בדרך כלל קורה אם הוא שואל?"},
+ "options": [
+  {"en": "Everyone laughs", "pt": "Todos se riem", "he": "כולם צוחקים"},
+  {"en": "Others had the same question", "pt": "Outros tinham a mesma dúvida", "he": "לאחרים הייתה אותה שאלה"}],
+ "answer": 1,
+ "story": [
+  {"scene": "🙋 😰", "mood": "think", "say": {"en": "The teacher explained fractions. Lumi was lost. He wanted to ask, but what if everyone thought he was silly?", "pt": "A professora explicou as frações. O Lumi estava perdido. Queria perguntar, mas e se todos achassem que era tolo?", "he": "המורה הסבירה שברים. לומי היה אבוד. הוא רצה לשאול, אבל מה אם כולם יחשבו שהוא טיפש?"}},
+  {"scene": "🙋 ❓ 😮", "mood": "curious", "say": {"en": "He raised his hand anyway. 'Why is a quarter smaller than a half, if four is bigger than two?' The teacher smiled: 'Great question!'", "pt": "Mesmo assim, levantou o braço. 'Porque é que um quarto é mais pequeno do que meio, se quatro é maior do que dois?' A professora sorriu: 'Ótima pergunta!'", "he": "הוא הרים יד בכל זאת. 'למה רבע קטן מחצי, אם ארבע גדול משתיים?' המורה חייכה: 'שאלה מעולה!'"}},
+  {"scene": "🙋🙋🙋 💡", "mood": "happy", "say": {"en": "After class, three kids came over: 'We didn't get it either. Thanks for asking!' Lumi's question had helped everyone.", "pt": "Depois da aula, vieram três crianças: 'Nós também não tínhamos percebido. Obrigado por perguntares!' A pergunta do Lumi tinha ajudado toda a gente.", "he": "אחרי השיעור שלושה ילדים ניגשו: 'גם אנחנו לא הבנו. תודה ששאלת!' השאלה של לומי עזרה לכולם."}}],
+ "reveal": {"en": "Many great discoveries started with a simple question: why do things fall? Why is the sky blue? Curious people keep asking. When you ask, you often help others who were afraid to.", "pt": "Muitas grandes descobertas começaram com uma pergunta simples: porque caem as coisas? Porque é o céu azul? As pessoas curiosas continuam a perguntar. Quando perguntas, muitas vezes ajudas outros que tinham medo de perguntar.", "he": "הרבה תגליות גדולות התחילו משאלה פשוטה: למה דברים נופלים? למה השמיים כחולים? אנשים סקרנים ממשיכים לשאול. כששואלים, הרבה פעמים עוזרים לאחרים שפחדו לשאול."},
+ "mission": {"en": "Ask five 'why' or 'how' questions today, about anything. Write down your favourite and find the answer together.", "pt": "Faz hoje cinco perguntas 'porquê' ou 'como', sobre qualquer coisa. Escreve a tua preferida e procurem juntos a resposta.", "he": "תשאלו היום חמש שאלות 'למה' או 'איך', על כל דבר. תכתבו את האהובה עליכם ותמצאו יחד את התשובה."},
+ "dinner": {"en": "What's a question you've always wondered about, but never asked?", "pt": "Que pergunta sempre te fez pensar, mas nunca fizeste?", "he": "איזו שאלה תמיד סקרנה אתכם, אבל אף פעם לא שאלתם?"}
+}
+]

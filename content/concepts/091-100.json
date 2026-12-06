@@ -1,0 +1,827 @@
+[
+ {
+  "id": "rainbow",
+  "schema": 1,
+  "n": 91,
+  "cat": "science",
+  "emoji": "🌈",
+  "title": {
+   "en": "White light is secretly colours",
+   "pt": "A luz branca esconde cores",
+   "he": "באור לבן מסתתרים צבעים"
+  },
+  "idea": {
+   "en": "Sunlight looks white, but it's made of all the colours. Raindrops can split them into a rainbow.",
+   "pt": "A luz do sol parece branca, mas é feita de todas as cores. As gotas de chuva conseguem separá-las num arco-íris.",
+   "he": "אור השמש נראה לבן, אבל הוא עשוי מכל הצבעים. טיפות גשם יכולות להפריד אותם לקשת."
+  },
+  "hook": {
+   "en": "To see a rainbow, where should the sun be?",
+   "pt": "Para veres um arco-íris, onde deve estar o sol?",
+   "he": "כדי לראות קשת, איפה השמש צריכה להיות?"
+  },
+  "options": [
+   {
+    "en": "In front of you",
+    "pt": "À tua frente",
+    "he": "מולכם"
+   },
+   {
+    "en": "Behind you",
+    "pt": "Atrás de ti",
+    "he": "מאחוריכם"
+   },
+   {
+    "en": "Hidden behind clouds",
+    "pt": "Escondido nas nuvens",
+    "he": "מוסתרת בעננים"
+   }
+  ],
+  "answer": 1,
+  "story": [
+   {
+    "scene": "🌦️ 👀",
+    "mood": "curious",
+    "say": {
+     "en": "The rain was stopping and the sun came out behind Lumi. He looked ahead at the last raindrops... and there it was!",
+     "pt": "A chuva estava a parar e o sol apareceu atrás do Lumi. Ele olhou em frente para as últimas gotas... e lá estava!",
+     "he": "הגשם נחלש והשמש יצאה מאחורי לומי. הוא הסתכל קדימה על הטיפות האחרונות... והנה היא!"
+    }
+   },
+   {
+    "scene": "🌈",
+    "mood": "wow",
+    "say": {
+     "en": "Red, orange, yellow, green, blue, indigo, violet. Always in the same order, every rainbow, everywhere in the world.",
+     "pt": "Vermelho, laranja, amarelo, verde, azul, anil, violeta. Sempre pela mesma ordem, em todos os arco-íris, em todo o mundo.",
+     "he": "אדום, כתום, צהוב, ירוק, כחול, אינדיגו, סגול. תמיד באותו סדר, בכל קשת, בכל מקום בעולם."
+    }
+   },
+   {
+    "scene": "💦 ☀️ 🪞",
+    "mood": "happy",
+    "say": {
+     "en": "The next day, Lumi made his own with the garden hose, spraying with his back to the sun. A rainbow on demand!",
+     "pt": "No dia seguinte, o Lumi fez o seu com a mangueira do jardim, a regar de costas para o sol. Um arco-íris por encomenda!",
+     "he": "למחרת לומי עשה קשת משלו עם צינור הגינה, כשהוא מתיז עם הגב לשמש. קשת לפי הזמנה!"
+    }
+   }
+  ],
+  "reveal": {
+   "en": "Each raindrop bends sunlight, and each colour bends a slightly different amount, so they spread apart. That's why you need the sun behind you and drops in front. A prism of glass does the same.",
+   "pt": "Cada gota de chuva dobra a luz do sol, e cada cor dobra um bocadinho de maneira diferente, por isso afastam-se. É por isso que precisas do sol atrás de ti e das gotas à frente. Um prisma de vidro faz o mesmo.",
+   "he": "כל טיפת גשם מכופפת את אור השמש, וכל צבע מתכופף קצת אחרת, אז הם מתפזרים. בגלל זה צריך את השמש מאחור ואת הטיפות מקדימה. מנסרה מזכוכית עושה אותו דבר."
+  },
+  "mission": {
+   "en": "On a sunny day, spray water with your back to the sun, or put a glass of water on a sunny windowsill. Can you make a rainbow?",
+   "pt": "Num dia de sol, borrifa água de costas para o sol, ou põe um copo de água no parapeito de uma janela ao sol. Consegues fazer um arco-íris?",
+   "he": "ביום שמשי, תתיזו מים עם הגב לשמש, או תשימו כוס מים על אדן חלון שמשי. אתם מצליחים לעשות קשת?"
+  },
+  "dinner": {
+   "en": "Which colour of the rainbow is your favourite, and what food has that colour?",
+   "pt": "Qual é a tua cor preferida do arco-íris, e que comida tem essa cor?",
+   "he": "איזה צבע בקשת הכי אהוב עליכם, ואיזה אוכל בצבע הזה?"
+  }
+ },
+ {
+  "id": "lemonade-stand",
+  "schema": 1,
+  "n": 92,
+  "cat": "money",
+  "emoji": "🍋",
+  "title": {
+   "en": "Costs and profit",
+   "pt": "Custos e lucro",
+   "he": "הוצאות ורווח"
+  },
+  "idea": {
+   "en": "Profit is what's left after you pay for everything you used. Selling a lot isn't enough if costs are high.",
+   "pt": "O lucro é o que sobra depois de pagares tudo o que usaste. Vender muito não chega se os custos forem altos.",
+   "he": "רווח זה מה שנשאר אחרי שמשלמים על כל מה שהשתמשנו בו. למכור הרבה לא מספיק אם ההוצאות גבוהות."
+  },
+  "hook": {
+   "en": "Lumi sold lemonade for 10 euros. The lemons, sugar and cups cost 8 euros. How much did he really earn?",
+   "pt": "O Lumi vendeu limonada por 10 euros. Os limões, o açúcar e os copos custaram 8 euros. Quanto ganhou mesmo?",
+   "he": "לומי מכר לימונדה ב-10 יורו. הלימונים, הסוכר והכוסות עלו 8 יורו. כמה הוא באמת הרוויח?"
+  },
+  "options": [
+   {
+    "en": "10 euros",
+    "pt": "10 euros",
+    "he": "10 יורו"
+   },
+   {
+    "en": "2 euros",
+    "pt": "2 euros",
+    "he": "2 יורו"
+   },
+   {
+    "en": "18 euros",
+    "pt": "18 euros",
+    "he": "18 יורו"
+   }
+  ],
+  "answer": 1,
+  "story": [
+   {
+    "scene": "🍋 🥤 🪧",
+    "mood": "happy",
+    "say": {
+     "en": "Lumi set up a lemonade stand. By the afternoon his jar was full: 10 euros! 'I'm rich!' he shouted.",
+     "pt": "O Lumi montou uma banca de limonada. À tarde, o frasco estava cheio: 10 euros! 'Estou rico!', gritou.",
+     "he": "לומי הקים דוכן לימונדה. עד אחר הצהריים הצנצנת שלו הייתה מלאה: 10 יורו! 'אני עשיר!' הוא צעק."
+    }
+   },
+   {
+    "scene": "🧾 🍋🍬🥤",
+    "mood": "think",
+    "say": {
+     "en": "Mum showed him the shopping receipt: lemons, sugar and cups cost 8 euros. 'So what's left is your profit.'",
+     "pt": "A mãe mostrou-lhe o talão das compras: os limões, o açúcar e os copos custaram 8 euros. 'O que sobra é o teu lucro.'",
+     "he": "אמא הראתה לו את הקבלה מהקניות: לימונים, סוכר וכוסות עלו 8 יורו. 'מה שנשאר זה הרווח שלך.'"
+    }
+   },
+   {
+    "scene": "💡 🍋",
+    "mood": "curious",
+    "say": {
+     "en": "Only 2 euros! Next time, Lumi used lemons from Grandma's tree and washable cups. Same sales, much more profit.",
+     "pt": "Só 2 euros! Da vez seguinte, o Lumi usou limões da árvore da avó e copos laváveis. As mesmas vendas, muito mais lucro.",
+     "he": "רק 2 יורו! בפעם הבאה לומי השתמש בלימונים מהעץ של סבתא ובכוסות שאפשר לשטוף. אותן מכירות, הרבה יותר רווח."
+    }
+   }
+  ],
+  "reveal": {
+   "en": "Every business has income, the money coming in, and costs, the money going out. Profit is income minus costs. Smart business owners look for ways to sell more and to spend less.",
+   "pt": "Todos os negócios têm receitas, o dinheiro que entra, e custos, o dinheiro que sai. O lucro é a receita menos os custos. Os donos de negócios espertos procuram maneiras de vender mais e de gastar menos.",
+   "he": "בכל עסק יש הכנסות, הכסף שנכנס, והוצאות, הכסף שיוצא. רווח זה הכנסות פחות הוצאות. בעלי עסקים חכמים מחפשים דרכים למכור יותר ולהוציא פחות."
+  },
+  "mission": {
+   "en": "Plan a pretend shop with a grown up: what would you sell, what would it cost to make, and what price would you ask?",
+   "pt": "Planeia uma loja a fingir com um adulto: o que vendias, quanto custava fazer e que preço pedias?",
+   "he": "תתכננו עם מבוגר חנות דמיונית: מה תמכרו, כמה יעלה להכין, ואיזה מחיר תבקשו?"
+  },
+  "dinner": {
+   "en": "If you opened a business, what would it be?",
+   "pt": "Se abrisses um negócio, qual seria?",
+   "he": "אם הייתם פותחים עסק, מה הוא היה?"
+  }
+ },
+ {
+  "id": "specific-praise",
+  "schema": 1,
+  "n": 93,
+  "cat": "people",
+  "emoji": "💬",
+  "title": {
+   "en": "Compliments that land",
+   "pt": "Elogios que chegam ao coração",
+   "he": "מחמאות שנוגעות"
+  },
+  "idea": {
+   "en": "A specific compliment, about something someone did, means much more than a quick 'nice'.",
+   "pt": "Um elogio concreto, sobre uma coisa que a pessoa fez, vale muito mais do que um 'giro' à pressa.",
+   "he": "מחמאה מדויקת, על משהו שמישהו עשה, שווה הרבה יותר מ'יפה' מהיר."
+  },
+  "hook": {
+   "en": "Which compliment would make you happier?",
+   "pt": "Que elogio te deixava mais contente?",
+   "he": "איזו מחמאה תשמח אתכם יותר?"
+  },
+  "options": [
+   {
+    "en": "'Nice drawing.'",
+    "pt": "'Desenho giro.'",
+    "he": "'ציור יפה.'"
+   },
+   {
+    "en": "'Your waves look like they're really moving!'",
+    "pt": "'As tuas ondas parecem mexer-se a sério!'",
+    "he": "'הגלים שלך נראים כאילו הם באמת זזים!'"
+   }
+  ],
+  "answer": 1,
+  "story": [
+   {
+    "scene": "🎨 🙂",
+    "mood": "think",
+    "say": {
+     "en": "Lumi's sister showed him her painting. 'Nice,' said Lumi, still looking at his game. She walked away slowly.",
+     "pt": "A irmã do Lumi mostrou-lhe a pintura. 'Giro', disse o Lumi, ainda a olhar para o jogo. Ela afastou-se devagar.",
+     "he": "אחותו של לומי הראתה לו את הציור שלה. 'יפה,' אמר לומי, עדיין מסתכל במשחק. היא הלכה משם לאט."
+    }
+   },
+   {
+    "scene": "🔍 🌊 🎨",
+    "mood": "curious",
+    "say": {
+     "en": "Later, Lumi looked closely at the painting. The waves had little white tips, like real foam. He hadn't noticed before.",
+     "pt": "Mais tarde, o Lumi olhou bem para a pintura. As ondas tinham pontinhas brancas, como espuma a sério. Antes não tinha reparado.",
+     "he": "אחר כך לומי הסתכל טוב על הציור. לגלים היו קצוות לבנים קטנים, כמו קצף אמיתי. הוא לא שם לב קודם."
+    }
+   },
+   {
+    "scene": "😊 💛",
+    "mood": "happy",
+    "say": {
+     "en": "'The white bits on the waves look like real foam! How did you do that?' His sister beamed and showed him her trick.",
+     "pt": "'As pontinhas brancas nas ondas parecem espuma a sério! Como é que fizeste?' A irmã ficou radiante e mostrou-lhe o truque.",
+     "he": "'הקצוות הלבנים על הגלים נראים כמו קצף אמיתי! איך עשית את זה?' אחותו קרנה מאושר והראתה לו את הטריק."
+    }
+   }
+  ],
+  "reveal": {
+   "en": "A specific compliment shows you really looked and really cared. Praising effort or a choice someone made, like 'you kept trying', helps even more than praising how they look.",
+   "pt": "Um elogio concreto mostra que olhaste mesmo e que te importas. Elogiar o esforço ou uma escolha, como 'nunca desististe', ajuda ainda mais do que elogiar a aparência.",
+   "he": "מחמאה מדויקת מראה שבאמת הסתכלנו ושאכפת לנו. לשבח מאמץ או בחירה של מישהו, כמו 'המשכת לנסות', עוזר אפילו יותר מלשבח איך הוא נראה."
+  },
+  "mission": {
+   "en": "Give three specific compliments today. Say exactly what you liked and why.",
+   "pt": "Faz hoje três elogios concretos. Diz exatamente do que gostaste e porquê.",
+   "he": "תנו היום שלוש מחמאות מדויקות. תגידו בדיוק מה אהבתם ולמה."
+  },
+  "dinner": {
+   "en": "Go around the table: everyone gives a specific compliment to the person on their left.",
+   "pt": "À volta da mesa: cada um faz um elogio concreto à pessoa da esquerda.",
+   "he": "סבב סביב השולחן: כל אחד נותן מחמאה מדויקת למי שיושב משמאלו."
+  }
+ },
+ {
+  "id": "hibernation",
+  "schema": 1,
+  "n": 94,
+  "cat": "nature",
+  "emoji": "🦔",
+  "title": {
+   "en": "The long winter sleep",
+   "pt": "O grande sono de inverno",
+   "he": "שנת החורף הארוכה"
+  },
+  "idea": {
+   "en": "Some animals save energy in winter by slowing their bodies right down, almost like switching to low power.",
+   "pt": "Alguns animais poupam energia no inverno abrandando muito o corpo, quase como se ficassem em modo de poupança.",
+   "he": "יש בעלי חיים שחוסכים אנרגיה בחורף על ידי האטה גדולה של הגוף, כמעט כמו מצב חיסכון בסוללה."
+  },
+  "hook": {
+   "en": "In winter there are no insects for hedgehogs to eat. What do many hedgehogs do?",
+   "pt": "No inverno não há insetos para os ouriços comerem. O que fazem muitos ouriços?",
+   "he": "בחורף אין חרקים שקיפודים יכולים לאכול. מה הרבה קיפודים עושים?"
+  },
+  "options": [
+   {
+    "en": "Fly south",
+    "pt": "Voam para sul",
+    "he": "עפים דרומה"
+   },
+   {
+    "en": "Hibernate",
+    "pt": "Hibernam",
+    "he": "נכנסים לתרדמת חורף"
+   },
+   {
+    "en": "Eat snow",
+    "pt": "Comem neve",
+    "he": "אוכלים שלג"
+   }
+  ],
+  "answer": 1,
+  "story": [
+   {
+    "scene": "🍂 🦔 🍽️",
+    "mood": "happy",
+    "say": {
+     "en": "All autumn, a hedgehog ate and ate: beetles, worms, snails. It got nice and round.",
+     "pt": "O outono inteiro, um ouriço comeu e comeu: escaravelhos, minhocas, caracóis. Ficou bem redondinho.",
+     "he": "כל הסתיו קיפוד אכל ואכל: חיפושיות, תולעים, חלזונות. הוא נהיה עגלגל."
+    }
+   },
+   {
+    "scene": "🍂 🛏️ ❄️",
+    "mood": "sleepy",
+    "say": {
+     "en": "When it got cold, it built a nest of leaves and curled up. Its heart slowed from very fast to very slow. Its body got cool.",
+     "pt": "Quando ficou frio, fez um ninho de folhas e enrolou-se. O coração passou de muito rápido para muito lento. O corpo arrefeceu.",
+     "he": "כשהתקרר, הוא בנה קן מעלים והתכרבל. הלב שלו האט ממהיר מאוד לאיטי מאוד. הגוף שלו התקרר."
+    }
+   },
+   {
+    "scene": "🌸 🦔 ☀️",
+    "mood": "wow",
+    "say": {
+     "en": "Months later, spring arrived. The hedgehog woke up thin and hungry, and went looking for breakfast!",
+     "pt": "Meses depois, chegou a primavera. O ouriço acordou magro e cheio de fome, e foi procurar o pequeno-almoço!",
+     "he": "חודשים אחר כך הגיע האביב. הקיפוד התעורר רזה ורעב, והלך לחפש ארוחת בוקר!"
+    }
+   }
+  ],
+  "reveal": {
+   "en": "Hibernation is much deeper than sleep. A hedgehog's heart can drop from about 190 beats a minute to about 20, so its stored fat lasts all winter. Bats, some bears and dormice save energy this way too.",
+   "pt": "A hibernação é muito mais profunda do que o sono. O coração de um ouriço pode passar de cerca de 190 batimentos por minuto para cerca de 20, para a gordura guardada durar o inverno todo. Os morcegos, alguns ursos e os arganazes também poupam energia assim.",
+   "he": "תרדמת חורף עמוקה הרבה יותר משינה. הלב של קיפוד יכול לרדת מבערך 190 פעימות בדקה לבערך 20, כדי שהשומן שאגר יספיק לכל החורף. גם עטלפים, חלק מהדובים ומכרסמים קטנים חוסכים כוח ככה."
+  },
+  "mission": {
+   "en": "Build a cosy winter nest for a toy animal using leaves, paper or cloth. What makes it warmest?",
+   "pt": "Constrói um ninho de inverno quentinho para um animal de brincar, com folhas, papel ou pano. O que o deixa mais quente?",
+   "he": "תבנו קן חורף חמים לבובת חיה מעלים, נייר או בד. מה הכי מחמם?"
+  },
+  "dinner": {
+   "en": "If you could hibernate, which months would you skip?",
+   "pt": "Se pudesses hibernar, que meses saltavas?",
+   "he": "אם הייתם יכולים לישון שנת חורף, על אילו חודשים הייתם מדלגים?"
+  }
+ },
+ {
+  "id": "eyes-fooled",
+  "schema": 1,
+  "n": 95,
+  "cat": "thinking",
+  "emoji": "🌀",
+  "title": {
+   "en": "Your eyes can be fooled",
+   "pt": "Os olhos podem ser enganados",
+   "he": "אפשר לעבוד על העיניים"
+  },
+  "idea": {
+   "en": "Your brain guesses what you see, and sometimes it guesses wrong. That's why measuring beats looking.",
+   "pt": "O cérebro adivinha o que vês, e às vezes adivinha mal. É por isso que medir é melhor do que olhar.",
+   "he": "המוח מנחש מה אנחנו רואים, ולפעמים הוא מנחש לא נכון. בגלל זה עדיף למדוד מאשר להסתכל."
+  },
+  "hook": {
+   "en": "Two lines look like different lengths. One has arrows pointing out, one has arrows pointing in. Which is longer?",
+   "pt": "Duas linhas parecem ter tamanhos diferentes. Uma tem setas para fora, a outra setas para dentro. Qual é a mais comprida?",
+   "he": "שני קווים נראים באורכים שונים. לאחד יש חצים כלפי חוץ, לשני חצים כלפי פנים. איזה ארוך יותר?"
+  },
+  "options": [
+   {
+    "en": "Arrows pointing out",
+    "pt": "A das setas para fora",
+    "he": "זה עם החצים החוצה"
+   },
+   {
+    "en": "Arrows pointing in",
+    "pt": "A das setas para dentro",
+    "he": "זה עם החצים פנימה"
+   },
+   {
+    "en": "They're the same",
+    "pt": "São iguais",
+    "he": "הם שווים"
+   }
+  ],
+  "answer": 2,
+  "story": [
+   {
+    "scene": "<—> >—<",
+    "mood": "think",
+    "say": {
+     "en": "Lumi's friend drew two lines with little arrow ends. 'That one's longer, easy!' said Lumi.",
+     "pt": "O amigo do Lumi desenhou duas linhas com setinhas nas pontas. 'Aquela é mais comprida, é fácil!', disse o Lumi.",
+     "he": "החבר של לומי צייר שני קווים עם חצים קטנים בקצוות. 'הזה ארוך יותר, קל!' אמר לומי."
+    }
+   },
+   {
+    "scene": "📏 😮",
+    "mood": "wow",
+    "say": {
+     "en": "Then they measured with a ruler. Exactly the same length! Lumi measured three times. His eyes still didn't believe it.",
+     "pt": "Depois mediram com uma régua. Exatamente o mesmo tamanho! O Lumi mediu três vezes. Os olhos continuavam a não acreditar.",
+     "he": "ואז הם מדדו בסרגל. בדיוק אותו אורך! לומי מדד שלוש פעמים. העיניים שלו עדיין לא האמינו."
+    }
+   },
+   {
+    "scene": "🧠 🔍",
+    "mood": "curious",
+    "say": {
+     "en": "'My brain tricked me!' he said. 'If my eyes can be wrong about lines, what else can they be wrong about?'",
+     "pt": "'O meu cérebro enganou-me!', disse ele. 'Se os olhos se podem enganar com linhas, com que mais se podem enganar?'",
+     "he": "'המוח שלי עבד עליי!' הוא אמר. 'אם העיניים יכולות לטעות בקווים, במה עוד הן יכולות לטעות?'"
+    }
+   }
+  ],
+  "reveal": {
+   "en": "These are called optical illusions. Your brain uses shortcuts to understand the world fast, and illusions trick those shortcuts. It's a good reminder: when it matters, check with a ruler, a test or a second opinion.",
+   "pt": "Chamam-se ilusões de ótica. O cérebro usa atalhos para perceber o mundo depressa, e as ilusões enganam esses atalhos. É um bom lembrete: quando é importante, confirma com uma régua, uma experiência ou outra opinião.",
+   "he": "לזה קוראים אשליות אופטיות. המוח משתמש בקיצורי דרך כדי להבין את העולם מהר, ואשליות עובדות על קיצורי הדרך האלה. זו תזכורת טובה: כשזה חשוב, בודקים עם סרגל, ניסוי או דעה נוספת."
+  },
+  "mission": {
+   "en": "Draw the two arrow lines yourself, the same length. Show them to someone and ask which is longer.",
+   "pt": "Desenha tu as duas linhas com setas, do mesmo tamanho. Mostra a alguém e pergunta qual é a mais comprida.",
+   "he": "תציירו בעצמכם את שני קווי החצים, באותו אורך. תראו למישהו ותשאלו איזה ארוך יותר."
+  },
+  "dinner": {
+   "en": "Have your eyes ever tricked you? What did you think you saw?",
+   "pt": "Os teus olhos já te enganaram? O que achaste que viste?",
+   "he": "העיניים שלכם עבדו עליכם פעם? מה חשבתם שראיתם?"
+  }
+ },
+ {
+  "id": "teeth",
+  "schema": 1,
+  "n": 96,
+  "cat": "body",
+  "emoji": "🦷",
+  "title": {
+   "en": "Two sets of teeth",
+   "pt": "Duas dentições",
+   "he": "שתי מערכות שיניים"
+  },
+  "idea": {
+   "en": "You get 20 baby teeth, then up to 32 grown-up teeth that must last your whole life.",
+   "pt": "Tens 20 dentes de leite, e depois até 32 dentes definitivos que têm de durar a vida toda.",
+   "he": "יש לנו 20 שיני חלב, ואחריהן עד 32 שיניים קבועות שצריכות להחזיק כל החיים."
+  },
+  "hook": {
+   "en": "What is the hardest thing in your whole body?",
+   "pt": "Qual é a coisa mais dura do teu corpo inteiro?",
+   "he": "מה הדבר הכי קשה בכל הגוף שלכם?"
+  },
+  "options": [
+   {
+    "en": "Your skull",
+    "pt": "O crânio",
+    "he": "הגולגולת"
+   },
+   {
+    "en": "The outside of your teeth",
+    "pt": "A parte de fora dos dentes",
+    "he": "החלק החיצוני של השיניים"
+   },
+   {
+    "en": "Your nails",
+    "pt": "As unhas",
+    "he": "הציפורניים"
+   }
+  ],
+  "answer": 1,
+  "story": [
+   {
+    "scene": "🦷 😬",
+    "mood": "curious",
+    "say": {
+     "en": "Lumi's front tooth was wobbly. Wiggle, wiggle... out! A tiny gap, and something new was already coming up underneath.",
+     "pt": "O dente da frente do Lumi abanava. Abana, abana... saiu! Um buraquinho, e já vinha um novo a nascer por baixo.",
+     "he": "השן הקדמית של לומי התנדנדה. נדנוד, נדנוד... יצאה! רווח קטן, ומשהו חדש כבר צמח מתחת."
+    }
+   },
+   {
+    "scene": "🦷🦷🦷 ➡️ 🦷🦷🦷🦷",
+    "mood": "think",
+    "say": {
+     "en": "The dentist explained: grown-up teeth were waiting inside his jaw all along. They're bigger and stronger, and they're the last ones he'll get.",
+     "pt": "A dentista explicou: os dentes definitivos estavam à espera dentro do maxilar desde sempre. São maiores e mais fortes, e são os últimos que vai ter.",
+     "he": "רופאת השיניים הסבירה: השיניים הקבועות חיכו בתוך הלסת כל הזמן. הן גדולות וחזקות יותר, והן האחרונות שיהיו לו."
+    }
+   },
+   {
+    "scene": "🪥 🛡️",
+    "mood": "happy",
+    "say": {
+     "en": "'The outside of a tooth is the hardest thing in your body,' she said. 'But sugar and germs can still make holes. So brush!'",
+     "pt": "'A parte de fora do dente é a coisa mais dura do corpo', disse ela. 'Mas o açúcar e os micróbios conseguem fazer buracos. Por isso, escova!'",
+     "he": "'החלק החיצוני של השן הוא הדבר הכי קשה בגוף,' היא אמרה. 'אבל סוכר וחיידקים עדיין יכולים לעשות חורים. אז לצחצח!'"
+    }
+   }
+  ],
+  "reveal": {
+   "en": "The shiny outside of your teeth, called enamel, is even harder than bone. But it can't grow back once it's damaged. Brushing twice a day keeps away the germs that eat holes in it.",
+   "pt": "A parte brilhante de fora dos dentes, o esmalte, é ainda mais dura do que o osso. Mas não volta a crescer depois de estragada. Escovar duas vezes por dia afasta os micróbios que lhe fazem buracos.",
+   "he": "החלק המבריק החיצוני של השיניים, האמייל, קשה אפילו יותר מעצם. אבל הוא לא צומח מחדש אחרי שהוא נפגע. צחצוח פעמיים ביום מרחיק את החיידקים שעושים בו חורים."
+  },
+  "mission": {
+   "en": "Count your teeth with your tongue or in a mirror. How many do you have? Are any wobbly?",
+   "pt": "Conta os dentes com a língua ou ao espelho. Quantos tens? Algum abana?",
+   "he": "תספרו את השיניים עם הלשון או במראה. כמה יש לכם? יש שמתנדנדות?"
+  },
+  "dinner": {
+   "en": "Which food at the table needs the strongest teeth?",
+   "pt": "Que comida na mesa precisa dos dentes mais fortes?",
+   "he": "איזה אוכל על השולחן צריך את השיניים הכי חזקות?"
+  }
+ },
+ {
+  "id": "measuring",
+  "schema": 1,
+  "n": 97,
+  "cat": "math",
+  "emoji": "📐",
+  "title": {
+   "en": "Why we need the metre",
+   "pt": "Porque precisamos do metro",
+   "he": "למה צריך מטר"
+  },
+  "idea": {
+   "en": "Everyone's hands and feet are different sizes, so people agreed on standard units like the metre.",
+   "pt": "As mãos e os pés de cada pessoa têm tamanhos diferentes, por isso as pessoas combinaram unidades iguais para todos, como o metro.",
+   "he": "לכל אחד יש ידיים ורגליים בגודל אחר, אז אנשים הסכימו על יחידות קבועות, כמו מטר."
+  },
+  "hook": {
+   "en": "Lumi and Dad both measure the table in hand spans. Will they get the same number?",
+   "pt": "O Lumi e o pai medem a mesa com palmos. Vão chegar ao mesmo número?",
+   "he": "לומי ואבא מודדים את השולחן בזרתות. הם יקבלו אותו מספר?"
+  },
+  "options": [
+   {
+    "en": "Yes",
+    "pt": "Sim",
+    "he": "כן"
+   },
+   {
+    "en": "No, Lumi will get more",
+    "pt": "Não, o Lumi vai ter mais",
+    "he": "לא, ללומי ייצא יותר"
+   },
+   {
+    "en": "No, Dad will get more",
+    "pt": "Não, o pai vai ter mais",
+    "he": "לא, לאבא ייצא יותר"
+   }
+  ],
+  "answer": 1,
+  "story": [
+   {
+    "scene": "✋ 🪵",
+    "mood": "curious",
+    "say": {
+     "en": "Lumi measured the table with his hand: 12 hands long. Dad measured it: only 7 hands! Same table. Different answers!",
+     "pt": "O Lumi mediu a mesa com a mão: 12 palmos. O pai mediu: só 7 palmos! A mesma mesa. Respostas diferentes!",
+     "he": "לומי מדד את השולחן עם היד שלו: 12 זרתות. אבא מדד: רק 7 זרתות! אותו שולחן. תשובות שונות!"
+    }
+   },
+   {
+    "scene": "👑 🦶",
+    "mood": "think",
+    "say": {
+     "en": "Long ago, people really measured with feet and arms. But a builder with big feet and one with small feet made walls of different sizes!",
+     "pt": "Há muito tempo, as pessoas mediam mesmo com pés e braços. Mas um construtor de pés grandes e outro de pés pequenos faziam paredes de tamanhos diferentes!",
+     "he": "פעם אנשים באמת מדדו עם רגליים וידיים. אבל בנאי עם רגליים גדולות ובנאי עם רגליים קטנות בנו קירות בגדלים שונים!"
+    }
+   },
+   {
+    "scene": "📏 🤝 🌍",
+    "mood": "happy",
+    "say": {
+     "en": "So people agreed on one length for everyone: the metre. Now a metre in Portugal is the same as a metre in Israel or Japan.",
+     "pt": "Então combinaram um comprimento igual para todos: o metro. Agora um metro em Portugal é igual a um metro em Israel ou no Japão.",
+     "he": "אז אנשים הסכימו על אורך אחד לכולם: המטר. עכשיו מטר בפורטוגל זהה למטר בישראל או ביפן."
+    }
+   }
+  ],
+  "reveal": {
+   "en": "The metre was created in France about 230 years ago, so that everyone could measure the same way. Smaller hands need more spans to cover the same table, so Lumi's number is bigger.",
+   "pt": "O metro foi criado em França há cerca de 230 anos, para toda a gente medir da mesma maneira. As mãos mais pequenas precisam de mais palmos para a mesma mesa, por isso o número do Lumi é maior.",
+   "he": "המטר נוצר בצרפת לפני בערך 230 שנה, כדי שכולם ימדדו באותה דרך. ידיים קטנות צריכות יותר זרתות בשביל אותו שולחן, ולכן המספר של לומי גדול יותר."
+  },
+  "mission": {
+   "en": "Measure the same thing with your hand, a grown up's hand, and a ruler. Compare the three answers.",
+   "pt": "Mede a mesma coisa com a tua mão, com a mão de um adulto e com uma régua. Compara as três respostas.",
+   "he": "תמדדו את אותו דבר עם היד שלכם, עם יד של מבוגר, ועם סרגל. תשוו את שלוש התשובות."
+  },
+  "dinner": {
+   "en": "How many of your feet long is the dinner table? Guess first!",
+   "pt": "Quantos pés teus mede a mesa de jantar? Adivinha primeiro!",
+   "he": "כמה כפות רגל שלכם אורך שולחן האוכל? קודם תנחשו!"
+  }
+ },
+ {
+  "id": "nature-inventions",
+  "schema": 1,
+  "n": 98,
+  "cat": "creativity",
+  "emoji": "🐦",
+  "title": {
+   "en": "Copying nature's ideas",
+   "pt": "Copiar as ideias da natureza",
+   "he": "להעתיק רעיונות מהטבע"
+  },
+  "idea": {
+   "en": "Nature has solved many problems already. Inventors look at plants and animals to find clever designs.",
+   "pt": "A natureza já resolveu muitos problemas. Os inventores olham para plantas e animais para encontrar ideias espertas.",
+   "he": "הטבע כבר פתר הרבה בעיות. ממציאים מסתכלים על צמחים ובעלי חיים כדי למצוא תכנונים חכמים."
+  },
+  "hook": {
+   "en": "A super fast train in Japan made a loud boom when leaving tunnels. Which animal helped fix it?",
+   "pt": "Um comboio superrápido no Japão fazia um estrondo ao sair dos túneis. Que animal ajudou a resolver isso?",
+   "he": "רכבת סופר מהירה ביפן עשתה בום חזק כשיצאה ממנהרות. איזה בעל חיים עזר לפתור את זה?"
+  },
+  "options": [
+   {
+    "en": "A bird that dives into water",
+    "pt": "Uma ave que mergulha na água",
+    "he": "ציפור שצוללת למים"
+   },
+   {
+    "en": "A cheetah",
+    "pt": "Uma chita",
+    "he": "ברדלס"
+   },
+   {
+    "en": "A snail",
+    "pt": "Um caracol",
+    "he": "חילזון"
+   }
+  ],
+  "answer": 0,
+  "story": [
+   {
+    "scene": "🚄 💥 🚇",
+    "mood": "wow",
+    "say": {
+     "en": "The bullet train was fast, but every time it shot out of a tunnel: BOOM! People nearby were bothered by the noise.",
+     "pt": "O comboio-bala era rápido, mas sempre que saía disparado de um túnel: BUM! As pessoas ali perto ficavam incomodadas com o barulho.",
+     "he": "רכבת הקליע הייתה מהירה, אבל כל פעם שהיא יצאה ממנהרה: בום! האנשים בסביבה הוטרדו מהרעש."
+    }
+   },
+   {
+    "scene": "🐦 💧",
+    "mood": "curious",
+    "say": {
+     "en": "An engineer who loved birds remembered the kingfisher. It dives from air into water with hardly a splash, thanks to its long pointy beak.",
+     "pt": "Um engenheiro que adorava aves lembrou-se do guarda-rios. Mergulha do ar para a água quase sem salpicos, graças ao bico comprido e afiado.",
+     "he": "מהנדס שאהב ציפורים נזכר בשלדג. הוא צולל מהאוויר למים כמעט בלי התזה, בזכות המקור הארוך והמחודד שלו."
+    }
+   },
+   {
+    "scene": "🚄🐦 🤫",
+    "mood": "happy",
+    "say": {
+     "en": "They gave the train a long nose shaped like the kingfisher's beak. Quieter, faster, and it even used less electricity!",
+     "pt": "Deram ao comboio um nariz comprido com a forma do bico do guarda-rios. Mais silencioso, mais rápido, e até gastava menos eletricidade!",
+     "he": "הם נתנו לרכבת אף ארוך בצורת המקור של השלדג. שקטה יותר, מהירה יותר, והיא אפילו בזבזה פחות חשמל!"
+    }
+   }
+  ],
+  "reveal": {
+   "en": "Copying nature to invent is called biomimicry. Velcro came from sticky seeds, swimsuits from shark skin, and building cooling ideas from termite mounds. Nature has had millions of years to test its designs.",
+   "pt": "Copiar a natureza para inventar chama-se biomimética. O velcro veio de sementes que se agarram, fatos de banho da pele do tubarão, e ideias para arrefecer edifícios dos ninhos das térmitas. A natureza teve milhões de anos para testar as suas ideias.",
+   "he": "להעתיק מהטבע כדי להמציא נקרא חיקוי ביולוגי. הסקוטש בא מזרעים נדבקים, בגדי ים מעור של כריש, ורעיונות לקירור בניינים מקיני טרמיטים. לטבע היו מיליוני שנים לבדוק את התכנונים שלו."
+  },
+  "mission": {
+   "en": "Look at an animal or plant closely. Invent something for people based on one of its tricks, and draw it.",
+   "pt": "Observa bem um animal ou uma planta. Inventa uma coisa para as pessoas baseada num dos seus truques, e desenha-a.",
+   "he": "תסתכלו טוב על בעל חיים או צמח. תמציאו משהו לאנשים שמבוסס על אחד הטריקים שלו, ותציירו אותו."
+  },
+  "dinner": {
+   "en": "Which animal's superpower would make the best invention?",
+   "pt": "Que superpoder de um animal dava a melhor invenção?",
+   "he": "כוח העל של איזה בעל חיים היה הופך להמצאה הכי טובה?"
+  }
+ },
+ {
+  "id": "kind-to-animals",
+  "schema": 1,
+  "n": 99,
+  "cat": "ethics",
+  "emoji": "🐕",
+  "title": {
+   "en": "Animals have feelings too",
+   "pt": "Os animais também sentem",
+   "he": "גם לבעלי חיים יש רגשות"
+  },
+  "idea": {
+   "en": "Animals can feel pain, fear and happiness. Being kind to them is part of being a good person.",
+   "pt": "Os animais sentem dor, medo e alegria. Ser gentil com eles faz parte de ser boa pessoa.",
+   "he": "בעלי חיים יכולים להרגיש כאב, פחד ושמחה. להיות טובים אליהם זה חלק מלהיות אדם טוב."
+  },
+  "hook": {
+   "en": "Some kids are chasing pigeons to make them fly away. Is it just a fun game?",
+   "pt": "Uns miúdos estão a correr atrás dos pombos para os fazer voar. É só uma brincadeira?",
+   "he": "כמה ילדים רודפים אחרי יונים כדי שיעופו. זה רק משחק כיפי?"
+  },
+  "options": [
+   {
+    "en": "Yes, they're just birds",
+    "pt": "Sim, são só pássaros",
+    "he": "כן, הן רק ציפורים"
+   },
+   {
+    "en": "Not for the pigeons",
+    "pt": "Para os pombos não é",
+    "he": "לא בשביל היונים"
+   }
+  ],
+  "answer": 1,
+  "story": [
+   {
+    "scene": "🐦🐦 🏃",
+    "mood": "think",
+    "say": {
+     "en": "In the square, Lumi ran at the pigeons. Whoosh! They flew up in a panic. It looked funny. He did it again.",
+     "pt": "Na praça, o Lumi correu para os pombos. Fuuu! Voaram em pânico. Parecia engraçado. Fez outra vez.",
+     "he": "בכיכר לומי רץ לעבר היונים. ווש! הן עפו בבהלה. זה נראה מצחיק. הוא עשה את זה שוב."
+    }
+   },
+   {
+    "scene": "🐦 🍞 😨",
+    "mood": "curious",
+    "say": {
+     "en": "Then he saw one pigeon that couldn't fly well, hiding under a bench with its heart beating fast. It wasn't playing. It was scared.",
+     "pt": "Depois viu um pombo que não voava bem, escondido debaixo de um banco, com o coração a bater depressa. Não estava a brincar. Estava com medo.",
+     "he": "ואז הוא ראה יונה אחת שלא עפה טוב, מתחבאת מתחת לספסל עם לב שפועם מהר. היא לא שיחקה. היא פחדה."
+    }
+   },
+   {
+    "scene": "🐦 🤫 💚",
+    "mood": "happy",
+    "say": {
+     "en": "Lumi stepped back and sat quietly. After a while, the pigeon came out and pecked around near his feet.",
+     "pt": "O Lumi afastou-se e sentou-se, sossegado. Passado um bocado, o pombo saiu e foi debicar perto dos pés dele.",
+     "he": "לומי התרחק והתיישב בשקט. אחרי זמן מה היונה יצאה והתחילה לנקר ליד הרגליים שלו."
+    }
+   }
+  ],
+  "reveal": {
+   "en": "Scientists agree that many animals feel fear, pain and joy, a bit like us. Watching quietly, not chasing, and taking care of pets shows respect. How someone treats animals says a lot about them.",
+   "pt": "Os cientistas concordam que muitos animais sentem medo, dor e alegria, um pouco como nós. Observar com calma, não perseguir e cuidar dos animais de estimação mostra respeito. A maneira como alguém trata os animais diz muito sobre essa pessoa.",
+   "he": "מדענים מסכימים שהרבה בעלי חיים מרגישים פחד, כאב ושמחה, קצת כמונו. להסתכל בשקט, לא לרדוף, ולטפל בחיות מחמד מראה כבוד. הדרך שבה מישהו מתייחס לבעלי חיים אומרת עליו הרבה."
+  },
+  "mission": {
+   "en": "Watch an animal for five minutes without disturbing it: a bird, a cat, an insect. What is it feeling, do you think?",
+   "pt": "Observa um animal durante cinco minutos sem o incomodar: um pássaro, um gato, um inseto. O que achas que está a sentir?",
+   "he": "תסתכלו על בעל חיים חמש דקות בלי להפריע לו: ציפור, חתול, חרק. מה לדעתכם הוא מרגיש?"
+  },
+  "dinner": {
+   "en": "If animals could talk, what would they ask people to stop doing?",
+   "pt": "Se os animais falassem, o que pediam às pessoas para deixarem de fazer?",
+   "he": "אם בעלי חיים היו מדברים, מה הם היו מבקשים מאנשים להפסיק לעשות?"
+  }
+ },
+ {
+  "id": "rest-breaks",
+  "schema": 1,
+  "n": 100,
+  "cat": "growth",
+  "emoji": "🔋",
+  "title": {
+   "en": "Rest is part of the work",
+   "pt": "Descansar faz parte",
+   "he": "מנוחה היא חלק מהעבודה"
+  },
+  "idea": {
+   "en": "Your brain and body need breaks to recharge. A short rest often helps you do better afterwards.",
+   "pt": "O cérebro e o corpo precisam de pausas para recarregar. Um descanso curto ajuda muitas vezes a fazer melhor a seguir.",
+   "he": "המוח והגוף צריכים הפסקות כדי להיטען. מנוחה קצרה עוזרת הרבה פעמים להצליח יותר אחר כך."
+  },
+  "hook": {
+   "en": "Lumi has been doing homework for an hour and keeps making mistakes. What will help most?",
+   "pt": "O Lumi está há uma hora a fazer os trabalhos de casa e não para de se enganar. O que ajuda mais?",
+   "he": "לומי עושה שיעורי בית כבר שעה וכל הזמן טועה. מה הכי יעזור?"
+  },
+  "options": [
+   {
+    "en": "Push on for another hour",
+    "pt": "Continuar mais uma hora",
+    "he": "להמשיך עוד שעה"
+   },
+   {
+    "en": "A short break, then try again",
+    "pt": "Uma pausa curta, e depois tentar outra vez",
+    "he": "הפסקה קצרה, ואז לנסות שוב"
+   }
+  ],
+  "answer": 1,
+  "story": [
+   {
+    "scene": "📚 😵",
+    "mood": "sleepy",
+    "say": {
+     "en": "Lumi stared at the sums. The numbers seemed to swim. He made the same mistake three times.",
+     "pt": "O Lumi olhava para as contas. Os números pareciam nadar. Fez o mesmo erro três vezes.",
+     "he": "לומי בהה בתרגילים. המספרים כאילו שחו. הוא עשה את אותה טעות שלוש פעמים."
+    }
+   },
+   {
+    "scene": "🚶 🌳 🥤",
+    "mood": "curious",
+    "say": {
+     "en": "Mum said: 'Ten minutes outside.' He walked in the garden, drank some water and looked at the clouds.",
+     "pt": "A mãe disse: 'Dez minutos lá fora.' Ele passeou no jardim, bebeu água e olhou para as nuvens.",
+     "he": "אמא אמרה: 'עשר דקות בחוץ.' הוא הסתובב בגינה, שתה מים והסתכל על העננים."
+    }
+   },
+   {
+    "scene": "📚 💡 😊",
+    "mood": "happy",
+    "say": {
+     "en": "Back at the table, he saw the mistake right away! The break hadn't wasted time. It had saved time.",
+     "pt": "De volta à mesa, viu logo o erro! A pausa não tinha sido tempo perdido. Tinha poupado tempo.",
+     "he": "כשחזר לשולחן, הוא ראה את הטעות מיד! ההפסקה לא בזבזה זמן. היא חסכה זמן."
+    }
+   }
+  ],
+  "reveal": {
+   "en": "Like a phone battery, attention runs down. Moving, drinking water, looking far away or going outside helps it recharge. Athletes rest their muscles too, because muscles get stronger during rest, not only during training.",
+   "pt": "Como a bateria de um telemóvel, a atenção vai-se gastando. Mexer-se, beber água, olhar ao longe ou ir lá fora ajuda a recarregar. Os atletas também descansam os músculos, porque os músculos ficam mais fortes no descanso, e não só no treino.",
+   "he": "כמו סוללה של טלפון, הקשב מתרוקן. לזוז, לשתות מים, להסתכל רחוק או לצאת החוצה עוזר להיטען. גם ספורטאים נותנים לשרירים לנוח, כי שרירים מתחזקים בזמן מנוחה, ולא רק באימון."
+  },
+  "mission": {
+   "en": "Next time something feels too hard today, take a 5 minute break outside or by a window. Then try again.",
+   "pt": "Hoje, da próxima vez que uma coisa parecer difícil demais, faz uma pausa de 5 minutos lá fora ou à janela. Depois tenta outra vez.",
+   "he": "היום, בפעם הבאה שמשהו מרגיש קשה מדי, תעשו הפסקה של 5 דקות בחוץ או ליד חלון. ואז תנסו שוב."
+  },
+  "dinner": {
+   "en": "What's your favourite way to rest and recharge?",
+   "pt": "Qual é a tua maneira preferida de descansar e recarregar?",
+   "he": "מה הדרך האהובה עליכם לנוח ולהיטען?"
+  }
+ }
+]
